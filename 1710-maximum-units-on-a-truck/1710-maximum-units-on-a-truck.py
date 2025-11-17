@@ -6,14 +6,12 @@ class Solution:
         while truckSize > 0 and i < len(boxTypes):
             x = boxTypes[i][0]
             y = boxTypes[i][1]
-            if truckSize - x >= 0:
-                truckSize -= x
-                ans = ans + x*y
-            else:
-                ans = ans + (truckSize * y)
-                truckSize = 0  
+            boxCount = min(x, truckSize)
+            ans += boxCount * y
+            truckSize -= boxCount
+            if truckSize == 0:
+                break
             i += 1
-        
         return ans
     
     
