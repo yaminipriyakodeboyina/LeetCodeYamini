@@ -4,7 +4,7 @@ class Solution:
         def check(divisor):
             val = 0
             for num in nums:
-                val += ceil((1.0 * num) / divisor)
+                val += ceil((num) / divisor)
             return val <= threshold
         
         right = max(nums)
