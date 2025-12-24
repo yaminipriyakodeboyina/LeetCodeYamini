@@ -1,14 +1,13 @@
 class Solution:
     def isPalindrome(self, x: int) -> bool:
-        s = str(x)
-        f = 0
-        l = len(s) - 1
+        if x<0 or (x % 10 == 0 and x !=0):
+            return False
+        
+        reverted = 0
 
-        while (f<l):
-            if (s[f] != s[l]):
-                return False
-            else:
-                f += 1
-                l -= 1
-        return True
+        while reverted < x:
+            reverted = (reverted * 10) + x % 10
+            x = x // 10
+            
+        return reverted == x or (x == reverted // 10)
         
