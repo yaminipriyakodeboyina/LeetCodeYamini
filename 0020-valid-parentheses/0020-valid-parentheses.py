@@ -9,6 +9,6 @@ class Solution:
                 if not stack or stack[-1] != d[char]:
                     return False
                 last = stack.pop()
-        return not stack
+        return True if not stack else False
                     
         
