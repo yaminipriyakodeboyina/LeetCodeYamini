@@ -1,13 +1,12 @@
 class Solution:
     def removeElement(self, nums: List[int], val: int) -> int:
         i=0
-        j = len(nums) - 1
+        n = len(nums)
 
-        while i <= j:
+        while i < n :
             if nums[i] == val:
-                nums[i] = nums[j]
-                nums[j] = val
-                j-=1
+                nums[i] = nums[n-1]
+                n-=1
             else:
                 i=i+1
         return i
