@@ -11,7 +11,6 @@ class Solution:
                 l -= 1
                 continue
             if s[f].lower() != s[l].lower():
-                print(s[f])
                 return False
             f += 1
             l -= 1
