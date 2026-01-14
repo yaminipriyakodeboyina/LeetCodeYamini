@@ -1,7 +1,13 @@
 class Solution:
     def majorityElement(self, nums: List[int]) -> int:
-        counts = collections.Counter(nums)
-        print(counts)
-        print(max(counts.keys(), key=counts.get))
-        return max(counts.keys(), key=counts.get)
-        
+        count = 0 
+        canditate = None
+
+        for num in nums:
+            if count ==0:
+                candidate = num
+            if candidate == num:
+                count +=1
+            else:
+                count-=1
+        return candidate
