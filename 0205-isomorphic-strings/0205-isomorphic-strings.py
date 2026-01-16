@@ -5,10 +5,8 @@ class Solution:
             newStr = []
             for i in range(len(s)):
                 if s[i] not in index:
-                    index[s[i]] = i
-                newStr.append(str(index[s[i]]))
-            print(s)
-            print(" ".join(newStr))
+                    index[s[i]] = str(i)
+                newStr.append(index[s[i]])
             return " ".join(newStr)
         return transform(s) == transform(t)
                 
