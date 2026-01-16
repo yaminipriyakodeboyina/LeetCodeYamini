@@ -1,7 +1,10 @@
 class Solution:
     def missingNumber(self, nums: List[int]) -> int:
-        n= len(nums)
-        rangeSum = (n* (n+1))//2
-        numsSum = sum(nums)
-        return rangeSum - numsSum
+        l = len(nums)
+        missing = 0
+        for i in range(l+1):
+            missing = missing ^ i
+        for i in range(l):
+            missing ^= nums[i]
+        return missing
         
