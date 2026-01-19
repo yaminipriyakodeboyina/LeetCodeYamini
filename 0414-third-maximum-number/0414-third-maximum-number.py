@@ -6,7 +6,6 @@ class Solution:
                 if len(h) >= 3 and num < h[0]:
                     continue
                 heapq.heappush(h, num)
-                heapq.heapify(h)
                 if len(h) > 3:
                     heapq.heappop(h)
         return h[0] if len(h) == 3 else h[-1]
