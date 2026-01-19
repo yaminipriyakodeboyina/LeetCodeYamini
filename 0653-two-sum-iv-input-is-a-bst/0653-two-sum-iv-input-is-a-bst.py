@@ -6,16 +6,16 @@
 #         self.right = right
 class Solution:
     def findTarget(self, root: Optional[TreeNode], k: int) -> bool:
-        sett=[]
-        def find(root, k, sett):
-            if root==None:
+
+        def find(root, s):
+            if root == None:
                 return False
-            if k-root.val in sett:
+            if root.val in s:
                 return True
-            sett.append(root.val)
-            return find(root.left,k,sett) or find(root.right,k,sett)
-        return find(root,k,sett)
-                
+            s.add(k - root.val)
+            return find(root.left,s) or find(root.right,s)
+        s = set()
+        return find(root, s)
             
         
         
