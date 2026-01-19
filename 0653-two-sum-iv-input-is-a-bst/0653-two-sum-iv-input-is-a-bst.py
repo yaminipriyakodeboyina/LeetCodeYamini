@@ -7,15 +7,15 @@
 class Solution:
     def findTarget(self, root: Optional[TreeNode], k: int) -> bool:
 
-        def find(root, s):
+        def find(root):
             if root == None:
                 return False
             if root.val in s:
                 return True
             s.add(k - root.val)
-            return find(root.left,s) or find(root.right,s)
+            return find(root.left) or find(root.right)
         s = set()
-        return find(root, s)
+        return find(root)
             
         
         
