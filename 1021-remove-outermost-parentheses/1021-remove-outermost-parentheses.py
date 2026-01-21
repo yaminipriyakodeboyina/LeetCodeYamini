@@ -31,9 +31,10 @@ class Solution:
         depth = 0
         for char in s:
             if char ==')':
-                if depth > 1:
-                    pre.append(')')
                 depth -= 1
+                if depth > 0:
+                    pre.append(')')
+                
             else:
                 if depth > 0:
                     pre.append('(')
