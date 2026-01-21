@@ -14,16 +14,29 @@ class Solution:
         #         stack.append('(')
         # return "".join(pre)
 
-        stack = []
+        # stack = []
+        # pre = []
+        # for char in s:
+        #     if stack and char == ')':
+        #         stack.pop()
+        #         if stack:
+        #             pre.append(')')
+        #     elif char == '(':
+        #         if stack:
+        #             pre.append('(')   
+        #         stack.append('(')
+        # return "".join(pre)
+
         pre = []
+        depth = 0
         for char in s:
-            if stack and char == ')':
-                stack.pop()
-                if stack:
+            if char ==')':
+                if depth > 1:
                     pre.append(')')
-            elif char == '(':
-                if stack:
-                    pre.append('(')   
-                stack.append('(')
+                depth -= 1
+            else:
+                if depth > 0:
+                    pre.append('(')
+                depth +=1
         return "".join(pre)
 
