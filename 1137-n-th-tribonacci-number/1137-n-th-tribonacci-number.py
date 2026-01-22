@@ -1,15 +1,15 @@
 class Solution:
     def tribonacci(self, n: int) -> int:
-        result = [0] * (n+1)
-
-        for i in range(n+1):
-            if i == 0:
-                result[i] = 0
-            elif i == 1 or i == 2:
-                result[i] = 1
-            else:
-                result[i] = result[i-3]+result[i-2]+ result[i-1]
-        return result[n]
-            
+        t2, t1, t0 = 1,1,0
+        if n==0:
+            return t0;
+        elif n==1 or n==2:
+            return 1
+        for i in range(3,n+1):
+            tn = t2+t1+t0
+            t0 = t1
+            t1 = t2
+            t2 = tn
+        return tn
 
         
