@@ -2,21 +2,15 @@ class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:   
         
         i,j = 0, 0
-        window = set()
+        window = {}
 
         l =0
         while(j<len(s)):
-            if s[j] not in window:
-                window.add(s[j])
-                l = max(l, j-i+1)
-                j +=1
-            else:
-                while (s[i] != s[j]):
-                    window.remove(s[i])
-                    i=i+1
-                    
-                j+=1
-                i+=1
+            if s[j]  in window:
+                i = max(i, window[s[j]])
+            l = max(l, j-i+1)
+            window[s[j]] = j+1 
+            j+=1
         return l
 
 
