@@ -5,7 +5,7 @@ class Solution:
         steps = 0
         for i in range(len(nums)):
             far = max(far, i+nums[i])
-            if i == len(nums)-1:
+            if i >= len(nums)-1:
                 break
             if i == end:
                 end = far
