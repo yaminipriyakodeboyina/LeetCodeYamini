@@ -2,17 +2,26 @@ class Solution:
     def generateParenthesis(self, n: int) -> List[str]:
 
         result = []
+        path = []
 
-        def build(s, left,right):
+        def generate(left, right):
             if left == n and right == n:
-                result.append(s)
-                return
+                result.append("".join(path))
+                return 
+            
             if left < n:
-                build(s+'(',left+1, right)
-            if left > right:
-                build(s+')', left, right+1)
-        build('', 0, 0)
+                path.append('(')
+                generate(left+1, right)
+                path.pop()
+
+            if right < left:
+                path.append(')')
+                generate(left, right+1)
+                path.pop()
+        
+        generate(0,0)
         return result
+
 
 
 
