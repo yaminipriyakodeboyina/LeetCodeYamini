@@ -12,6 +12,6 @@ class Solution:
 
         for i in range(2, n):
             dp[i] = max(nums[i] + dp[i-2], dp[i-1])
-        return max(dp[n-2],dp[n-1])
+        return dp[n-1]
         
             
