@@ -10,9 +10,9 @@ class Solution:
         dp1 = max(nums[0],nums[1])
 
         for i in range(2, n):
-            tmp = max(nums[i] + dp2, dp1)
-            dp2= dp1
-            dp1= tmp
+            dp1,dp2 = max(nums[i] + dp2, dp1),dp1
+            # dp2= dp1
+            # dp1= tmp
         return dp1
         
             
