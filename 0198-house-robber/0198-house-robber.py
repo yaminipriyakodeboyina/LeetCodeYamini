@@ -5,13 +5,14 @@ class Solution:
             return nums[0]
         elif n == 2:
             return max(nums[0], nums[1])
-        dp = [0]* n
 
-        dp[0] = nums[0]
-        dp[1] = max(nums[0],nums[1])
+        dp2 = nums[0]
+        dp1 = max(nums[0],nums[1])
 
         for i in range(2, n):
-            dp[i] = max(nums[i] + dp[i-2], dp[i-1])
-        return dp[n-1]
+            tmp = max(nums[i] + dp2, dp1)
+            dp2= dp1
+            dp1= tmp
+        return dp1
         
             
