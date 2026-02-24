@@ -3,9 +3,7 @@ class Solution:
         
         def compare(input):
             if result[-1][1] >= input[0]:
-                print("entered")
                 result[-1][1] = max(result[-1][1],input[1])
-                print(input,result[-1])
             else:
                 result.append(input)
 
@@ -23,8 +21,7 @@ class Solution:
                 merged = True
                 compare(newInterval)
             compare(intervals[i])
-        if not merged:
-            compare(newInterval)
+        compare(newInterval)
         return result
         
         
