@@ -11,14 +11,10 @@ class Solution:
             return [newInterval]
         if newInterval[0] <= intervals[0][0]:
             result = [newInterval]
-            merged = True
         else:
             result = [intervals[0]]
-        # interate and merge
-        merged = False
         for i in range(0,len(intervals)):
             if intervals[i][0] > newInterval[0]:
-                merged = True
                 compare(newInterval)
             compare(intervals[i])
         compare(newInterval)
