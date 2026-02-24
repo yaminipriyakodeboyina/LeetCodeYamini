@@ -33,16 +33,16 @@ class Solution:
         
         
         
-        for i in range(len(intervals)):
-            if intervals[i][1] < newInterval[0] :
-                continue
-            elif intervals[i][0] <= newInterval[0] and intervals[i][1] >= newInterval[0]:
-                intervals[i][1] = max(intervals[i][1], newInterval[1])
-                return intervals
-            elif intervals[i][0] <= newInterval[1] and intervals[i][1] >= newInterval[1]:
-                intervals[i][0] = min(interval[i][0], newInterval[0])
-                return intervals
-            elif intervals[i][0] > newInterval[1]:
-                intervals.insert(i, newInterval)
-                return intervals
+        # for i in range(len(intervals)):
+        #     if intervals[i][1] < newInterval[0] :
+        #         continue
+        #     elif intervals[i][0] <= newInterval[0] and intervals[i][1] >= newInterval[0]:
+        #         intervals[i][1] = max(intervals[i][1], newInterval[1])
+        #         return intervals
+        #     elif intervals[i][0] <= newInterval[1] and intervals[i][1] >= newInterval[1]:
+        #         intervals[i][0] = min(interval[i][0], newInterval[0])
+        #         return intervals
+        #     elif intervals[i][0] > newInterval[1]:
+        #         intervals.insert(i, newInterval)
+        #         return intervals
 
