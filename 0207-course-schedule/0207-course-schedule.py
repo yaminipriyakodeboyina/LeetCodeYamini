@@ -10,14 +10,13 @@ class Solution:
         def doCourse(course):
             if course in pre:
                 for each in pre[course]:
-                    if each in completed:
-                        pass
-                    elif each not in seen:
-                        seen.add(each)
-                        if not doCourse(each):
+                    if each not in completed:
+                        if each not in seen:
+                            seen.add(each)
+                            if not doCourse(each):
+                                return False
+                        else: 
                             return False
-                    else: 
-                        return False
             
             completed.add(course)
             return True
