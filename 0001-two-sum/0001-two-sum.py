@@ -1,8 +1,17 @@
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
-        result = {}
-        for i in range(len(nums)):
-            if nums[i] in result:
-                return [i, result[nums[i]]]
-            result[target-nums[i]] = i 
+        # edge: return None if no solution
+        # brute force- TC: O(n^2) SC: O(1)
+        # Use 1 loop and hash map to store secondvalue and index of first value
+        #  TC: O(n) Sc: O(n)
+        # nums = [2,7,11,15] target = 9
+        if len(nums) <= 1:  # 4
+            return None
+        secondStore = {} # {7 - 0, }
+        for i in range(len(nums)): # i = 1
+            if nums[i] not in secondStore: # 
+                secondStore[target - nums[i]] = i # 7 - 0
+            else:
+                return [secondStore[nums[i]], i] # [0, 1]
         return None
+
