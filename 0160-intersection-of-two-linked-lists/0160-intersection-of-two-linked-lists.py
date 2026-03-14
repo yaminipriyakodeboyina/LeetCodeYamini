@@ -6,16 +6,17 @@
 
 class Solution:
     def getIntersectionNode(self, headA: ListNode, headB: ListNode) -> Optional[ListNode]:
-        p = headA
-        q = headB
-        while p != q:
-            if p == None:
-                p = headB
+        a = headA
+        b = headB
+
+        while a!=b:
+            if a == None:
+                a = headB
             else:
-                p = p.next
+                a = a.next
             
-            if q == None:
-                q = headA
+            if b == None:
+                b = headA
             else:
-                q = q.next
-        return p
+                b = b.next
+        return a
