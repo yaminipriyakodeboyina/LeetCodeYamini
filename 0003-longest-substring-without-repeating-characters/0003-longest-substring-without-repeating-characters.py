@@ -10,17 +10,15 @@ class Solution:
 
         if s is None: # s = "abcabcbb"
             return 0 
-        window = set() # ()
+        window = {} # ()
         lead = follow = 0
         result = 0
         while lead < len(s): # 8 < 8 
-            while s[lead] in window: # b
-                window.remove(s[follow]) 
-                follow += 1 # 7
+            if s[lead] in window: # b 
+                follow = max(window[s[lead]]+1, follow)
                 
-            if s[lead] not in window: # True
-                window.add(s[lead]) # b
-            result = max(result, len(window)) # 3
+            window[s[lead]] = lead
+            result = max(result, lead-follow+1) # 3
             lead += 1 # 8
         return result
                 
