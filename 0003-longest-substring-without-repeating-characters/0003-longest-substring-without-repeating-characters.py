@@ -1,17 +1,61 @@
 class Solution:   
-    def lengthOfLongestSubstring(self, s: str) -> int:   
-        
-        i,j = 0, 0
-        window = {}
+    def lengthOfLongestSubstring(self, s: str) -> int: 
 
-        l =0
-        while(j<len(s)):
-            if s[j]  in window:
-                i = max(i, window[s[j]])
-            l = max(l, j-i+1)
-            window[s[j]] = j+1 
-            j+=1
-        return l
+        # Brute O(n^2)
+        # O(n) with sliding window
+        #iterate from start
+        # 2 pointers and set to track the duplicates
+        # increase the lead pointer, and decrease the following pointer if faced duplicates
+        # calculate the length and save max
+
+        if s is None: # s = "abcabcbb"
+            return 0 
+        window = set() # ()
+        lead = follow = 0
+        result = 0
+        while lead < len(s): # 8 < 8 
+            while s[lead] in window: # b
+                window.remove(s[follow]) 
+                follow += 1 # 7
+                
+            if s[lead] not in window: # True
+                window.add(s[lead]) # b
+            result = max(result, len(window)) # 3
+            lead += 1 # 8
+        return result
+                
+                
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        # i,j = 0, 0
+        # window = {}
+
+        # l =0
+        # while(j<len(s)):
+        #     if s[j]  in window:
+        #         i = max(i, window[s[j]])
+        #     l = max(l, j-i+1)
+        #     window[s[j]] = j+1 
+        #     j+=1
+        # return l
 
 
 
