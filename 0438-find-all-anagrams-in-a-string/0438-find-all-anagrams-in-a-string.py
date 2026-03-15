@@ -6,29 +6,26 @@ class Solution:
         # if the window size is not valid
         # increament the following pointer to make it validate
         # add to out put whenever we have a valide anagram
-        def validate_anagram(window):
-            for k in anagram:
-                if window.get(k,0) != anagram[k]:
-                    return False
-            return True
+        def validate_anagram(window): 
+            return window == anagram
                 
         anagram = dict() # a-1, b-1, c-1
-        for char in p:
+        for char in p: #O(p)
             anagram[char] = anagram.get(char, 0) + 1
         window = dict() # c-1
 
         follow  = 0
         lead = 0
         result = []
-        while lead < len(s): # 0
+        while lead < len(s): # 0 O(s)
             if s[lead] in p: # c True
                 window[s[lead]] = window.get(s[lead],0) + 1 # 
                 
-                while window[s[lead]] > anagram[s[lead]]:
+                while window[s[lead]] > anagram[s[lead]]: #O(p)
                         window[s[follow]] -= 1
                         follow +=1
 
-                if validate_anagram(window):
+                if validate_anagram(window): #O(p)
                     result.append(follow)
                 lead +=1 
             else:
@@ -40,7 +37,7 @@ class Solution:
 
 
 
-                
+     
                     
                     
                     
