@@ -13,13 +13,13 @@ class Solution:
         window = {} # ()
         lead = follow = 0
         result = 0
-        while lead < len(s): # 8 < 8 
-            if s[lead] in window: # b 
-                follow = max(window[s[lead]]+1, follow)
+        while lead < len(s): # 2 < 4
+            if s[lead] in window: #   True
+                follow = max(window[s[lead]]+1, follow) #2
                 
-            window[s[lead]] = lead
-            result = max(result, lead-follow+1) # 3
-            lead += 1 # 8
+            window[s[lead]] = lead #{a-0, b-2}
+            result = max(result, lead-follow+1) # 2
+            lead += 1 # 3
         return result
                 
                 
