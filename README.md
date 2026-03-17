@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0001-two-sum/) | Easy |
 | [0015-3sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0015-3sum/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0035-search-insert-position](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0035-search-insert-position/) | Easy |
 | [0036-valid-sudoku](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0036-valid-sudoku/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Two Pointers
@@ -25,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0035-search-insert-position](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0035-search-insert-position/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
