@@ -22,7 +22,7 @@ class Solution:
                     right = mid-1
                 else:
                     left = mid + 1
-            return left if nums and nums[left] == target else -1
+            return  right if nums and nums[left] == target else -1
 
         def findUpperBound():
             left = 0
