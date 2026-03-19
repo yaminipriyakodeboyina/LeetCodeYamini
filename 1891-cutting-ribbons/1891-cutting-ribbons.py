@@ -25,6 +25,6 @@ class Solution:
                 right = mid -1
             elif midRibbons >= k:
                 left = mid
-        return right
+        return left
                 
         
