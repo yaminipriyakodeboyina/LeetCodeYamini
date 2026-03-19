@@ -23,9 +23,7 @@ class Solution:
             midRibbons = getRibbons(mid)
             if midRibbons < k:
                 right = mid -1
-            elif midRibbons > k:
-                left = mid +1
-            else:
+            elif midRibbons >= k:
                 left = mid
         return right
                 
