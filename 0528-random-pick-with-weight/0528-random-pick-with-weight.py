@@ -10,13 +10,13 @@ class Solution:
         self.total = prefixSum
 
     def pickIndex(self) -> int:
-        target = random.random()*self.total
+        target = random.randint(1, self.total)
         left = 0
         right = len(self.prefixSums)-1
         while left < right:
             mid = (left +right)//2
             if self.prefixSums[mid] < target:
-                left = mid +1
+                left = mid + 1
             else:
                 right = mid
         return left
