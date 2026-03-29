@@ -10,9 +10,9 @@ class Solution:
         result = [] # [2,4] [5, 6],  [9,9]
         i, j = 0,0 # 0, 0
         while i < l1 and j < l2:  # 
-            if (intervals1[i][0] <= intervals2[j][0] <= intervals1[i][1]) or (intervals2[j][0] <= intervals1[i][0] <= intervals2[j][1]):
-                maxStart = max(intervals1[i][0], intervals2[j][0])
-                minEnd = min(intervals1[i][1], intervals2[j][1])
+            maxStart = max(intervals1[i][0], intervals2[j][0])
+            minEnd = min(intervals1[i][1], intervals2[j][1])
+            if maxStart <= minEnd:
                 result.append([maxStart, minEnd])
             if intervals1[i][1] < intervals2[j][1]: # 10 < 7
                 i +=1
