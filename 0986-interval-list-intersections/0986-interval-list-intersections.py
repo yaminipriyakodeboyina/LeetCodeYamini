@@ -16,10 +16,7 @@ class Solution:
                 result.append([maxStart, minEnd])
             if intervals1[i][1] < intervals2[j][1]: # 10 < 7
                 i +=1
-            elif intervals1[i][1] > intervals2[j][1]: # 10>7
+            else: # 10>7
                 j +=1
-            else:
-                i+=1
-                j+=1
         return result
 
