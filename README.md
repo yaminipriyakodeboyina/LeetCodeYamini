@@ -31,6 +31,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0202-happy-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0202-happy-number/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0344-reverse-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0344-reverse-string/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0986-interval-list-intersections](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0986-interval-list-intersections/) | Medium |
 ## Binary Search
@@ -105,6 +106,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0127-word-ladder](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0127-word-ladder/) | Hard |
+| [0344-reverse-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0344-reverse-string/) | Easy |
 | [0438-find-all-anagrams-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 ## Sliding Window
