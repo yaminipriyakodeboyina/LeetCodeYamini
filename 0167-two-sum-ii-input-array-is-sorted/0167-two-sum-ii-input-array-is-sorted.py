@@ -1,13 +1,47 @@
 class Solution:
     def twoSum(self, numbers: List[int], target: int) -> List[int]:
-        left = 0
-        right = len(numbers)-1
-        while left < right:
-            s =  numbers[left] + numbers[right]
-            if s == target:
-                return [left+1,right+1]
-            elif s > target:
-                right -= 1
+
+        '''
+        p1 = 0
+        p2 = len(numbers)-1
+
+        while p1 < p2:
+            twosum = numbers[p1] +numbers[p2]
+            if twosum == target:
+                retrun [p1+1, p2+1]
+            elif twosum < target:
+                p1 += 1
             else:
-                left += 1
+                p2 -= 1
         return None
+        '''
+        p1 = 0 # 0.    2,7,11,14.  target = 9
+        p2 = len(numbers)-1  #1
+
+        while p1 < p2: # 0 < 3
+            twosum = numbers[p1] + numbers[p2] # 2 +7 9 = 9
+            if twosum == target:
+                return [p1+1, p2+1] # [1, 2]
+            elif twosum < target:
+                p1 += 1
+            else:
+                p2 -= 1
+        return None
+
+
+
+
+
+
+
+        # left = 0
+        # right = len(numbers)-1
+        # while left < right:
+        #     s =  numbers[left] + numbers[right]
+        #     if s == target:
+        #         return [left+1,right+1]
+        #     elif s > target:
+        #         right -= 1
+        #     else:
+        #         left += 1
+        # return None
