@@ -19,13 +19,15 @@ class Solution:
             return 0
         elif len(nums) == 1:
             return nums[0]
-        total = sum(nums[:k]) # 2
+        total = sum(nums[i] for i in range(k)) # 2 sum(nums[i] for i in range(k))
         maxAvg = total/k # 12.5
 
         for i in range(k,len(nums)): # 5
             total  = total - nums[i-k] + nums[i] # 42
             maxAvg = max(maxAvg, total/k) # 12.5
         return maxAvg # 12.5
+
+        #TC O(n)  SC O(1)
 
 
 
