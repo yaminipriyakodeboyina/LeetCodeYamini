@@ -1,18 +1,32 @@
 class Solution:
     def maxArea(self, height: List[int]) -> int:
+        # left = 0
+        # right = len(height) -1
+        # result = 0
+        # while left < right:
+        #     h = min(height[left],height[right])
+        #     w = right - left
+        #     area = h*w
+        #     result = max(result, area)
+        #     if (height[left] > height[right]):
+        #         right -= 1
+        #     else:
+        #         left +=1
+        # return result
+
         left = 0
-        right = len(height) -1
-        result = 0
+        right = len(height)-1
+
+        result = float("-inf")
+
         while left < right:
-            h = min(height[left],height[right])
-            w = right - left
-            area = h*w
-            result = max(result, area)
-            if (height[left] > height[right]):
-                right -= 1
+            result = max(result, (right - left) * min(height[left], height[right]))
+            if height[left] < height[right]:
+                left += 1
             else:
-                left +=1
+                right -= 1
         return result
+
         
         
         
