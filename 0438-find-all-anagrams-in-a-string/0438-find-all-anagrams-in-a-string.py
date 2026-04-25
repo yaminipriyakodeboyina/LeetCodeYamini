@@ -1,34 +1,82 @@
 class Solution:
     def findAnagrams(self, s: str, p: str) -> List[int]:
 
+        '''
+        window = {}
+        for i in range(len(p)):
+            window[p[i]] =window.get(p[i],0)+1
+        
+        test= window.copy()
+        right = 0
+        left = 0
+
+        while right < len(s):
+
+            for i in range(right, len(p)):
+                
+                test[s[right]] = test[s[right],0]-1
+                if test[s[right]] < -1:
+                    right+=1
+                    left = right
+                    test = window.copy()
+
+            if s[right] not in p:
+                right+=1
+                left = right
+                test = window.copy()
+            else:
+                test[s[right]] = test[s[right],0]-1
+                if test[s[right]] < -1:
+                    right+=1
+                    left = right
+                    test = window.copy()
+
+
+
+
+
+
+
+
+        '''
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
         # set to store slinding window
         # Interate the first pointer
         # if the window size is not valid
         # increament the following pointer to make it validate
         # add to out put whenever we have a valide anagram
  
-        # anagram = Counter(p)
-        # window = dict() 
+        anagram = Counter(p)
+        window = dict() 
 
-        # follow  = 0
-        # lead = 0
-        # result = []
-        # while lead < len(s): # 0 O(s)
-        #     if s[lead] in p: # c True
-        #         window[s[lead]] = window.get(s[lead],0) + 1 # 
+        follow  = 0
+        lead = 0
+        result = []
+        while lead < len(s): # 0 O(s)
+            if s[lead] in p: # c True
+                window[s[lead]] = window.get(s[lead],0) + 1 # 
                 
-        #         while window[s[lead]] > anagram[s[lead]]: #O(p)
-        #                 window[s[follow]] -= 1
-        #                 follow +=1
+                while window[s[lead]] > anagram[s[lead]]: #O(p)
+                        window[s[follow]] -= 1
+                        follow +=1
 
-        #         if window == anagram:
-        #             result.append(follow)
-        #         lead +=1 
-        #     else:
-        #         window = dict()
-        #         lead += 1
-        #         follow = lead
-        # return result
+                if window == anagram:
+                    result.append(follow)
+                lead +=1 
+            else:
+                window = dict()
+                lead += 1
+                follow = lead
+        return result
 
         anagram = [0]* 26
         window = [0] * 26
