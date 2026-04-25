@@ -9,9 +9,9 @@ class Solution:
         '''
         charDict = Counter(s)
         print(charDict)
-        for i,char in enumerate(charDict):
+        for i,char in enumerate(s):
             if charDict[char] == 1:
-                return s.find(char)
+                return i
         return -1
 
 
