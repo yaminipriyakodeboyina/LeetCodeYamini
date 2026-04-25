@@ -20,7 +20,7 @@ class Solution:
                 
 
         '''
-
+        s = s.lower()
         l = 0
         r = len(s) -1
         while l< r:
@@ -31,7 +31,7 @@ class Solution:
                 r -= 1
                 continue
             else:
-                if s[l].lower() != s[r].lower():
+                if s[l] != s[r]:
                     return False 
                 l+=1
                 r-=1
