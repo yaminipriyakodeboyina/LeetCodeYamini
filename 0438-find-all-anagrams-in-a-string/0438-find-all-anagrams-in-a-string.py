@@ -39,6 +39,29 @@ class Solution:
 
 
         '''
+        anagram = Counter(p)
+        result = []
+        right =0
+        left = 0
+        window = dict()
+        while right < len(s):
+            if s[right] in p:
+                window[s[right]] = window.get(s[right],0)+1
+                while window[s[right]] > anagram[s[right]]:
+                    window[s[left]] -= 1
+                    left+=1
+                
+                if window == anagram:
+                    result.append(left)
+                right+=1
+            else:
+                window = dict()
+                right+=1
+                left = right
+        return result
+                        
+
+                 
         
         
         
@@ -55,45 +78,45 @@ class Solution:
         # increament the following pointer to make it validate
         # add to out put whenever we have a valide anagram
  
-        anagram = Counter(p)
-        window = dict() 
+        # anagram = Counter(p)
+        # window = dict() 
 
-        follow  = 0
-        lead = 0
-        result = []
-        while lead < len(s): # 0 O(s)
-            if s[lead] in p: # c True
-                window[s[lead]] = window.get(s[lead],0) + 1 # 
+        # follow  = 0
+        # lead = 0
+        # result = []
+        # while lead < len(s): # 0 O(s)
+        #     if s[lead] in p: # c True
+        #         window[s[lead]] = window.get(s[lead],0) + 1 # 
                 
-                while window[s[lead]] > anagram[s[lead]]: #O(p)
-                        window[s[follow]] -= 1
-                        follow +=1
+        #         while window[s[lead]] > anagram[s[lead]]: #O(p)
+        #                 window[s[follow]] -= 1
+        #                 follow +=1
 
-                if window == anagram:
-                    result.append(follow)
-                lead +=1 
-            else:
-                window = dict()
-                lead += 1
-                follow = lead
-        return result
+        #         if window == anagram:
+        #             result.append(follow)
+        #         lead +=1 
+        #     else:
+        #         window = dict()
+        #         lead += 1
+        #         follow = lead
+        # return result
 
-        anagram = [0]* 26
-        window = [0] * 26
-        result =[]
-        ns, np = len(s), len(p)
-        for char in p: 
-            anagram[ord(char)- ord('a')] += 1 #111
+        # anagram = [0]* 26
+        # window = [0] * 26
+        # result =[]
+        # ns, np = len(s), len(p)
+        # for char in p: 
+        #     anagram[ord(char)- ord('a')] += 1 #111
 
-        for i in range(ns): 
-            window[(ord(s[i]) - ord('a'))] += 1 # 12101
+        # for i in range(ns): 
+        #     window[(ord(s[i]) - ord('a'))] += 1 # 12101
 
-            if i >= np: # 4>=3
-                window[ord(s[i-np])- ord('a')] -= 1 #11001
+        #     if i >= np: # 4>=3
+        #         window[ord(s[i-np])- ord('a')] -= 1 #11001
 
-            if window == anagram:
-                result.append(i-np+1) # 0
-        return result
+        #     if window == anagram:
+        #         result.append(i-np+1) # 0
+        # return result
 
 
 
