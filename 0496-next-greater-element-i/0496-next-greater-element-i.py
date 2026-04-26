@@ -19,12 +19,7 @@ class Solution:
                 map[stack.pop()] = num
             stack.append(num)
 
-        for num in nums1:
-            if num in map:
-                result.append(map[num])
-            else:
-                result.append(-1)
-        return result
+        return [map.get(num, -1) for num in nums1]
 
 
 
