@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0198-house-robber](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0198-house-robber/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0496-next-greater-element-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0496-next-greater-element-i/) | Easy |
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -152,6 +153,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0076-minimum-window-substring](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0076-minimum-window-substring/) | Hard |
+| [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0438-find-all-anagrams-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0643-maximum-average-subarray-i/) | Easy |
 ## Design
@@ -186,6 +188,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
 ## Bucket Sort
@@ -268,9 +271,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0387-first-unique-character-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0128-longest-consecutive-sequence/) | Medium |
+## Monotonic Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
 <!---LeetCode Topics End-->
