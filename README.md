@@ -84,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0438-find-all-anagrams-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
+| [0460-lfu-cache](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0460-lfu-cache/) | Hard |
 | [0496-next-greater-element-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0496-next-greater-element-i/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
@@ -100,6 +101,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0160-intersection-of-two-linked-lists](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
+| [0460-lfu-cache](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0460-lfu-cache/) | Hard |
 | [0876-middle-of-the-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -130,6 +132,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0146-lru-cache/) | Medium |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
+| [0460-lfu-cache](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0460-lfu-cache/) | Hard |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -166,6 +169,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0146-lru-cache/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0460-lfu-cache](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0460-lfu-cache/) | Hard |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
