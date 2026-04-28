@@ -7,14 +7,19 @@ class Solution:
         2. iterate through every element in the map and 
         3.return the 1st element that has count 1
         '''
+        # charDict = Counter(s)
+        # print(charDict)
+        # for i,char in enumerate(s):
+        #     if charDict[char] == 1:
+        #         return i
+        # return -1
+
+
         charDict = Counter(s)
-        print(charDict)
         for i,char in enumerate(s):
             if charDict[char] == 1:
                 return i
         return -1
-
-
 
 
 
