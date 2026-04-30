@@ -18,7 +18,7 @@ class Solution:
         '''
 
         dummy = ListNode()
-        dummy.next=head\
+        dummy.next=head
         
         lead = follow = dummy
 
