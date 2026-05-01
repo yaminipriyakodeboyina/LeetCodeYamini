@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0198-house-robber](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0198-house-robber/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0283-move-zeroes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0283-move-zeroes/) | Easy |
 | [0496-next-greater-element-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0496-next-greater-element-i/) | Easy |
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -50,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0202-happy-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0202-happy-number/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0283-move-zeroes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0344-reverse-string/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0876-middle-of-the-linked-list/) | Easy |
