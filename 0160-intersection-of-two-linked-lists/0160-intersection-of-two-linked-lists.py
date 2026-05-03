@@ -6,17 +6,44 @@
 
 class Solution:
     def getIntersectionNode(self, headA: ListNode, headB: ListNode) -> Optional[ListNode]:
-        a = headA
-        b = headB
 
-        while a!=b:
-            if a == None:
-                a = headB
+
+        '''
+        heada and headb
+        iterate through the end of the respective list
+        exchange the pointer to the opposite list
+        we will stop if heada == headb
+        reach null
+        return null
+        '''
+        currNodeA = headA
+        currNodeB = headB
+        while currNodeA != currNodeB:
+            if currNodeA:
+                currNodeA = currNodeA.next
             else:
-                a = a.next
+                currNodeA = headB
+            if currNodeB:
+                currNodeB = currNodeB.next
+            else:
+                currNodeB = headA
             
-            if b == None:
-                b = headA
-            else:
-                b = b.next
-        return a
+        return currNodeA
+
+
+
+
+        # a = headA
+        # b = headB
+
+        # while a!=b:
+        #     if a == None:
+        #         a = headB
+        #     else:
+        #         a = a.next
+            
+        #     if b == None:
+        #         b = headA
+        #     else:
+        #         b = b.next
+        # return a
