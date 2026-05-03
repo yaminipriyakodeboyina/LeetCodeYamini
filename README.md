@@ -65,6 +65,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0035-search-insert-position](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0035-search-insert-position/) | Easy |
 | [0162-find-peak-element](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0278-first-bad-version](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0278-first-bad-version/) | Easy |
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0704-binary-search](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0704-binary-search/) | Easy |
 | [1891-cutting-ribbons](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1891-cutting-ribbons/) | Medium |
@@ -311,4 +312,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
