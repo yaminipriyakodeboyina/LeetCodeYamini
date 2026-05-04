@@ -6,12 +6,12 @@ class Solution:
         highest bound
         '''
         left = 0
-        right = len(nums)-1
+        right = len(nums)
 
         while left < right:
             mid = (left+right)//2
 
-            if nums[mid] < nums[mid+1]:
+            if mid+1 < len(nums) and nums[mid] < nums[mid+1]:
                 left = mid+1
             else:
                 right = mid
