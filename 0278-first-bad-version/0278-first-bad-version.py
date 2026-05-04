@@ -11,7 +11,7 @@ class Solution:
         left
         '''
 
-        left = 0
+        left = 1
         right = n
 
         while left < right:
