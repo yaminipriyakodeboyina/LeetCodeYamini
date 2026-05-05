@@ -6,20 +6,19 @@ class Solution:
         upper bound  <= k
         return k-nums[mid]+mid+1+mid
         '''
+        # nums[mid] - nums[mid]+mid+1 - k + 1 
+
         left = 0
         right = len(arr)
 
         while left < right:
-            mid = (left + right) // 2
+            mid = (left+right)//2 
 
-            missing = arr[mid] - mid - 1
-
-            if missing >= k:
-                right = mid
-            else:
+            if arr[mid] - mid-1 < k :
                 left = mid + 1
-
-        return left + k
+            else:
+                right = mid
+        return k+left # 2-1
 
 
 
