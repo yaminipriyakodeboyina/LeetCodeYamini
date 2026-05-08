@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0035-search-insert-position/) | Easy |
 | [0036-valid-sudoku](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0036-valid-sudoku/) | Medium |
+| [0039-combination-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0039-combination-sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0078-subsets/) | Medium |
@@ -334,6 +335,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0078-subsets/) | Medium |
 ## Bit Manipulation
