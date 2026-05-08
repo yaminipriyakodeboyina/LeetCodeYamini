@@ -15,16 +15,22 @@ class Solution:
 
         '''
 
-        def backtracking(i, path): #  [], [1][2] [3][1,2], [1,3][1,2,3][2,3][]
-            result.append(path) # [[],
+        def backtracking(i): #  [], [1][2] [3][1,2], [1,3][1,2,3][2,3][]
+            result.append(path[:]) # [[],
 
             for j in range(i+1, l): # 0, 
-                backtracking(j, path+[nums[j]]) # # [1] 
+                path.append(nums[j])
+                backtracking(j) # # [1] 
+                path.pop()
 
+        path = []
         result = [] # []
         l = len(nums)
-        backtracking(-1,[]) # -1,[]
+
+        backtracking(-1) # -1,[]
         return result
+
+        # 
 
 
 
