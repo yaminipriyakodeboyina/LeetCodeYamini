@@ -6,22 +6,71 @@
 #         self.right = right
 class Solution:
     def levelOrder(self, root: Optional[TreeNode]) -> List[List[int]]:
-        if not root:
-            return []
+
+        '''
+        bfs 
+
+        queue
+        result =[]
         queue = deque([root])
-        result = []
+
         while queue:
             l = len(queue)
-            level = []
-            for _ in range(l):      
-                node = queue.popleft()
-                level.append(node.val)
-                if node.left:
-                    queue.append(node.left)
-                if node.right:
-                    queue.append(node.right)
-            if level:
-                result.append(level)
+            currlevel = []
+            for i in range(l):
+                node = queue.pop()
+                currLvel.append(node.val)
+                queue.append(root.left)
+                queue.append(root.right)
+            result.append(currLeve;)
+
+        resurn result
+
+        '''
+       
+        result = []
+        if not root:
+            return result
+
+        queue = deque([root])
+
+        while queue:
+            l = len(queue)
+            currLevel = []
+            for i in range(l):
+                currNode = queue.popleft()
+                currLevel.append(currNode.val)
+                if currNode.left:
+                    queue.append(currNode.left)
+                if currNode.right:
+                    queue.append(currNode.right)
+
+            result.append(currLevel)
+
         return result
+
+
+
+
+
+
+
+        # if not root:
+        #     return []
+        # queue = deque([root])
+        # result = []
+        # while queue:
+        #     l = len(queue)
+        #     level = []
+        #     for _ in range(l):      
+        #         node = queue.popleft()
+        #         level.append(node.val)
+        #         if node.left:
+        #             queue.append(node.left)
+        #         if node.right:
+        #             queue.append(node.right)
+        #     if level:
+        #         result.append(level)
+        # return result
         
         
