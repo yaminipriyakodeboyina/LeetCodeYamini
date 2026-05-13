@@ -21,16 +21,10 @@ class Solution:
 
         '''
 
-        def preorder(root, d):
-            nonlocal maxDepth
+        def depth(root):
             if not root:
-                maxDepth = max(d, maxDepth)
-                return 
-            d+=1
-            preorder(root.left,d)
-            preorder(root.right,d)
-
-        maxDepth = 0
-        preorder(root,0)
-        return maxDepth
+                return 0
+            return 1+max(depth(root.left), depth(root.right))
+        return depth(root)
+        
         
