@@ -26,9 +26,9 @@ class Solution:
             if not root:
                 maxDepth = max(d, maxDepth)
                 return 
-
-            preorder(root.left,d+1)
-            preorder(root.right,d+1)
+            d+=1
+            preorder(root.left,d)
+            preorder(root.right,d)
 
         maxDepth = 0
         preorder(root,0)
