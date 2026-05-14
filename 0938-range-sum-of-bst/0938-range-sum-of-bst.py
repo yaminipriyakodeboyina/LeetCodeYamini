@@ -40,7 +40,7 @@ class Solution:
             if low <= root.val <= high:
                 total += root.val
 
-            if root.val <= high:
+            if root.val < high:
                  inorder(root.right)
             
         
