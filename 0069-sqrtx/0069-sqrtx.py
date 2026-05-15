@@ -3,7 +3,7 @@ class Solution:
 
 
         '''
-        lowest bound
+        highest bound
         '''
         left = 0
         right = x
@@ -16,6 +16,19 @@ class Solution:
             else:
                 left = mid
         return right
+
+
+        # left = 0
+        # right = x
+
+        # while left < right:
+        #     mid = (left + right)//2
+
+        #     if mid*mid >= x:
+        #         right = mid
+        #     else:
+        #         left = mid+1
+        # return left
 
 
 
