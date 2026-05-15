@@ -165,6 +165,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -278,6 +279,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0226-invert-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
@@ -296,6 +298,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0226-invert-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
