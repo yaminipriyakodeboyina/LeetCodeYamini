@@ -31,6 +31,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0238-product-of-array-except-self](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0283-move-zeroes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0283-move-zeroes/) | Easy |
+| [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0496-next-greater-element-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0496-next-greater-element-i/) | Easy |
 | [0506-relative-ranks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0506-relative-ranks/) | Easy |
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
@@ -88,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0015-3sum/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
+| [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0506-relative-ranks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0506-relative-ranks/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
@@ -108,6 +110,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0160-intersection-of-two-linked-lists](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0202-happy-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0202-happy-number/) | Easy |
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
+| [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0438-find-all-anagrams-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0460-lfu-cache](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0460-lfu-cache/) | Hard |
@@ -246,6 +249,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0004-median-of-two-sorted-arrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
@@ -256,6 +260,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0506-relative-ranks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0506-relative-ranks/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
@@ -263,11 +268,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 ## Sweep Line
@@ -420,4 +427,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 <!---LeetCode Topics End-->
