@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0162-find-peak-element](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0198-house-robber](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0198-house-robber/) | Medium |
+| [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0283-move-zeroes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0283-move-zeroes/) | Easy |
@@ -83,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0015-3sum/) | Medium |
+| [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
@@ -240,6 +242,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+| [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
@@ -248,6 +251,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
@@ -407,4 +411,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0530-minimum-absolute-difference-in-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0938-range-sum-of-bst/) | Easy |
+## Quickselect
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 <!---LeetCode Topics End-->
