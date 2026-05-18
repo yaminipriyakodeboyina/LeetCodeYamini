@@ -41,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0704-binary-search](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0704-binary-search/) | Easy |
 | [0739-daily-temperatures](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0739-daily-temperatures/) | Medium |
+| [0860-lemonade-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0860-lemonade-change/) | Easy |
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0986-interval-list-intersections](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0986-interval-list-intersections/) | Medium |
@@ -403,6 +404,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0011-container-with-most-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0011-container-with-most-water/) | Medium |
 | [0455-assign-cookies](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0455-assign-cookies/) | Easy |
 | [0767-reorganize-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0767-reorganize-string/) | Medium |
+| [0860-lemonade-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0860-lemonade-change/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
