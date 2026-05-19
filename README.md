@@ -35,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0455-assign-cookies](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0455-assign-cookies/) | Easy |
 | [0496-next-greater-element-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0496-next-greater-element-i/) | Easy |
+| [0502-ipo](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0502-ipo/) | Hard |
 | [0506-relative-ranks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0506-relative-ranks/) | Easy |
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -97,6 +98,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0455-assign-cookies](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0455-assign-cookies/) | Easy |
+| [0502-ipo](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0502-ipo/) | Hard |
 | [0506-relative-ranks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0506-relative-ranks/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0767-reorganize-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0767-reorganize-string/) | Medium |
@@ -279,6 +281,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0502-ipo](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0502-ipo/) | Hard |
 | [0506-relative-ranks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0506-relative-ranks/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0767-reorganize-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0767-reorganize-string/) | Medium |
@@ -409,6 +412,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0011-container-with-most-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0011-container-with-most-water/) | Medium |
 | [0055-jump-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0055-jump-game/) | Medium |
 | [0455-assign-cookies](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0455-assign-cookies/) | Easy |
+| [0502-ipo](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0502-ipo/) | Hard |
 | [0767-reorganize-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0767-reorganize-string/) | Medium |
 | [0860-lemonade-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0860-lemonade-change/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0976-largest-perimeter-triangle/) | Easy |
