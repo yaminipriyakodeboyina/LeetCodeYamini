@@ -10,13 +10,18 @@ class Solution:
             elif farthest <= 0:
                 return False
         
-        '''
+        # '''
 
-        farthest = 0
+        # farthest = 0
 
-        for i in range(len(nums)):
-            farthest = max(nums[i], farthest-1)
-            if farthest >= len(nums)-1-i:
-                return True
-            elif farthest <= 0:
-                return False
+        # for i in range(len(nums)):
+        #     farthest = max(nums[i], farthest-1)
+        #     if farthest >= len(nums)-1-i:
+        #         return True
+        #     elif farthest <= 0:
+        #         return False
+        lastpos = len(nums)-1
+        for i in range(len(nums)-1, -1, -1):
+            if i+nums[i] >= lastpos:
+                lastpos = i
+        return lastpos == 0
