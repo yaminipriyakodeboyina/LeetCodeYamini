@@ -1,14 +1,14 @@
 class Solution:
     def canCompleteCircuit(self, gas: List[int], cost: List[int]) -> int:
-        total_travel = 0
-        start = 0
-        curr_travel=0
+        total_gain = 0
+        curr_gain = 0
+        result = 0
         for i in range(len(gas)):
-            total_travel += gas[i]-cost[i] 
-            curr_travel += gas[i]-cost[i]  
-            if curr_travel < 0:  
-                start = i+1
-                curr_travel =0
+            total_gain += gas[i] - cost[i]
+            curr_gain += gas[i] - cost[i]
 
-        return start if total_travel>=0 else -1
-
+            if curr_gain < 0:
+                curr_gain = 0
+                result = i+1
+        
+        return result if total_gain >= 0 else -1
