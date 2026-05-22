@@ -194,6 +194,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0543-diameter-of-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
@@ -369,6 +370,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0226-invert-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0226-invert-binary-tree/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -376,6 +378,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0207-course-schedule/) | Medium |
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
 | [1791-find-center-of-star-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1791-find-center-of-star-graph/) | Easy |
+| [1971-find-if-path-exists-in-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 ## Topological Sort
 | Problem Name | Difficulty |
@@ -429,6 +432,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
