@@ -375,6 +375,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0207-course-schedule/) | Medium |
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 ## Topological Sort
 | Problem Name | Difficulty |
