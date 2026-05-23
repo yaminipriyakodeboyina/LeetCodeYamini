@@ -3,100 +3,83 @@ class Solution:
 
     def ladderLength(self, beginWord: str, endWord: str, wordList: List[str]) -> int:
 
-        def getNeiDictionary(word): # 
-            result = []
-            for neiWord in wordList:
-                mismatch = 0
-                for i in range(len(word)):
-                    if neiWord[i] != word[i]:
-                        mismatch +=1
-                    if mismatch > 1:
-                        break
-                if mismatch ==1:
-                    result.append(neiWord)
-            return result
-            
+        '''
+        start word
+
+        m*n^2. 10*5000^2.  5000*102
+
+        edgelist - > words with 1 char diff # O(nw^2)
+
+        bfs from start node O(w)
+
+        bfs 
+
+        edges -
+        iterate through each word
+        change each char * and store in the disctoionary hat *at-> hat
+        h*t -> hat , ha* -> hat
+
+        def bfs(root)
+
+        return bfs(start). 
 
 
-# n* m *n
+        edges = defaultdict(list)
 
-        queue = deque([beginWord]) # red 3 O(n)
-        visited = {beginWord} # red
-        count = 0
-        if endWord not in wordList:
-            return 0
-        while queue: #
-            count +=1 # 1
-            for i in range(len(queue)): # bed, rod, rad 
-                word = queue.popleft() 
-                if word == endWord:
-                    return count
-                for neiWord in getNeiDictionary(word):
-                    if neiWord not in visited:
-                        queue.append(neiWord)
-                        visited.add(neiWord)
+        for word in wordList:
+            for i in range(len(word)):
+                regex = word[:i]+ "*" + word[i+1:]
+                edges[regex].append(word)
+        
+        queue = deque([beginWord])
+
+        visited = set()
+        visited.add(beginWord)
+        level = 1
+        while queue:
+            for _ in range(len(queue)):
+                curr_word = queue.popleft()
+                if curr_word == endWord:
+                    return level
+
+                for i in range(len(curr_word)):
+                    regex = curr_word[:i] + "*" + curr_word[i+1:]
+                    for neiword in edge[regex]:
+                        if neiword not in visited:
+                            queue.append(neiword)
+                            visited.add(neiword)
+                level += 1
         return 0
 
-    #TC O()
-    # rot -> rod -> rat -> hat
-    # red -> bed -> bad -> bat -> hat -> hit
-    #   def gerNDictionary(word):
-    #       result
-    #       mismatch = 0
-    #       for neiWord in disctionary:
-    #           for char in neiword:
-    #                   if char not in word:
-#                       count+=1
-#                   if count > 1:
-#                           continue
-#           if count==1:
-#                   result.append(neiword)
-#         return result
-#               
-#bfs
-#   def bfs(root):
-#    queue = deque(root)
-#    visited = {root}
-#    count = 0
-#    while queue:
-#       for i in range(len(queue)):
-#           word = queue.popleft()
-#           count += 1
-#           if word == end:
-#               return count
-#           for neiWord in getNDictionary(root):
-                #if neiWord not in visited:
-                #  queue.append(neiWord)
-#     return 0
+        '''
 
-#     bfs(start)
+        edges = defaultdict(list) # []
 
+        for word in wordList: # *ot* -> hot, lot,dot
+            for i in range(len(word)):
+                regex = word[:i]+ "*" + word[i+1:] # *ot
+                edges[regex].append(word) # *ot -> hot, lot, dot
+        
+        queue = deque([beginWord]) # hit
 
-        # if endWord not in wordList:
-        #     return 0
-        # d={}
-        # for word in wordList:
-        #     for i in range(len(word)):
-        #         pattern=word[:i]+"*"+word[i+1:]
-        #         if pattern not in d:
-        #             d[pattern]=[word]
-        #         else:
-        #             d[pattern].append(word)
-        # # print(d)
-        # visited=[beginWord]
-        # q=[beginWord]
-        # level=1
-        # while q:
-        #     for i in range(len(q)):
-        #         p=q.pop(0)
-        #         if p==endWord:
-        #             return level
-        #         for i in range(len(p)): # 
-        #             pattern=p[:i]+"*"+p[i+1:]
-        #             if pattern in d:
-        #                 for nieword in d[pattern]:
-        #                     if nieword not in visited:
-        #                         q.append(nieword)
-        #                         visited.append(nieword)
-        #     level=level+1
-        # return 0
+        visited = set() # {hit}
+        visited.add(beginWord) # hot
+        level = 1 # 
+        while queue: # 
+            for _ in range(len(queue)): # 1
+                curr_word = queue.popleft() # hot
+                if curr_word == endWord: # hot == cog
+                    return level #
+
+                for i in range(len(curr_word)): # *ot
+                    regex = curr_word[:i] + "*" + curr_word[i+1:]
+                    for neiword in edges[regex]: # cog 
+                        if neiword not in visited:
+                            queue.append(neiword)
+                            visited.add(neiword)
+            level += 1
+        return 0
+
+        
+
+            
