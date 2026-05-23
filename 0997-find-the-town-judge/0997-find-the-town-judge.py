@@ -15,6 +15,8 @@ class Solution:
         edge dictionary
 
         ''' 
+        if len(trust) < n-1:
+            return -1
         outdegree = defaultdict(int) # 1-1
         indegree = defaultdict(int) # 2 - 
         for edge in trust: # 
