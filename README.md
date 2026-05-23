@@ -208,6 +208,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0543-diameter-of-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0733-flood-fill](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0733-flood-fill/) | Easy |
 | [0785-is-graph-bipartite](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0938-range-sum-of-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
@@ -304,6 +305,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0506-relative-ranks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0506-relative-ranks/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0767-reorganize-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0767-reorganize-string/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1046-last-stone-weight/) | Easy |
@@ -374,6 +376,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0152-maximum-product-subarray](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0198-house-robber/) | Medium |
 | [0509-fibonacci-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0509-fibonacci-number/) | Easy |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -391,6 +394,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0530-minimum-absolute-difference-in-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0733-flood-fill](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0733-flood-fill/) | Easy |
 | [0785-is-graph-bipartite](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0994-rotting-oranges](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
@@ -404,6 +408,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0210-course-schedule-ii/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0997-find-the-town-judge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0997-find-the-town-judge/) | Easy |
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
@@ -506,4 +511,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 <!---LeetCode Topics End-->
