@@ -77,6 +77,7 @@ class Solution:
                         if neiword not in visited:
                             queue.append(neiword)
                             visited.add(neiword)
+                    edges[regex] = []
             level += 1
         return 0
 
