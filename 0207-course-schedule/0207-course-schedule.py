@@ -48,18 +48,7 @@ class Solution:
         '''
 
 
-        def bfs(start):
-
-            queue = deque(start)
-
-            while queue:
-                curr_course = queue.popleft()
-                for nei_course in edge[curr_course]:
-                    if nei_course not in visited:
-                        indegree[nei_course] -= 1
-                        if indegree[nei_course] == 0:
-                            queue.append(nei_course)
-                            visited.add(nei_course)
+            
 
         indegree = defaultdict(int)
         edge = defaultdict(list)
@@ -68,15 +57,26 @@ class Solution:
             edge[y].append(x)
 
         start = []
-        visited = set()
+        visited = 0
         for i in range(numCourses):
             if indegree[i] == 0:
                 start.append(i)
-                visited.add(i)
-        bfs(start)
-        if sum(visited) == (((numCourses-1)*(numCourses))/2):
+                visited += 1
+        
+        queue = deque(start)
+        while queue:
+            curr_course = queue.popleft()
+            for nei_course in edge[curr_course]:
+                indegree[nei_course] -= 1
+                if indegree[nei_course] == 0:
+                    queue.append(nei_course)
+                    visited += 1
+
+        if visited == numCourses:
             return True
         return False
+
+        # TC O(n+m) SC O(n+m)
 
 
 
