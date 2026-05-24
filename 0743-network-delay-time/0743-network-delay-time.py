@@ -44,7 +44,7 @@ class Solution:
             if curr_time > min_time[curr_node]:
                 continue
             for nei_node, nei_time in edges[curr_node]:  #1,1
-                new_time = min_time[curr_node] + nei_time # 1
+                new_time = curr_time + nei_time # 1
                 if new_time < min_time[nei_node]:
                     min_time[nei_node] = new_time # 1-1
                     heapq.heappush(heap,(new_time,nei_node)) # 2, 1, 2
