@@ -35,17 +35,19 @@ class Solution:
             edges[entry[0]].append([entry[1],entry[2]]) # 2 -(1,1) 2-(3,1), 3-(4,1)
 
 
-        queue = deque([k]) 
+        heap = [(0,k)]
         min_time = [float("inf")] * (n+1)
         min_time[k] = 0
         result = float("inf")
-        while queue:
-            curr_node = queue.popleft() #(2,0,1)
+        while heap:
+            curr_time, curr_node = heapq.heappop(heap) #(2,0,1)
+            if curr_time > min_time[curr_node]:
+                continue
             for nei_node, nei_time in edges[curr_node]:  #1,1
                 new_time = min_time[curr_node] + nei_time # 1
                 if new_time < min_time[nei_node]:
                     min_time[nei_node] = new_time # 1-1
-                    queue.append(nei_node) # 2, 1, 2
+                    heapq.heappush(heap,(new_time,nei_node)) # 2, 1, 2
         result = max(min_time[1:])
         return result if result != float("inf") else -1
         
