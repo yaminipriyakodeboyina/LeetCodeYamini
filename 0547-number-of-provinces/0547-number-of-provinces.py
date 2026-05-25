@@ -72,5 +72,7 @@ class Solution:
                 if isConnected[i][j] == 1:
                     components -= union(i,j)
         return components
+
+        #TC O(n^2* alpha n)
         
         
