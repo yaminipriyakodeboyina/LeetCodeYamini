@@ -15,10 +15,8 @@ class Solution:
 
 
         '''
-        if n == 0:
-            return 0
-        if n == 1: # n == 3
-            return 1
+        if n < 2: # n == 3
+            return n
         step1 = 1 # 1
         step2 = 2 # 2
         for i in range(3, n+1): # 3,4
@@ -26,6 +24,7 @@ class Solution:
             step1 = step2 # 2
             step2 = step3 # 3
         return step2 # 3
+        # TC O(n) SC O(1)
 
 
 
