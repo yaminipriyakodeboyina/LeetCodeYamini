@@ -249,6 +249,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0976-largest-perimeter-triangle/) | Easy |
+| [1025-divisor-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1025-divisor-game/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -400,6 +401,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0509-fibonacci-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0509-fibonacci-number/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
+| [1025-divisor-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1025-divisor-game/) | Easy |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -564,4 +566,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1025-divisor-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1025-divisor-game/) | Easy |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1025-divisor-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1025-divisor-game/) | Easy |
 <!---LeetCode Topics End-->
