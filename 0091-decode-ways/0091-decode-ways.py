@@ -1,0 +1,59 @@
+class Solution:
+    def numDecodings(self, s: str) -> int:
+        '''
+        11106
+        REBOCTT
+
+        if there is string return 0
+        decode return 0
+        return the value
+
+        dynamic programing
+        memo
+        1 25
+        n = len(s)
+        word = ""
+        @cache
+        def findString(i):
+            if i >= n:
+                count+=1
+                return 1
+
+            ans = 0
+            word = word.append(char(ord('A')+int(s[i])))
+            ans += findString(i+1)
+            word.pop()
+
+            if s[i] != 0 and i+1 < n:
+                num = (int(s[i])*10)+int(s[i+1])
+                if 10 <= num <= 26:
+                word = word.append(char(ord('A')+int(num)))
+                ans+= findString(i+2)
+                word.pop()
+            return ans
+
+        '''
+
+
+       
+        @cache
+        def findString(i):
+            if i >= n:
+                return 1
+
+            ans = 0
+            num = int(s[i])
+            if 1 <= num <= 9: 
+                ans += findString(i+1)
+
+            if s[i] != 0 and i+1 < n:
+                num = (int(s[i])*10)+int(s[i+1])
+                if 10 <= num <= 26:
+                    ans += findString(i+2)
+            return ans
+        
+        n = len(s)
+        return findString(0)
+
+
+        
