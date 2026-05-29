@@ -3,11 +3,12 @@ class Solution:
 
         '''
         n = 8
-        x = 2
-        8-2 = 6
-        6 -> 8
+        x = 1
+        8-1 = 7
+        7 -> 8
 
-        x=3
+        n=7
+        x=1
         6-3 = 3
         3 -> 6
 
@@ -26,12 +27,15 @@ class Solution:
 
         '''
 
-        x = 1
-        count = 0
-        while x < n: # 2
+        # x = 1
+        # count = 0
+        # while x < n: # 2
 
-            if n%x ==0:
-                n = n-x
-            count += 1
-        return False if count % 2 == 0 else True
+        #     if n%x ==0:
+        #         n = n-x
+        #     count += 1
+        # return False if count % 2 == 0 else True
+
+
+        return True if n%2 == 0 else False
         
