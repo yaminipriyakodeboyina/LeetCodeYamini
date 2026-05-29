@@ -1,5 +1,73 @@
 class Solution:
     def numDecodings(self, s: str) -> int:
+
+        '''
+        @cache
+        def findCount(i):
+            if i >= n:
+                return 1
+            
+            num = 0
+            ans = 0
+            num = int(s[i])
+
+            if 1 <= num <= 9:
+                ans += findCount(i+1)
+
+            num = int(s[i:i+2])
+
+            if 10 <= num <= 26:
+                ans += findCount(i+2)
+
+            return ans
+
+            
+
+
+
+
+        n = len(s)
+        return findCount(0)
+        '''
+
+        @cache
+        def findCount(i):
+            if i >= n:
+                return 1
+            
+            num = 0
+            ans = 0
+            num = int(s[i])
+
+            if 1 <= num <= 9:
+                ans += findCount(i+1)
+
+            num = int(s[i:i+2])
+
+            if 10 <= num <= 26:
+                ans += findCount(i+2)
+
+            return ans
+
+            
+        n = len(s)
+        return findCount(0)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
         '''
         11106
         REBOCTT
@@ -35,29 +103,34 @@ class Solution:
         '''
 
 
+
+
+
+
+
        
         
-        def findString(i):
-            if i >= n:
-                return memo[n]
-            if memo[i] != None:
-                return memo[i]
-            ans = 0
-            num = int(s[i])
-            if 1 <= num <= 9: 
-                ans += findString(i+1)
+        # def findString(i):
+        #     if i >= n:
+        #         return memo[n]
+        #     if memo[i] != None:
+        #         return memo[i]
+        #     ans = 0
+        #     num = int(s[i])
+        #     if 1 <= num <= 9: 
+        #         ans += findString(i+1)
 
-            if s[i] != 0 and i+1 < n:
-                num = (int(s[i])*10)+int(s[i+1])
-                if 10 <= num <= 26:
-                    ans += findString(i+2)
-            memo[i] = ans
-            return ans
+        #     if s[i] != 0 and i+1 < n:
+        #         num = (int(s[i])*10)+int(s[i+1])
+        #         if 10 <= num <= 26:
+        #             ans += findString(i+2)
+        #     memo[i] = ans
+        #     return ans
         
-        n = len(s)
-        memo = [None]*(n+1)
-        memo[n] = 1
-        return findString(0)
+        # n = len(s)
+        # memo = [None]*(n+1)
+        # memo[n] = 1
+        # return findString(0)
 
 
 
