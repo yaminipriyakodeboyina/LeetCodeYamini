@@ -36,11 +36,12 @@ class Solution:
 
 
        
-        @cache
+        
         def findString(i):
             if i >= n:
-                return 1
-
+                return memo[n]
+            if memo[i] != None:
+                return memo[i]
             ans = 0
             num = int(s[i])
             if 1 <= num <= 9: 
@@ -50,10 +51,34 @@ class Solution:
                 num = (int(s[i])*10)+int(s[i+1])
                 if 10 <= num <= 26:
                     ans += findString(i+2)
+            memo[i] = ans
             return ans
         
         n = len(s)
+        memo = [None]*(n+1)
+        memo[n] = 1
         return findString(0)
+
+
+
+
+        # @cache
+        # def findString(i):
+        #     if i >= n:
+        #         return 1
+
+        #     ans = 0
+        #     num = int(s[i])
+        #     if 1 <= num <= 9: 
+        #         ans += findString(i+1)
+
+        #     if s[i] != 0 and i+1 < n:
+        #         num = (int(s[i])*10)+int(s[i+1])
+        #         if 10 <= num <= 26:
+        #             ans += findString(i+2)
+        #     return ans
+        
+        
 
 
         
