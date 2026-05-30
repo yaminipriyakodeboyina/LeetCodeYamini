@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0036-valid-sudoku](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0036-valid-sudoku/) | Medium |
 | [0039-combination-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0039-combination-sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0042-trapping-rain-water/) | Hard |
+| [0045-jump-game-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0046-permutations/) | Medium |
 | [0055-jump-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0055-jump-game/) | Medium |
 | [0078-subsets](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0078-subsets/) | Medium |
@@ -397,6 +398,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0010-regular-expression-matching](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0010-regular-expression-matching/) | Hard |
 | [0022-generate-parentheses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0022-generate-parentheses/) | Medium |
 | [0042-trapping-rain-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0042-trapping-rain-water/) | Hard |
+| [0045-jump-game-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0055-jump-game/) | Medium |
 | [0070-climbing-stairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0070-climbing-stairs/) | Easy |
 | [0091-decode-ways](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0091-decode-ways/) | Medium |
@@ -500,6 +502,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0011-container-with-most-water/) | Medium |
+| [0045-jump-game-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0055-jump-game/) | Medium |
 | [0134-gas-station](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0134-gas-station/) | Medium |
 | [0455-assign-cookies](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0455-assign-cookies/) | Easy |
