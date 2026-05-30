@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0134-gas-station](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0134-gas-station/) | Medium |
+| [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -135,6 +136,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0128-longest-consecutive-sequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0133-clone-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0133-clone-graph/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0138-copy-list-with-random-pointer/) | Medium |
+| [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
 | [0141-linked-list-cycle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0146-lru-cache/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
@@ -267,6 +269,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0091-decode-ways](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0091-decode-ways/) | Medium |
 | [0125-valid-palindrome](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0125-valid-palindrome/) | Easy |
 | [0127-word-ladder](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0127-word-ladder/) | Hard |
+| [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
 | [0269-alien-dictionary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0269-alien-dictionary/) | Hard |
 | [0344-reverse-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0344-reverse-string/) | Easy |
@@ -318,6 +321,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -403,6 +407,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0070-climbing-stairs/) | Easy |
 | [0091-decode-ways](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0091-decode-ways/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
+| [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
 | [0152-maximum-product-subarray](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0198-house-robber/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0300-longest-increasing-subsequence/) | Medium |
@@ -476,6 +481,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0070-climbing-stairs/) | Easy |
+| [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
 | [0509-fibonacci-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0509-fibonacci-number/) | Easy |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 ## Merge Sort
@@ -545,6 +551,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0046-permutations](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0078-subsets/) | Medium |
 | [0113-path-sum-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0113-path-sum-ii/) | Medium |
+| [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
 | [0797-all-paths-from-source-to-target](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
