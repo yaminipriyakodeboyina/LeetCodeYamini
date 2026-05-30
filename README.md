@@ -34,6 +34,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0269-alien-dictionary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0269-alien-dictionary/) | Hard |
 | [0283-move-zeroes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0283-move-zeroes/) | Easy |
+| [0322-coin-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0455-assign-cookies](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0455-assign-cookies/) | Easy |
 | [0463-island-perimeter](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0463-island-perimeter/) | Easy |
@@ -400,6 +401,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0152-maximum-product-subarray](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0198-house-robber/) | Medium |
+| [0322-coin-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0322-coin-change/) | Medium |
 | [0509-fibonacci-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0509-fibonacci-number/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -418,6 +420,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0210-course-schedule-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0226-invert-binary-tree/) | Easy |
 | [0269-alien-dictionary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0269-alien-dictionary/) | Hard |
+| [0322-coin-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0322-coin-change/) | Medium |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0463-island-perimeter](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0463-island-perimeter/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
