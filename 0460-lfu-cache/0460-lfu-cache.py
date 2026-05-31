@@ -14,7 +14,7 @@ class LFUCache:
         self.capacity = capacity
         self.key_to_value = {}
         self.key_to_freq = defaultdict(int)
-        self.freq_to_key = defaultdict(list)
+        self.freq_to_key = defaultdict(collections.OrderedDict)
         self.minimum = 0 
 
     def get(self, key: int) -> int:
@@ -29,12 +29,12 @@ class LFUCache:
 
         old_freq = self.key_to_freq[key]
         self.key_to_freq[key] = new_freq = old_freq + 1
-        self.freq_to_key[old_freq].remove(key)
+        self.freq_to_key[old_freq].pop(key)
         if len(self.freq_to_key[old_freq]) == 0:
             del self.freq_to_key[old_freq]
             if self.minimum == old_freq:
                 self.minimum = new_freq
-        self.freq_to_key[new_freq].append(key)
+        self.freq_to_key[new_freq][key] = 1
         return self.key_to_value[key]    
 
     def put(self, key: int, value: int) -> None:
@@ -62,12 +62,11 @@ class LFUCache:
         
         n = len(self.key_to_freq)
         if self.capacity == n:
-            removed_key = self.freq_to_key[self.minimum][0]
-            self.freq_to_key[self.minimum].remove(removed_key)
+            removed_key, _ = self.freq_to_key[self.minimum].popitem(last=False)
             del self.key_to_freq[removed_key]
             del self.key_to_value[removed_key]
         self.key_to_freq[key] = 1
-        self.freq_to_key[1].append(key)
+        self.freq_to_key[1][key] = 1
         self.minimum = 1
         self.key_to_value[key] = value
         
