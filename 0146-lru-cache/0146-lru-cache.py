@@ -3,23 +3,39 @@ from collections import OrderedDict
 class LRUCache:
 
     def __init__(self, capacity: int):
+        '''
+        capacity = 
+        ordereddict
+
+        '''
         self.capacity = capacity
-        self.cache = OrderedDict()
-
+        self.dict = collections.OrderedDict()
     def get(self, key:int) -> int:
-        if key not in self.cache:
+        '''
+        move_to_end(key,false)
+        '''
+        if key not in self.dict:
             return -1
-
-        self.cache.move_to_end(key)
-        return self.cache[key]
+        self.dict.move_to_end(key, last=False)
+        return self.dict[key]
 
     def put(self, key:int, value:int) -> None:
-        if key not in self.cache:
-            if len(self.cache) == self.capacity:
-                self.cache.popitem(last= False)
+        '''
 
-        self.cache[key] = value
-        self.cache.move_to_end(key)
+        move_to_end(False)
+
+        capacity > n
+        popiten(last==true)
+        '''
+        if self.capacity <= 0:
+            return
+        if key not in self.dict:
+            if self.capacity == len(self.dict):
+                self.dict.popitem(last=True)
+        self.dict[key] = value
+        self.dict.move_to_end(key, last=False)
+
+
         
 
 
@@ -61,4 +77,12 @@ class LRUCache:
 # # obj.put(key,value)
 
 
-# cache = LRUCache()
+cache = LRUCache(2)
+
+cache.put(1,3)
+print(cache.get(1))
+cache.put(2,4)
+cache.put(3,5)
+print(cache.get(1))
+print(cache.get(2))
+print(cache.get(3))
