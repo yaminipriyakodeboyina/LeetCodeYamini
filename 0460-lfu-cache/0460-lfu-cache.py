@@ -1,51 +1,74 @@
 class LFUCache:
 
+
+
     def __init__(self, capacity: int):
-        self.cap = capacity
-        self.key2val = {}
-        self.key2freq = {}
-        self.freq2key = collections.defaultdict(collections.OrderedDict)
-        self.minf = 0
-        
+        '''
+        capacity = 
+        key -> val
+        keys -> freq
+        freq => list[keys]
+
+        '''
+
+        self.capacity = capacity
+        self.key_to_value = {}
+        self.key_to_freq = defaultdict(int)
+        self.freq_to_key = defaultdict(list)
+        self.minimum = 0 
 
     def get(self, key: int) -> int:
-        if key not in self.key2val:
+        '''
+        key -> val else -1
+        keys -> freq + 1 = new_freq
+        freq -> [].remove(key) if it is empty del key min-> new_freq
+        new_freq ->  key
+        '''
+        if key not in self.key_to_value:
             return -1
-        
-        oldfreq = self.key2freq[key]
-        self.key2freq[key] = oldfreq + 1
-        self.freq2key[oldfreq].pop(key)
-        if not self.freq2key[oldfreq]:
-            del self.freq2key[oldfreq]
 
-        self.freq2key[oldfreq+1][key]=1
-        if self.minf not in self.freq2key:
-            self.minf +=1
-        return self.key2val[key]
+        old_freq = self.key_to_freq[key]
+        self.key_to_freq[key] = new_freq = old_freq + 1
+        self.freq_to_key[old_freq].remove(key)
+        if len(self.freq_to_key[old_freq]) == 0:
+            del self.freq_to_key[old_freq]
+            if self.minimum == old_freq:
+                self.minimum = new_freq
+        self.freq_to_key[new_freq].append(key)
+        return self.key_to_value[key]    
 
     def put(self, key: int, value: int) -> None:
-        if self.cap <= 0:
-            return
+        '''
+        get(key) +
+        put[key] -> value
+        
 
-        if key in self.key2val:
-            self.get(key)
-            self.key2val[key] = value
-            return
+        del min and | del f
 
-        if len(self.key2val) == self.cap:
-            delkey, _ = self.freq2key[self.minf].popitem(last=False)
-            del self.key2val[delkey]
-            del self.key2freq[delkey]
-        self.key2val[key] = value
-        self.key2freq[key] = 1
-        self.freq2key[1][key] = 1
-        self.minf = 1
+        if -1:
+            key -> freq 1
+            freq -> key .append(key)
+            min -> freq
+            increase capacity
+
+        '''
+        if self.capacity == 0:
+            return
+        if self.get(key) == -1:
+            n = len(self.key_to_freq)
+            if self.capacity == n:
+                removed_key = self.freq_to_key[self.minimum][0]
+                self.freq_to_key[self.minimum].remove(removed_key)
+                del self.key_to_freq[removed_key]
+                del self.key_to_value[removed_key]
+            self.key_to_freq[key] = 1
+            self.freq_to_key[1].append(key)
+            self.minimum = 1
+
+        self.key_to_value[key] = value
         
 
 
-        
-
-    # def put(self, key: int, value: int) -> None:
         
 
 
