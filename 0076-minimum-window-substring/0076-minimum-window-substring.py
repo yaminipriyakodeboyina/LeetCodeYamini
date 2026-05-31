@@ -11,20 +11,22 @@ class Solution:
         continue increment right till we get constraint right
         till we reach right to end
         return min '''
-        
+
+
         need = Counter(t)
         window = defaultdict(int)
-        left  = 0
+
+        left = 0
         result = [-1,-1]
-        min_length = float("inf")
         n = len(s)
         have = 0
+        min_length = float("inf")
         for right in range(n):
             window[s[right]] += 1
 
-            if s[right] in need and window[s[right]] == need[s[right]]:
+            if s[right] in need and need[s[right]] == window[s[right]]:
                 have += 1
-            
+
             while have == len(need):
                 if min_length > right-left+1:
                     min_length = right-left+1
@@ -33,8 +35,33 @@ class Solution:
                 if s[left] in need and window[s[left]] < need[s[left]]:
                     have -= 1
                 left += 1
-        l,r = result
+        l, r = result
         return s[l:r+1] if min_length != float("inf") else ""
+
+        
+        # need = Counter(t)
+        # window = defaultdict(int)
+        # left  = 0
+        # result = [-1,-1]
+        # min_length = float("inf")
+        # n = len(s)
+        # have = 0
+        # for right in range(n):
+        #     window[s[right]] += 1
+
+        #     if s[right] in need and window[s[right]] == need[s[right]]:
+        #         have += 1
+            
+        #     while have == len(need):
+        #         if min_length > right-left+1:
+        #             min_length = right-left+1
+        #             result = [left, right]
+        #         window[s[left]] -= 1
+        #         if s[left] in need and window[s[left]] < need[s[left]]:
+        #             have -= 1
+        #         left += 1
+        # l,r = result
+        # return s[l:r+1] if min_length != float("inf") else ""
 
 
         
