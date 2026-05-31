@@ -12,6 +12,8 @@ class Solution:
 
         text_length = len(text)
         pattern_length = len(pattern)
+
+        @cache
         def backtracking(i,j):
 
             if j == pattern_length:
