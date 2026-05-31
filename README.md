@@ -21,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0055-jump-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0055-jump-game/) | Medium |
 | [0078-subsets](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0078-subsets/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0134-gas-station](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0134-gas-station/) | Medium |
@@ -156,6 +157,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0036-valid-sudoku/) | Medium |
+| [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
 | [0463-island-perimeter](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0733-flood-fill/) | Easy |
 | [0778-swim-in-rising-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0778-swim-in-rising-water/) | Hard |
@@ -185,6 +187,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0020-valid-parentheses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
 | [0094-binary-tree-inorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0232-implement-queue-using-stacks/) | Easy |
@@ -405,6 +408,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0045-jump-game-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0055-jump-game/) | Medium |
 | [0070-climbing-stairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0070-climbing-stairs/) | Easy |
+| [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
 | [0091-decode-ways](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0091-decode-ways/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
@@ -502,6 +506,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
 | [0496-next-greater-element-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0496-next-greater-element-i/) | Easy |
 | [0739-daily-temperatures](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0739-daily-temperatures/) | Medium |
 ## Greedy
