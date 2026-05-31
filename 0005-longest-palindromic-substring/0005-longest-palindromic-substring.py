@@ -22,6 +22,8 @@ class Solution:
 
 
         n = len(s) # 5
+        if n <= 1:
+            return s
         max_length = 0 # 
         index = None #
         for i in range(len(s)-1): # babad. 1
@@ -29,7 +31,7 @@ class Solution:
             getPalindrome(i,i+1)
             getPalindrome(i,i)
     
-        return s[index[0]:index[1]+1] if index != None else s
+        return s[index[0]:index[1]+1]
                 
 
 
