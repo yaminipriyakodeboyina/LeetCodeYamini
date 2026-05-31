@@ -28,15 +28,15 @@ class Solution:
         # [1,3] [2]
         if len(nums1) > len(nums2):
             nums1, nums2 = nums2, nums1
-        m = len(nums1) # 2
-        n =  len(nums2) # 1
+        m = len(nums1) # 4
+        n =  len(nums2) # 5
 
         total = m+n # 3
         left = 0 
         right = m # 2
-        while left <= right: # 0<2
-            partitionA = (left+right)//2 # 1
-            partitionB = ((m+n+1)//2) - partitionA # 1
+        while left <= right: # 0<
+            partitionA = (left+right)//2 # 2
+            partitionB = ((m+n+1)//2) - partitionA # 5-2 = 3
 
             leftA = float("-inf") if partitionA <= 0 else nums1[partitionA-1] # 1
             leftB = float("-inf") if partitionB <= 0 else nums2[partitionB-1] # 2
