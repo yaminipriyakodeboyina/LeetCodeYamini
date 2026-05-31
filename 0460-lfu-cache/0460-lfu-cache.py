@@ -54,17 +54,21 @@ class LFUCache:
         '''
         if self.capacity == 0:
             return
-        if self.get(key) == -1:
-            n = len(self.key_to_freq)
-            if self.capacity == n:
-                removed_key = self.freq_to_key[self.minimum][0]
-                self.freq_to_key[self.minimum].remove(removed_key)
-                del self.key_to_freq[removed_key]
-                del self.key_to_value[removed_key]
-            self.key_to_freq[key] = 1
-            self.freq_to_key[1].append(key)
-            self.minimum = 1
-
+        if key in self.key_to_value:
+            self.get(key)
+            self.key_to_value[key] = value
+            return
+        
+        
+        n = len(self.key_to_freq)
+        if self.capacity == n:
+            removed_key = self.freq_to_key[self.minimum][0]
+            self.freq_to_key[self.minimum].remove(removed_key)
+            del self.key_to_freq[removed_key]
+            del self.key_to_value[removed_key]
+        self.key_to_freq[key] = 1
+        self.freq_to_key[1].append(key)
+        self.minimum = 1
         self.key_to_value[key] = value
         
 
