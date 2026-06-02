@@ -28,6 +28,7 @@ class Solution:
                     result_row = "".join(matrix_row)
                     result_matrix.append(result_row)
                 result.append(result_matrix)
+                return
 
             for col in range(n):
                 if col not in cols_used and row+col not in anti_diagnol and row - col not in diagnol :
