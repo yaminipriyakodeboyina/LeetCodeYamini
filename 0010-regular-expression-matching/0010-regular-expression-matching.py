@@ -18,7 +18,7 @@ class Solution:
         elif first_match:
             backtracking(i+1,j+1)
         '''
-
+        @cache
         def backtracking(i,j): # 0,0
             if s_size == i and p_size == j: # 0==2, 0==2
                 return True
