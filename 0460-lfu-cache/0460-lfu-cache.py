@@ -26,6 +26,8 @@ class LFUCache:
         
 
     def put(self, key: int, value: int) -> None:
+        if self.capacity == 0:
+            return 
 
         if key in self.key2val:
             self.get(key)
