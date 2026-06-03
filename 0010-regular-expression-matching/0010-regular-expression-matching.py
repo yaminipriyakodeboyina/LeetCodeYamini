@@ -1,31 +1,36 @@
 class Solution:
-    def isMatch(self, text: str, pattern: str) -> bool:
+    def isMatch(self, s: str, p: str) -> bool:
 
         '''
-        backtracking with cache
+        s[i] == p[i]
+        p[i] == "."
+        * in p[i:i+2]
 
-        1. we start with i=0, j=0
-        2. if p[j] and s[i] matches backtracking with i+1, j+1
-        3. p[i] == .  matches backtracking with i+1, j+1
-        4. j+1 == "*"  1. bactracking i, j+2 2. bactkracking i+1 
+        recursion and backtracking
+
+        backtrack
+        base case is p==n and s==n
+
+        first_match = p[j] == s[i] or p[j] =="."
+            
+        if p[j+1] == "*":
+            backtracking(i,j+2) or first_match and backtracking(i+1,j)
+        elif first_match:
+            backtracking(i+1,j+1)
         '''
 
-        text_length = len(text)
-        pattern_length = len(pattern)
+        def backtracking(i,j): # 0,0
+            if s_size == i and p_size == j: # 0==2, 0==2
+                return True
 
-        @cache
-        def backtracking(i,j):
+            first_match = i < s_size and j < p_size and (p[j] == s[i] or p[j] == ".") # True
 
-            if j == pattern_length:
-                return i == text_length
-
-            first_match = i < text_length and j < pattern_length and (pattern[j] == text[i] or pattern[j] == ".")
-
-            if j+1 < pattern_length and pattern[j+1] == "*":
+            if j+1 < p_size and p[j+1] == "*": # 1< 2
                 return backtracking(i, j+2) or (first_match and backtracking(i+1, j))
+        
+            return first_match and backtracking(i+1, j+1)
 
-            return first_match and backtracking(i+1,j+1)
-
-        return backtracking(0,0)
-       
-
+        s_size = len(s) # 2
+        p_size = len(p) # 2
+ 
+        return backtracking(0, 0) # 0,0
