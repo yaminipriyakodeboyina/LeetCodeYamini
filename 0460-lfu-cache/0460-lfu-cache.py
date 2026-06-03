@@ -5,7 +5,7 @@ class LFUCache:
         self.key2val = defaultdict(int)
         self.key2freq = defaultdict(int)
         self.freq2key = defaultdict(OrderedDict)
-        self.minimum = float("inf")
+        self.minimum = 0
         
 
     def get(self, key: int) -> int:
@@ -45,8 +45,7 @@ class LFUCache:
         self.key2freq[key] = 1
         self.freq2key[1][key] = 1
         self.freq2key[1].move_to_end(key, last=True)
-        if self.minimum > 1:
-            self.minimum = 1
+        self.minimum = 1
          
     
         
