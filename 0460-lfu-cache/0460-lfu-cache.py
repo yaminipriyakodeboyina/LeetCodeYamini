@@ -1,77 +1,52 @@
 class LFUCache:
 
-
-
     def __init__(self, capacity: int):
-        '''
-        capacity = 
-        key -> val
-        keys -> freq
-        freq => list[keys]
-
-        '''
-
-        self.capacity = capacity
-        self.key_to_value = {}
-        self.key_to_freq = defaultdict(int)
-        self.freq_to_key = defaultdict(collections.OrderedDict)
-        self.minimum = 0 
+        self.capacity  = capacity
+        self.key2val = defaultdict(int)
+        self.key2freq = defaultdict(int)
+        self.freq2key = defaultdict(OrderedDict)
+        self.minimum = float("inf")
+        
 
     def get(self, key: int) -> int:
-        '''
-        key -> val else -1
-        keys -> freq + 1 = new_freq
-        freq -> [].remove(key) if it is empty del key min-> new_freq
-        new_freq ->  key
-        '''
-        if key not in self.key_to_value:
+        if key not in self.key2val:
             return -1
 
-        old_freq = self.key_to_freq[key]
-        self.key_to_freq[key] = new_freq = old_freq + 1
-        self.freq_to_key[old_freq].pop(key)
-        if len(self.freq_to_key[old_freq]) == 0:
-            del self.freq_to_key[old_freq]
+        old_freq = self.key2freq[key]
+        self.key2freq[key] += 1
+        new_freq = self.key2freq[key]
+        self.freq2key[new_freq][key] = 1
+        del self.freq2key[old_freq][key]
+        if len(self.freq2key[old_freq]) == 0:
+            del self.freq2key[old_freq]
             if self.minimum == old_freq:
                 self.minimum = new_freq
-        self.freq_to_key[new_freq][key] = 1
-        return self.key_to_value[key]    
+        return self.key2val[key]
+
+        
 
     def put(self, key: int, value: int) -> None:
-        '''
-        get(key) +
-        put[key] -> value
-        
 
-        del min and | del f
-
-        if -1:
-            key -> freq 1
-            freq -> key .append(key)
-            min -> freq
-            increase capacity
-
-        '''
-        if self.capacity == 0:
-            return
-        if key in self.key_to_value:
+        if key in self.key2val:
             self.get(key)
-            self.key_to_value[key] = value
+            self.key2val[key] = value
             return
-        
-        
-        n = len(self.key_to_freq)
-        if self.capacity == n:
-            removed_key, _ = self.freq_to_key[self.minimum].popitem(last=False)
-            del self.key_to_freq[removed_key]
-            del self.key_to_value[removed_key]
-        self.key_to_freq[key] = 1
-        self.freq_to_key[1][key] = 1
-        self.minimum = 1
-        self.key_to_value[key] = value
-        
 
+        if self.capacity == len(self.key2val):
+            del_key, _ = self.freq2key[self.minimum].popitem(last=False)
+            if len(self.freq2key[self.minimum]) == 0:
+                del self.freq2key[self.minimum]
+            del self.key2freq[del_key]
+            del self.key2val[del_key]
 
+        self.key2val[key] = value
+        self.key2freq[key] = 1
+        self.freq2key[1][key] = 1
+        self.freq2key[1].move_to_end(key, last=True)
+        if self.minimum > 1:
+            self.minimum = 1
+         
+    
         
 
 
@@ -79,3 +54,9 @@ class LFUCache:
 # obj = LFUCache(capacity)
 # param_1 = obj.get(key)
 # obj.put(key,value)
+'''
+key -> value
+key -> freqiency
+frequency -> key
+minimum
+'''
