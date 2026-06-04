@@ -9,20 +9,37 @@ class Solution:
         """
         Do not return anything, modify root in-place instead.
         """
-        # swap
-        def validate(root, lower, higher):
+        '''
+
+                5
+            3        7
+        2       4  6    8
+        '''
+
+
+
+
+        def inOrder(root):
+            nonlocal prev, x, y
             if not root:
-                return
-            
-            if lower.val > root.val:
-                lower.val, root.val = root.val, lower.val
-            
-            if higher.val < root.val:
-                higher.val, root.val = root.val, higher.val
+                return 
+            inOrder(root.left)
+            if prev and prev.val > root.val:
+                if not x:
+                    x = prev
+                    y = root
+                else:
+                    y = root
+            prev = root
+            inOrder(root.right)
 
-            validate(root.left, lower, root)
-            validate(root.right, root, higher)
 
-        validate(root, TreeNode(float("-inf")), TreeNode(float("inf")))
+
+        prev = None
+        x,y = None, None
+        inOrder(root)
+        x.val, y.val = y.val, x.val
         return root
+
+
         
