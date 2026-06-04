@@ -227,6 +227,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0230-kth-smallest-element-in-a-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0269-alien-dictionary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0269-alien-dictionary/) | Hard |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 | [0463-island-perimeter](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0463-island-perimeter/) | Easy |
@@ -281,6 +282,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
 | [0269-alien-dictionary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0269-alien-dictionary/) | Hard |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0344-reverse-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0344-reverse-string/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0438-find-all-anagrams-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
@@ -302,6 +304,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0146-lru-cache/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0460-lfu-cache](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0460-lfu-cache/) | Hard |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -382,6 +385,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0226-invert-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
@@ -401,6 +405,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0226-invert-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
@@ -442,6 +447,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0210-course-schedule-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0226-invert-binary-tree/) | Easy |
 | [0269-alien-dictionary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0269-alien-dictionary/) | Hard |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0322-coin-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0322-coin-change/) | Medium |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0463-island-perimeter](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0463-island-perimeter/) | Easy |
