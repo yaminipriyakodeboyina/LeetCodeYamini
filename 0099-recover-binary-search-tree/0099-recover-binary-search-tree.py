@@ -30,6 +30,7 @@ class Solution:
                     y = root
                 else:
                     y = root
+                    return
             prev = root
             inOrder(root.right)
 
