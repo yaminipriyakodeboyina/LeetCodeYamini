@@ -1,47 +1,34 @@
 class Solution:
     def maximalRectangle(self, matrix: List[List[str]]) -> int:
-        '''
 
-        height[]*n
+        def cal_max_area(heights):
+            nonlocal  max_area # 1
+            stack = [-1]
 
-        min stack
-        for i in range(n):
-            while stack and stack[-1] > h[i]
-                max_area= (max_area,tack[i].pop*h)
-            stack.append(i)
-        return max_area
-
-        '''
-        def cal_max_area(height):
-            nonlocal max_area
-            stack = []
-            for i in range(cols):
-                while stack and height[stack[-1]] > height[i]:
-                    h = height[stack.pop()]
-                    prev = stack[-1] if stack else -1
-                    w = i - prev - 1
-                    max_area = max(max_area, w*h)
-                stack.append(i)
-            while stack:
-                h = height[stack.pop()]
-                prev = stack[-1] if stack else -1
-                w = cols - prev - 1
-                max_area = max(max_area, w*h)
+            for c in range(cols): # 
+                while stack[-1] != -1 and heights[stack[-1]] > heights[c]:
+                    area = heights[stack.pop()]*(c-stack[-1]-1)
+                    max_area = max(max_area, area)
+                stack.append(c)
+            while stack[-1] != -1:
+                area = heights[stack.pop()]*(len(heights)-stack[-1]-1)
+                max_area = max(max_area, area)
 
 
 
         rows = len(matrix)
         cols = len(matrix[0])
-        height = [0 for _ in range(cols)]
-        max_area = 0
 
-        for row in range(rows):
-            for col in range(cols):
-                if matrix[row][col] == "1":
-                    height[col] += int(matrix[row][col])
+        max_area = 0
+        heights = [0] * cols
+        for r in range(rows):
+            for c in range(cols):
+                if matrix[r][c] == "1":
+                    heights[c] += int(matrix[r][c]) # 1 0 1 0 0
                 else:
-                    height[col] = 0
-            cal_max_area(height)
+                    heights[c] = 0
+            cal_max_area(heights)
+
         return max_area
 
         
