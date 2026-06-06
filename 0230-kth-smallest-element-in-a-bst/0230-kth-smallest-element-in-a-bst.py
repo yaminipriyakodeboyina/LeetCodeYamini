@@ -8,34 +8,35 @@ class Solution:
     def kthSmallest(self, root: Optional[TreeNode], k: int) -> int:
 
         '''
-        def inorder(root):
-            nonlocal count, result
-            if not root or result:
-                return
-            inordre(root.left)
-            count += 1
-            if count == k:
-                result = root.val
-            inorder(root.right)
-        result = None
-        count = 0
-        inorder(root)
-        retrun result
+        do inorder traversal
+        count teach node you visit
+        and return if count == k
+            3
+        1       4
+
+
+
+
         '''
+        
 
-        def inorder(root):
-            nonlocal count, result
-            if not root or result:
+        def inorder(root): # 3
+            nonlocal count, result # 0, None
+            if not root:
                 return
-            inorder(root.left)
-            count += 1
-            if count == k:
-                result = root.val
-            inorder(root.right)
-        result = None
+                
+            if inorder(root.left): # 
+                return True
+            count +=1 # 2
+            if count == k: # 2 == 2
+                result = root
+                return True
+            return inorder(root.right)
+
         count = 0
-        inorder(root)
-        return result
+        result = None
+        inorder(root) # 3
+        return result.val
 
 
 
@@ -45,24 +46,63 @@ class Solution:
 
 
 
-        # def inOrder(root):
-        #     nonlocal count, ans
-        #     if not root or ans != None:
+
+        # '''
+        # def inorder(root):
+        #     nonlocal count, result
+        #     if not root or result:
         #         return
-            
-        #     inOrder(root.left)
-        #     if ans != None:
+        #     inordre(root.left)
+        #     count += 1
+        #     if count == k:
+        #         result = root.val
+        #     inorder(root.right)
+        # result = None
+        # count = 0
+        # inorder(root)
+        # retrun result
+        # '''
+
+        # def inorder(root):
+        #     nonlocal count, result
+        #     if not root or result:
         #         return
-        #     count +=1
-        #     if count==k:
-        #         ans = root.val
-        #         return
+        #     inorder(root.left)
+        #     count += 1
+        #     if count == k:
+        #         result = root.val
+        #     inorder(root.right)
+        # result = None
+        # count = 0
+        # inorder(root)
+        # return result
+
+
+
+
+
+
+
+
+
+        # # def inOrder(root):
+        # #     nonlocal count, ans
+        # #     if not root or ans != None:
+        # #         return
             
-        #     inOrder(root.right)
+        # #     inOrder(root.left)
+        # #     if ans != None:
+        # #         return
+        # #     count +=1
+        # #     if count==k:
+        # #         ans = root.val
+        # #         return
             
-        # ans = None
-        # count =0
-        # inOrder(root)
-        # return ans
+        # #     inOrder(root.right)
+            
+        # # ans = None
+        # # count =0
+        # # inOrder(root)
+        # # return ans
 
         
