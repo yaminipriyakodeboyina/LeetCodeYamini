@@ -30,13 +30,13 @@ class Solution:
 
             if nums[mid] == target: # 3 == 1
                 return mid
-            if nums[mid] >= nums[0]: # 3 > 1
-                if nums[0] <= target < nums[mid]: # 4  >= 0 > 7
+            if nums[mid] >= nums[left]: # 3 > 1
+                if nums[left] <= target < nums[mid]: # 4  >= 0 > 7
                     right = mid - 1
                 else:
                     left = mid + 1 # 4
             else:
-                if nums[mid] < target  <= nums[len(nums)-1]: # 3 < 1 < 5
+                if nums[mid] < target  <= nums[right]: # 3 < 1 < 5
                     left = mid + 1 #
                 else:
                     right = mid - 1 # 0
