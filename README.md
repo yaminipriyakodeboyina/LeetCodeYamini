@@ -284,6 +284,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0017-letter-combinations-of-a-phone-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0022-generate-parentheses/) | Medium |
+| [0072-edit-distance](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0076-minimum-window-substring/) | Hard |
 | [0091-decode-ways](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0091-decode-ways/) | Medium |
 | [0125-valid-palindrome](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0125-valid-palindrome/) | Easy |
@@ -435,6 +436,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0045-jump-game-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0055-jump-game/) | Medium |
 | [0070-climbing-stairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0070-climbing-stairs/) | Easy |
+| [0072-edit-distance](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0072-edit-distance/) | Medium |
 | [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
 | [0091-decode-ways](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0091-decode-ways/) | Medium |
 | [0118-pascals-triangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0118-pascals-triangle/) | Easy |
