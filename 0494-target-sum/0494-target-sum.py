@@ -15,7 +15,23 @@ class Solution:
             return dfs(i+1, target_left - nums[i]) + dfs(i+1, target_left + nums[i])
         return dfs(0, target)
 
+        # s = sum(nums) since target can be -S to S 2s+1
+        # TC O(s*n) SC O(s*n)
 
+
+
+        dp = {}
+
+        dp[0] = 1
+
+        for num in nums:
+            newdp = defaultdict(int)
+            for key, count in dp.items():
+                newdp[key-num] += count
+                newdp[key+num] +=  count
+
+            dp = newdp
+        return dp[target]
 
 
 
