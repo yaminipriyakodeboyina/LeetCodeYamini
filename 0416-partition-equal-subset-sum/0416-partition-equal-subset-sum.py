@@ -47,11 +47,11 @@ class Solution:
 
         for num in nums:
 
-            for j in range(len(dp)-1,-1,-1): # 5
-
-                if j-num >= 0: # 
-                    dp[j] = dp[j] or dp[j-num] 
+            for j in range(target,num-1,-1): # 5
+                dp[j] = dp[j] or dp[j-num] 
         return dp[target]
+
+        #TC O(n*target) SC(target)
 
 
        
