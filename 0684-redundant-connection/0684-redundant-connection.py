@@ -10,6 +10,8 @@ class Solution:
         def union(a,b):
             roota = find(a)
             rootb = find(b)
+            if roota == rootb:
+                return False
             if rank[roota] > rank[rootb]:
                 parent[rootb] = roota
             elif rank[roota] < rank[rootb]:
@@ -17,6 +19,7 @@ class Solution:
             else:
                 rank[roota] += 1
                 parent[rootb] = roota
+            return True
 
         def find(x):
             while x != parent[x]:
@@ -27,10 +30,12 @@ class Solution:
         rank = [0 for _ in range(len(edges)+1)]
 
         for edge in edges:
-            if find(edge[0]) == find(edge[1]):
+            if not union(edge[0], edge[1]):
                 return edge
-            union(edge[0], edge[1])
         return None
+
+
+        #TC. O(n*alpha(n)) SC O(n) 
 
 
 #         '''
