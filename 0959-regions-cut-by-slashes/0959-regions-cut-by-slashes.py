@@ -27,20 +27,23 @@ class Solution:
 
             if not 0 <= r < expanded_rows or not 0 <= c < expanded_cols:
                 return
-            visited.add((r,c))
+
+            if expanded_grid[r][c] == 1:
+                return
+
+            expanded_grid[r][c] = 1
+
             for dr, dc in neighbors:
-                nr, nc = r + dr, c + dc
-                if (nr,nc) not in visited and expanded_grid[r][c] == 0:
-                    dfs(nr,nc)
+                dfs(r+dr,c+dc)
 
 
             
-        visited = set()
+       
         regions =0
         neighbors = [(1,0),(0,1),(-1,0),(0,-1)]
         for r in range(expanded_rows):
             for c in range(expanded_cols):
-                if (r,c) not in visited and expanded_grid[r][c] == 0:
+                if expanded_grid[r][c] == 0:
                     dfs(r,c)
                     regions +=1
         return regions
