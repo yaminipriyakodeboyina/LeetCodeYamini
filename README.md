@@ -135,6 +135,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0976-largest-perimeter-triangle/) | Easy |
+| [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -510,6 +511,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0797-all-paths-from-source-to-target](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0997-find-the-town-judge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0997-find-the-town-judge/) | Easy |
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
+| [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | Hard |
 | [1584-min-cost-to-connect-all-points](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1615-maximal-network-rank](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1615-maximal-network-rank/) | Medium |
 | [1791-find-center-of-star-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1791-find-center-of-star-graph/) | Easy |
@@ -580,6 +582,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0721-accounts-merge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0721-accounts-merge/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0785-is-graph-bipartite](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0785-is-graph-bipartite/) | Medium |
+| [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | Hard |
 | [1584-min-cost-to-connect-all-points](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Monotonic Queue
@@ -635,6 +638,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Minimum Spanning Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | Hard |
 | [1584-min-cost-to-connect-all-points](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
@@ -644,4 +648,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1025-divisor-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1025-divisor-game/) | Easy |
+## Strongly Connected Component
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | Hard |
 <!---LeetCode Topics End-->
