@@ -17,7 +17,7 @@ class Solution:
             if rank[roota] > rank[rootb]:
                 parent[rootb] = roota
             elif rank[rootb] > rank[roota]:
-                parent[rootb] = roota
+                parent[roota] = rootb
             else:
                 rank[roota] += 1
                 parent[rootb] = roota
