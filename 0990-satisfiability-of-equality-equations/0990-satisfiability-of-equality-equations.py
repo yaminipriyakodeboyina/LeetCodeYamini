@@ -5,7 +5,8 @@ class Solution:
         
         def find(x):
             while x != parent[x]:
-                x = parent[parent[x]]
+                parent[x] = parent[parent[x]]
+                x = parent[x]
             return x
         
         def union(a,b):
@@ -16,9 +17,12 @@ class Solution:
                 return False
 
             if rank[roota] < rank[rootb]:
-                roota , rootb = rootb, roota
-            parent[rootb] = roota
-            rank[roota] += 1
+                parent[roota] = rootb
+            elif rank[rootb] < rank[roota]:
+                parent[rootb] = roota
+            else:
+                parent[rootb] = roota
+                rank[roota] += 1
             return True
 
         # nodes = set()
@@ -45,6 +49,9 @@ class Solution:
             if rootu == rootv:
                 return False
         return True
+
+
+        #time complexity O(n^2) SC O(n) or 1 since 26 chars
 
 
         
