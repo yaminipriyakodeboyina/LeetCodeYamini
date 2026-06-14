@@ -14,7 +14,8 @@ class Solution:
         #             grid[i][j] = max(grid[i-1][j], grid[i][j-1])
         # return grid[length1-1][length2-1]
 
-
+        if len(text1) < len(text2):
+            text2, text1 = text1, text2
         length1 = len(text1)+1
         length2 = len(text2)+1
         dp = [0] * length2
