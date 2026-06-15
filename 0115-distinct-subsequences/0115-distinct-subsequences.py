@@ -36,8 +36,6 @@ class Solution:
                 temp = dp[j]
                 if s[i-1] == t[j-1]:
                     dp[j] = prev+dp[j]
-                else:
-                    dp[j] = dp[j]
                 prev = temp
         return dp[len(t)]
 
