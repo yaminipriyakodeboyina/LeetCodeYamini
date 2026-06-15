@@ -300,6 +300,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0072-edit-distance](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0076-minimum-window-substring/) | Hard |
 | [0091-decode-ways](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0091-decode-ways/) | Medium |
+| [0115-distinct-subsequences](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0115-distinct-subsequences/) | Hard |
 | [0125-valid-palindrome](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0125-valid-palindrome/) | Easy |
 | [0127-word-ladder](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0127-word-ladder/) | Hard |
 | [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
@@ -457,6 +458,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0072-edit-distance](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0072-edit-distance/) | Medium |
 | [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
 | [0091-decode-ways](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0091-decode-ways/) | Medium |
+| [0115-distinct-subsequences](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0115-distinct-subsequences/) | Hard |
 | [0118-pascals-triangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0118-pascals-triangle/) | Easy |
 | [0120-triangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0120-triangle/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
