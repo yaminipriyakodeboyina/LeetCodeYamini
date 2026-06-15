@@ -13,10 +13,10 @@ class Solution:
         outdegree p 0
         [[1,2],[3,2],[4,2]]
         '''
-        if n== 0:
+        
+        if len(trust) < n-1:
             return -1
-        elif n== 1:
-            return 1
+
         indegree = defaultdict(int)
         outdegree = defaultdict(int)
 
@@ -24,8 +24,8 @@ class Solution:
             indegree[edge[1]] += 1
             outdegree[edge[0]] += 1
 
-        for person, indegree_value in indegree.items():
-            if indegree_value == n-1 and outdegree[person] == 0:
+        for person in range(1,n+1):
+            if indegree[person] == n-1 and outdegree[person] == 0:
                 return person
         return -1
 
