@@ -15,22 +15,44 @@ class Solution:
 
         '''
 
-        def backtracking(i): #  [], [1][2] [3][1,2], [1,3][1,2,3][2,3][]
-            result.append(path[:]) # [[],
+        def backtracking(i):
+            result.append(path[:])
+            if i >= len(nums):
+                return
 
-            for j in range(i+1, l): # 0, 
-                path.append(nums[j])
-                backtracking(j) # # [1] 
+            for i in range(i, len(nums)):
+                path.append(nums[i])
+                backtracking(i+1)
                 path.pop()
-
+            
+        result = [] 
         path = []
-        result = [] # []
-        l = len(nums)
-
-        backtracking(-1) # -1,[]
+        backtracking(0)
         return result
 
-        # 
+        #
+
+
+
+
+
+
+        # def backtracking(i): #  [], [1][2] [3][1,2], [1,3][1,2,3][2,3][]
+        #     result.append(path[:]) # [[],
+
+        #     for j in range(i+1, l): # 0, 
+        #         path.append(nums[j])
+        #         backtracking(j) # # [1] 
+        #         path.pop()
+
+        # path = []
+        # result = [] # []
+        # l = len(nums)
+
+        # backtracking(-1) # -1,[]
+        # return result
+
+        # # 
 
 
 
@@ -38,16 +60,16 @@ class Solution:
 
 
         
-        # def getSubsets(parent, index):
-        #     if len(parent) == len(nums) or index >= len(nums):
-        #         return
-        #     for i in range(index, len(nums)):
-        #         newSubset = parent + [nums[i]]
-        #         result.append(newSubset)
-        #         getSubsets(newSubset, i+1)
+        # # def getSubsets(parent, index):
+        # #     if len(parent) == len(nums) or index >= len(nums):
+        # #         return
+        # #     for i in range(index, len(nums)):
+        # #         newSubset = parent + [nums[i]]
+        # #         result.append(newSubset)
+        # #         getSubsets(newSubset, i+1)
 
-        # result = [[]]     
-        # getSubsets([], 0)
-        # return result
+        # # result = [[]]     
+        # # getSubsets([], 0)
+        # # return result
 
         
