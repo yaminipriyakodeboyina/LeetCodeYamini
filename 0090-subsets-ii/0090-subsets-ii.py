@@ -1,19 +1,25 @@
 class Solution:
     def subsetsWithDup(self, nums: List[int]) -> List[List[int]]:
-        result = set()
-        seq = []
+       
 
-        def getSubsets(subset, i):
-            result.add(tuple(subset))
-            if i>=len(nums):
+
+       
+
+        def backtracking(index):
+            result.append(path[:])
+            if index >= len(nums):
                 return
-
-            for j in range(i, len(nums)):
-                seq.append(nums[j])
-                getSubsets(seq, j+1)
-                seq.pop()
-        nums.sort()
-        getSubsets([], 0)
-        return list(result)
+            for i in range(index, len(nums)):
+                if i != index and nums[i] == nums[i-1]:
+                    continue
+                path.append(nums[i])
+                backtracking(i+1)
+                path.pop()
             
+
+        nums.sort()
+        result = []
+        path = []
+        backtracking(0)
+        return result
         
