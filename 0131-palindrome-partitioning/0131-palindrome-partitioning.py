@@ -3,20 +3,38 @@ class Solution:
 
         def palindrome(word):
             return word == word[::-1]
-        def backtracking(start):
-            if start == n:
-                return [[]]
-            result = []
-            for end in range(start+1, n+1):
-                if palindrome(s[start:end]):
-                    prefix = s[start:end]
-                    for rest in backtracking(end):
-                        result.append([prefix[:]]+rest)
+        # def backtracking(start):
+        #     if start == n:
+        #         return [[]]
+        #     result = []
+        #     for end in range(start+1, n+1):
+        #         if palindrome(s[start:end]):
+        #             prefix = s[start:end]
+        #             for rest in backtracking(end):
+        #                 result.append([prefix[:]]+rest)
 
-            return result
+        #     return result
                         
+        # n = len(s)
+        # return backtracking(0)
+
+
+
+
+        def backtracking(start, partition):
+            if start == n:
+                result.append(partition)
+
+            for end in range(start+1,n+1):
+                if palindrome(s[start:end]):
+                    backtracking(end, partition+[s[start:end]])
+
+            
+
+        result = []
         n = len(s)
-        return backtracking(0)
+        backtracking(0, [])
+        return result
 
 
 
