@@ -10,7 +10,7 @@ class Solution:
 
         target_sum = total_sum // k
 
-        nums.sort(reverse=True)
+        # nums.sort(reverse=True)
         memo = {}
         def backtracking(index, subsets, cur_sum):
             nonlocal mask
