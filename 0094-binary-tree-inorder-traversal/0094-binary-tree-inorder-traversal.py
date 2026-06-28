@@ -21,14 +21,31 @@ class Solution:
         retrun result
         '''
 
-        def inorder(root):
+        def preorder(root):
             if not root:
-                return
-            inorder(root.left)
-            result.append(root.val)
-            inorder(root.right)
+                return None
 
-        result =[]
-        inorder(root)
-        return result
+            
+            preorder(root.left)
+            path.append(root.val)
+            preorder(root.right)
+        path = []
+        preorder(root)
+        return path
+
+
+
+
+        # def inorder(root):
+        #     if not root:
+        #         return
+        #     inorder(root.left)
+        #     result.append(root.val)
+        #     inorder(root.right)
+
+        # result =[]
+        # inorder(root)
+        # return result
+
+        # #Tc: O(n) Sc: h O()n/
         
