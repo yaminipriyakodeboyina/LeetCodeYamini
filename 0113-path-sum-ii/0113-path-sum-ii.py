@@ -20,25 +20,40 @@ class Solution:
         dfs(root.right, total+root, path)
         '''
 
-        def inorder(root,total, path):
-            nonlocal result
+        def pathsum(root, cur_sum, path):
             if not root:
-                return
-            
+                return 
             path.append(root.val)
-            total+=root.val
-            if root.left:
-                inorder(root.left, total, path)
-            if root.right:
-                inorder(root.right, total, path)
-            if not root.left and not root.right:
-                if total == targetSum:
-                    result.append(list(path))
+            cur_sum += root.val
+            if cur_sum == targetSum and root.left==None and  root.right == None:
+                result.append(path[:])
+            found = pathsum(root.left, cur_sum, path) or pathsum(root.right, cur_sum, path)
             path.pop()
+            return 
 
         result = []
-        inorder(root, 0, [])
+        pathsum(root, 0, [])
         return result
+
+        # def inorder(root,total, path):
+        #     nonlocal result
+        #     if not root:
+        #         return
+            
+        #     path.append(root.val)
+        #     total+=root.val
+        #     if root.left:
+        #         inorder(root.left, total, path)
+        #     if root.right:
+        #         inorder(root.right, total, path)
+        #     if not root.left and not root.right:
+        #         if total == targetSum:
+        #             result.append(list(path))
+        #     path.pop()
+
+        # result = []
+        # inorder(root, 0, [])
+        # return result
 
 
 
