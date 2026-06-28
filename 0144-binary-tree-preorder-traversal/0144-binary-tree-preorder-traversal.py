@@ -1,0 +1,44 @@
+# Definition for a binary tree node.
+# class TreeNode:
+#     def __init__(self, val=0, left=None, right=None):
+#         self.val = val
+#         self.left = left
+#         self.right = right
+class Solution:
+    def preorderTraversal(self, root: Optional[TreeNode]) -> List[int]:
+
+        def preorder(root):
+            if not root:
+                return None
+
+            path.append(root.val)
+            preorder(root.left)
+            preorder(root.right)
+        path = []
+        preorder(root)
+        return path
+
+
+
+
+
+
+
+
+
+
+
+
+        # def preorder(root):
+        #     if not root:
+        #         return
+
+        #     result.append(root.val)
+        #     preorder(root.left)
+        #     preorder(root.right)
+
+        # result = []
+        # preorder(root)
+        # return result
+
+        
