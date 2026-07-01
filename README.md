@@ -81,6 +81,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0990-satisfiability-of-equality-equations](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [0994-rotting-oranges](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0994-rotting-oranges/) | Medium |
 | [0997-find-the-town-judge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0997-find-the-town-judge/) | Easy |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1046-last-stone-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1046-last-stone-weight/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
@@ -235,6 +236,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0496-next-greater-element-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0496-next-greater-element-i/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0739-daily-temperatures](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0739-daily-temperatures/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -470,6 +472,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0543-diameter-of-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0938-range-sum-of-bst/) | Easy |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -500,6 +503,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0543-diameter-of-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0938-range-sum-of-bst/) | Easy |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -654,6 +658,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
 | [0496-next-greater-element-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0496-next-greater-element-i/) | Easy |
 | [0739-daily-temperatures](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0739-daily-temperatures/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -738,6 +743,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0530-minimum-absolute-difference-in-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0938-range-sum-of-bst/) | Easy |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
