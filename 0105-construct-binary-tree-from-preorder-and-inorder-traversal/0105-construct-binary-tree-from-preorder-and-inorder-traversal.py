@@ -48,8 +48,8 @@ class Solution:
             nonlocal index
             if lower > upper:
                 return None
-            if index == n:
-                return None
+            # if index == n:
+            #     return None
             
             val = preorder[index]
             index+=1
