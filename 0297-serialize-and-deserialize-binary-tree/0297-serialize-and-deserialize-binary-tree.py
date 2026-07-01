@@ -29,6 +29,23 @@ node.left = preOrder(i+1)
 node.right = preorder(i+1)
 
 return root
+
+Serialize
+preorder traversal to change string
+
+root, left, right
+add val as string and "None" none
+result string
+
+deserialization:
+
+string
+val = result[index]
+index+=1
+root.val = int(val)
+root.left = preoreder()
+root.right = preoder()
+
 '''
 
 class Codec:
@@ -40,22 +57,39 @@ class Codec:
         :rtype: str
         """
 
-        # dfs
-        def dfs(root):
+        def preorder(root):
+
             if not root:
                 result.append("None")
                 return
+            
             result.append(str(root.val))
-            dfs(root.left)
-            dfs(root.right)
+            preorder(root.left)
+            preorder(root.right)
+
 
         result = []
-        dfs(root)
-        print(result)
+        preorder(root)
         return ",".join(result)
-
-
         
+        '''
+            10
+        3       5
+    2      N   N    7 
+
+    result = 10, 3, 2, None, None, None, 5, None, 7, None, None
+
+        index - 2    n = 11
+        val - 10
+
+        10
+    3       5
+2     N   N     7
+N N          N       N
+
+
+
+        '''
 
     def deserialize(self, data):
         """Decodes your encoded data to tree.
@@ -63,18 +97,24 @@ class Codec:
         :type data: str
         :rtype: TreeNode
         """
-        def dfs(queue):
-            val = queue.popleft()
+        def  preorder():
+            nonlocal index
+            if index == n:
+                return None
+            val = data[index]
+            index +=1
             if val == "None":
                 return None
-            node = TreeNode(val)
-            node.left = dfs(queue)
-            node.right = dfs(queue)
-            return node
             
+            root = TreeNode(int(val))
+            root.left = preorder()
+            root.right = preorder()
+            return root
+        data = data.split(",")
+        n = len(data)
+        index = 0
+        return preorder()
 
-        queue = deque(data.split(","))
-        return dfs(queue)
         
 
 # Your Codec object will be instantiated and called as such:
