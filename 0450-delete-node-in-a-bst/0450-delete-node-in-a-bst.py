@@ -7,41 +7,44 @@
 class Solution:
     def deleteNode(self, root: Optional[TreeNode], key: int) -> Optional[TreeNode]:
 
-        def successor(root):
-            root = root.right
+       
 
+        def predecessor(root):
+            if not root or root.left == None:
+                return None
+
+            root = root.left
+            while root.right != None:
+                root = root.right
+
+            return root.val
+
+        def successor(root):
+            if not root or root.right == None:
+                return None
+
+            root = root.right
             while root.left != None:
                 root = root.left
             return root.val
 
-        def predecessor(root):
-            root = root.left
-
-            while root.right != None:
-                root = root.right
-            return root.val
-
-        def deleteNode(root, key):
+        def delete_node(root, k):
             if not root:
                 return None
-            if root.val < key:
-                root.right = deleteNode(root.right, key)
-            elif root.val > key:
-                root.left = deleteNode(root.left, key)
+            if root.val > k:
+                root.left = delete_node(root.left, k)
+            elif root.val < k:
+                root.right = delete_node(root.right, k)
             else:
                 if not root.left and not root.right:
-                    root = None
+                    return None
                 elif root.right:
                     root.val = successor(root)
-                    root.right = deleteNode(root.right, root.val)
+                    root.right = delete_node(root.right, root.val)
                 else:
                     root.val = predecessor(root)
-                    root.left = deleteNode(root.left, root.val)
+                    root.left = delete_node(root.left, root.val)
             return root
-        return deleteNode(root, key)
 
+        return delete_node(root, key)
 
-
-            
-
-        
