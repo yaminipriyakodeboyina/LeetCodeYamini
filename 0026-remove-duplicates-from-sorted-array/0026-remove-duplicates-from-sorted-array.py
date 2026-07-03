@@ -1,20 +1,10 @@
-class Solution(object):
-    def removeDuplicates(self, nums):
-        """
-        :type nums: List[int]
-        :rtype: int
-        """
+class Solution:
+    def removeDuplicates(self, nums: List[int]) -> int:
+
         i = 0
-        j = 1
-
-        while (j<len(nums)):
+        for j in range(len(nums)):
             if nums[i] != nums[j]:
-                i += 1
+                i+=1
                 nums[i] = nums[j]
-            j +=1
-
         return i+1
-
-            
-    
-    
+        
