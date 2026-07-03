@@ -32,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0128-longest-consecutive-sequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0134-gas-station](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0134-gas-station/) | Medium |
 | [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
+| [0149-max-points-on-a-line](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -168,6 +169,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
 | [0141-linked-list-cycle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0146-lru-cache/) | Medium |
+| [0149-max-points-on-a-line](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0160-intersection-of-two-linked-lists](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0202-happy-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0202-happy-number/) | Easy |
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
@@ -312,6 +314,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0002-add-two-numbers](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0002-add-two-numbers/) | Medium |
 | [0069-sqrtx](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0070-climbing-stairs/) | Easy |
+| [0149-max-points-on-a-line](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0172-factorial-trailing-zeroes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0202-happy-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0202-happy-number/) | Easy |
@@ -757,6 +760,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0149-max-points-on-a-line](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
