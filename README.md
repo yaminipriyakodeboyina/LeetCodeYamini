@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
+| [0088-merge-sorted-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0088-merge-sorted-array/) | Easy |
 | [0090-subsets-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0090-subsets-ii/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0118-pascals-triangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0118-pascals-triangle/) | Easy |
@@ -111,6 +112,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0075-sort-colors/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
+| [0088-merge-sorted-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0142-linked-list-cycle-ii/) | Medium |
@@ -153,6 +155,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0015-3sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0015-3sum/) | Medium |
 | [0075-sort-colors](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0088-merge-sorted-array/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
