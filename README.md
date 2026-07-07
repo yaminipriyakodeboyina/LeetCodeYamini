@@ -81,6 +81,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0815-bus-routes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0815-bus-routes/) | Hard |
 | [0860-lemonade-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0860-lemonade-change/) | Easy |
 | [0864-shortest-path-to-get-all-keys](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
+| [0875-koko-eating-bananas](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
 | [0944-delete-columns-to-make-sorted](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0944-delete-columns-to-make-sorted/) | Easy |
@@ -154,6 +155,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0704-binary-search](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0704-binary-search/) | Easy |
 | [0778-swim-in-rising-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0778-swim-in-rising-water/) | Hard |
+| [0875-koko-eating-bananas](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1631-path-with-minimum-effort](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1891-cutting-ribbons](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1891-cutting-ribbons/) | Medium |
