@@ -37,8 +37,6 @@ class Solution:
 
 
         '''
-        if len(nums) == 1:
-            return nums[0] == target
 
         left = 0
         right = len(nums)-1
