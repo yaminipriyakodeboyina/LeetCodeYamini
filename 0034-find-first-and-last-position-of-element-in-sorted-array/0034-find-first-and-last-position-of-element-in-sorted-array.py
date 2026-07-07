@@ -16,10 +16,8 @@ class Solution:
             right = len(nums) -1
             while left < right:
                 mid = (left+right)//2
-                if nums[mid] == target:
-                    right =  mid
-                elif nums[mid] > target:
-                    right = mid-1
+                if nums[mid] >= target:
+                    right = mid
                 else:
                     left = mid + 1
             return  left if nums and nums[left] == target else -1
@@ -29,12 +27,10 @@ class Solution:
             right = len(nums) -1
             while left < right:
                 mid = ((left+right)//2) + 1
-                if nums[mid] == target:
+                if nums[mid] <= target:
                     left = mid
                 elif nums[mid] > target:
                     right = mid -1
-                else:
-                    left = mid+1
             return right if nums and nums[right] == target else -1
 
         lowest = findLowestBound()
