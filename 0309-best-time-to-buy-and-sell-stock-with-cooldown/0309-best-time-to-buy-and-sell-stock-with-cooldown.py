@@ -1,19 +1,28 @@
 class Solution:
     def maxProfit(self, prices: List[int]) -> int:
-        @cache
-        def dp(i, holding, cooldown):
-            
-            if i == len(prices):
-                return 0
-            if cooldown:
-                return dp(i+1, holding, False)
-            skip = dp(i+1, holding, cooldown)
-            sell,buy=0,0
-            if holding:
-                sell = prices[i] + dp(i+1, False, True)
-            else:
-                buy = -prices[i] + dp(i+1, True, False)
-            
-            return max(skip, buy, sell)
-            
-        return dp(0, False, False)
+
+        '''
+        prices
+        buy  sell 1cool off 
+        dynamic
+
+        i, buy, sell cool
+        '''
+        for i in range(len(prices)):
+            hold = float("-inf")
+            sold = 0
+            rest = 0
+
+            for price in prices:
+                prev_hold = hold
+                prev_sold = sold
+                prev_rest = rest
+
+                hold = max(prev_hold, prev_rest - price)
+                sold = prev_hold + price
+                rest = max(prev_rest, prev_sold)
+
+            return max(sold, rest)
+
+
+        
