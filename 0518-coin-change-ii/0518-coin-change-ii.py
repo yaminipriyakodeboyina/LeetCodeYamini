@@ -10,10 +10,6 @@ class Solution:
                 return 0
             count = 0
 
-            # for j in range(i, len(coin)):
-            #     count += bactracking(j, cur_sum+coins[i])
-            #     count += bactracking(j, cur_sum)
-
             count+=bactracking(i, cur_sum+coins[i])
             count+=bactracking(i+1, cur_sum)
             return count
