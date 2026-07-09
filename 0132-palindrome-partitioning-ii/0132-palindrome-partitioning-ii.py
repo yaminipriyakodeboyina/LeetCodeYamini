@@ -1,20 +1,116 @@
 from functools import cache
 class Solution:
     def minCut(self, s: str) -> int:
-        n = len(s)
-        def palidrome(word):
-            return word == word[::-1] 
 
         @cache
-        def recursion(start):
-            if start == n:
-                return -1
-            result =float("inf")
-            for end in range(start, n):
-                if palidrome(s[start:end+1]):
-                    result = min(result, 1+recursion(end+1))
+        def backtracking(i):
+
+            if i >= len(s)-1:
+                return 0
+            result = float("inf")
+            for j in range(i, len(s)):
+                if s[i:j+1] == s[i:j+1][::-1]:
+                    if j==len(s)-1:
+                        result = min(result,0)
+                    else:
+                        result = min(backtracking(j+1)+1, result)
             return result
-        return recursion(0)
+        
+        
+        return backtracking(0)
+
+        '''
+        
+                aab
+
+        a|ab    aa|b       aab  
+
+    a|a|b                   
+
+
+
+
+
+        '''
+
+
+        def backtracking(i):
+            nonlocal result, cuts
+            if i == len(s):
+                result = min(result, cuts)
+                return
+
+            for j in range(i, len(s)):
+                if s[i:j+1] == s[i:j+1:-1]:
+                    cuts+=1
+                    backtracking(j+1)
+                    cuts-=1
+
+        cuts= 0
+        result = float("inf")
+        backtracking(0)
+        return result-1
+
+
+
+
+
+
+
+
+
+
+
+
+
+    #    '''
+    #     n = len(s)
+    #     # palindrome[i][j] = True if s[i:j+1] is palindrome
+    #     palindrome = [[False] * n for _ in range(n)]
+
+    #     for end in range(n):
+    #         for start in range(end + 1):
+    #             if s[start] == s[end] and (end - start <= 2 or palindrome[start + 1][end - 1]):
+    #                 palindrome[start][end] = True
+
+    #     # dp[i] = minimum cuts needed for s[0:i+1]
+    #     dp = [0] * n
+
+    #     for end in range(n):
+    #         if palindrome[0][end]:
+    #             dp[end] = 0
+    #         else:
+    #             dp[end] = end
+    #             for start in range(1, end + 1):
+    #                 if palindrome[start][end]:
+    #                     dp[end] = min(dp[end], dp[start - 1] + 1)
+
+    #     return dp[n - 1]
+    #    '''
+
+    #     n = len(s)
+
+    #     palindrome = [[False]*n for _ in range(n)]
+
+    #     for end in range(n):
+    #         for start in range(end+1):
+    #             if s[start] == s[end] and end-start <= 2 or palindrome[start+1][end-1]:
+    #                 palindrome[start][end] = True
+
+    #     dp = [0]*n
+
+    #     while end in range(n):
+    #         if palindrome[0][end]:
+    #             dp[end] = 0
+    #         else:
+    #             for start in range(1, end+1):
+    #                 if palindrome[start][end]:
+    #                     dp[end] = min(dp[end], dp[start - 1] + 1)
+    #     return dp[n-1]
+
+
+
+        
                     
 
 
