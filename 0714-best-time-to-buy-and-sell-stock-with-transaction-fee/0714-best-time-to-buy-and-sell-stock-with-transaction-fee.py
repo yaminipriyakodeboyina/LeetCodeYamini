@@ -1,19 +1,15 @@
 class Solution:
     def maxProfit(self, prices: List[int], fee: int) -> int:
-        @cache
-        def dp(i, holding):
-            
-            if i == len(prices):
-                return 0
-            
-            skip = dp(i+1, holding)
-            sell,buy=0,0
-            if holding:
-                sell = prices[i] + dp(i+1, False) - fee
-            else:
-                buy = -prices[i] + dp(i+1, True)
-            
-            return max(skip, buy, sell)
-            
-        return dp(0, False)
         
+        hold = -prices[0]
+
+        cash = 0
+
+        for price in prices:
+
+            prev_hold = hold
+            prev_cash = cash
+
+            hold = max(prev_hold, prev_cash-price)
+            cash = max(prev_cash, prev_hold+price-fee)
+        return cash
