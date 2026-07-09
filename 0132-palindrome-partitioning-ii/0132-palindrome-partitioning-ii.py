@@ -2,6 +2,17 @@ from functools import cache
 class Solution:
     def minCut(self, s: str) -> int:
 
+
+        def is_pal():
+            n= len(s)
+            pal = [[False]*n for _ in range(n)]
+            for end in range(n):
+                for start in range(end+1):
+                    if s[start] == s[end]:
+                        if end-start <=2 or pal[start+1][end-1]:
+                            pal[start][end] = True
+            return pal
+
         @cache
         def backtracking(i):
 
@@ -9,14 +20,14 @@ class Solution:
                 return 0
             result = float("inf")
             for j in range(i, len(s)):
-                if s[i:j+1] == s[i:j+1][::-1]:
+                if pal[i][j]:
                     if j==len(s)-1:
                         result = min(result,0)
                     else:
                         result = min(backtracking(j+1)+1, result)
             return result
         
-        
+        pal = is_pal()
         return backtracking(0)
 
         '''
