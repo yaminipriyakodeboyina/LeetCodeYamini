@@ -5,45 +5,23 @@
 #         self.next = next
 class Solution:
     def mergeTwoLists(self, list1: Optional[ListNode], list2: Optional[ListNode]) -> Optional[ListNode]:
-        '''
+            
+        result = p3 = ListNode(0,None)
 
-        dummy = ListNode(0,None)
-        head=dummy
+        p1 = list1 
+        p2 = list2
 
-        while list2 and list2:
-            if list1.val > list2.val:
-                head.next = list1
-                list1. = list1.next
-                head = head.next
-        if list1:
-            head.next = list1
-
-        if list2:
-            head.next = list2
-
-        return dummy.next
-
-        '''
-        dummy = ListNode()
-
-        head= dummy # 1->1->2->3->4
-
-        while list2 and list1: # [].  [4]
-            if list1.val < list2.val:  #  4< 3
-                head.next = list1 # 
-                list1 = list1.next #
+        while p1!=None and p2!=None:
+            if p1.val < p2.val:
+                result.next = p1
+                p1=p1.next
+                result = result.next
             else:
-                head.next = list2 # 
-                list2 = list2.next #
-            head = head.next
-
-        if list1:
-            head.next = list1
-
-        if list2:
-            head.next = list2
-
-        return dummy.next
-
-        
-        
+                result.next=p2
+                p2=p2.next
+                result=result.next
+        if p1:
+            result.next = p1
+        if p2:
+            result.next=p2
+        return p3.next
