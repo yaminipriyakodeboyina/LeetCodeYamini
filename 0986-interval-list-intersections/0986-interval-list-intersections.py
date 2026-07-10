@@ -10,7 +10,7 @@ class Solution:
 
                 if max_start <= min_end:
                     result.append([max_start, min_end])
-                if min_end == firstList[i][1]:
+                if firstList[i][1] < secondList[j][1]:
                     i+=1
                 else:
                     j+=1
