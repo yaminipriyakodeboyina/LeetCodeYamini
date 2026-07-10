@@ -107,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1091-shortest-path-in-binary-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1094-car-pooling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1094-car-pooling/) | Medium |
 | [1095-find-in-mountain-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1095-find-in-mountain-array/) | Hard |
+| [1229-meeting-scheduler](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1229-meeting-scheduler/) | Medium |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
 | [1539-kth-missing-positive-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1570-dot-product-of-two-sparse-vectors/) | Medium |
@@ -148,6 +149,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0876-middle-of-the-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0986-interval-list-intersections](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0986-interval-list-intersections/) | Medium |
+| [1229-meeting-scheduler](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1229-meeting-scheduler/) | Medium |
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1570-dot-product-of-two-sparse-vectors/) | Medium |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2406-divide-intervals-into-minimum-number-of-groups/) | Medium |
 ## Binary Search
@@ -199,6 +201,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1094-car-pooling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1094-car-pooling/) | Medium |
+| [1229-meeting-scheduler](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1229-meeting-scheduler/) | Medium |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | Hard |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2406-divide-intervals-into-minimum-number-of-groups/) | Medium |
 ## Hash Table
