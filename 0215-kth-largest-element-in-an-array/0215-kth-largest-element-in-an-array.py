@@ -14,7 +14,7 @@ class Solution:
         for num in nums:
             if len(heap) < k:
                 heapq.heappush(heap, num)
-            elif len(heap) >= k and heap[0] < num:
+            elif heap[0] < num:
                 heapq.heappop(heap)
                 heapq.heappush(heap, num)
         return heap[0]
