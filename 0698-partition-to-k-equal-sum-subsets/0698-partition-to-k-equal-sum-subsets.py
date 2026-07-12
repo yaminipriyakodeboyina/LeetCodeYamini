@@ -12,12 +12,10 @@ class Solution:
 
         memo = {}
         mask = 0
-        nums.sort(reverse = True)
+        # nums.sort(reverse = True)
         def backtracking(index, count, cur_sum):
             nonlocal mask
-            # if index == n:
-            #     if count == k and cur_sum == 0:
-                    # return True
+            
             if count == k-1:
                 return True
             if cur_sum > target:
