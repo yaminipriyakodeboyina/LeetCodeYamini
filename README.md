@@ -62,6 +62,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0322-coin-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0399-evaluate-division](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0399-evaluate-division/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0416-partition-equal-subset-sum/) | Medium |
@@ -169,6 +170,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0278-first-bad-version](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0704-binary-search](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0704-binary-search/) | Easy |
@@ -190,6 +192,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
 | [0253-meeting-rooms-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0455-assign-cookies](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0455-assign-cookies/) | Easy |
 | [0502-ipo](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0502-ipo/) | Hard |
 | [0506-relative-ranks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0506-relative-ranks/) | Easy |
@@ -251,6 +254,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0037-sudoku-solver](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0037-sudoku-solver/) | Hard |
 | [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
 | [0221-maximal-square](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0221-maximal-square/) | Medium |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0463-island-perimeter](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0733-flood-fill/) | Easy |
 | [0778-swim-in-rising-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0778-swim-in-rising-water/) | Hard |
@@ -487,6 +491,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0253-meeting-rooms-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0502-ipo](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0502-ipo/) | Hard |
 | [0506-relative-ranks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0506-relative-ranks/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
