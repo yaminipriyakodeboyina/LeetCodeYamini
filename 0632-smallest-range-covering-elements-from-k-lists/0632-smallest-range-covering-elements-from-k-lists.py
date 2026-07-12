@@ -15,7 +15,7 @@ class Solution:
         best_max = curr_max
         # list_dict = defaultdict(int)
         # min_val, max_val = float("inf"), float("-inf")
-        while min_heap:
+        while True:
             curr_min, i, j = heapq.heappop(min_heap)
             curr_range = curr_max - curr_min
             if curr_range < min_range:
