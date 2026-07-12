@@ -36,18 +36,38 @@ class Solution:
 
         '''
 
+        # @cache
+        # def backtracking(i, curr_sum):
+            
+        #     if curr_sum == target:
+        #         return True
+
+        #     if i == len(nums) or curr_sum>target:
+        #         return False
+
+
+        #     for j in range(i, len(nums)):
+        #         return (backtracking(j+1, curr_sum + nums[j]) or backtracking(j+1, curr_sum))
+            
+        # total_sum = sum(nums)
+        # if total_sum %2 != 0:
+        #     return False
+        # target = total_sum //2
+        # return backtracking(0,0)
+
+
         @cache
         def backtracking(i, curr_sum):
             
             if curr_sum == target:
                 return True
 
-            if i == len(nums) or curr_sum>target:
+            if i == len(nums) or curr_sum>=target:
                 return False
 
 
-            for j in range(i, len(nums)):
-                return (backtracking(j+1, curr_sum + nums[j]) or backtracking(j+1, curr_sum))
+            
+            return (backtracking(i+1, curr_sum + nums[i]) or backtracking(i+1, curr_sum))
             
         total_sum = sum(nums)
         if total_sum %2 != 0:
