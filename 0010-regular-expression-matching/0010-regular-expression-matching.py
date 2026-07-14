@@ -42,13 +42,17 @@ class Solution:
         def backtracking(i,j):
             if len(p) == j:
                 return len(s) == i
-
+            result = False
             first_match = i < len(s) and (s[i] == p[j] or p[j] == ".")
+            result = first_match and backtracking(i+1,j+1)
+            if result:
+                return True
 
             if j+1 < len(p) and p[j+1] == "*":
                 return backtracking(i, j+2) or (first_match and backtracking(i+1,j) )
 
-            return first_match and backtracking(i+1,j+1)
+            return result
+
 
 
 
