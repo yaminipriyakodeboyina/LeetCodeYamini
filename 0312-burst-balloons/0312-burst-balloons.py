@@ -40,7 +40,7 @@ class Solution:
 
             if left+1 == right:
                 return 0
-            max_val = float("-inf")
+            max_val = 0
             for i in range(left+1, right):
                 total = burstballons(left,i)
                 total += (nums[left] * nums[i] * nums[right])
@@ -55,7 +55,29 @@ class Solution:
         '''
         0,5
 
+        Time complexity: https://chatgpt.com/share/6a5859c9-7434-83e8-8c2d-561e4148dddb
+
+        without memo
+        T(n) = sigma T(k) + T(n-k-1)
+             k = 0 to n-1
+            = 2(T[0]+T[1]...T[n-1])
+            
+        T(n-1) = 2(T(0)+T(1)...T(n-2))
+        T(n) = T(n-1) + 2T(n-1)
+        T(n) = 3T(n-1)
+        3^n
+        space : recursion stack O(n)
+
+
+
+        with memo n(n^2) = n^3
+        space n^2
+
+
+
         '''
+
+
 
 
 
