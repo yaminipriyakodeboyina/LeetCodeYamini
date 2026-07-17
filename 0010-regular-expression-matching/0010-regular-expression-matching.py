@@ -33,7 +33,7 @@ class Solution:
 
         '''
 
-
+        @cache
         def dp(i,j):
 
             if j == len(p): #  0==2
