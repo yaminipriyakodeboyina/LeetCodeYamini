@@ -396,6 +396,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0202-happy-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0202-happy-number/) | Easy |
 | [0241-different-ways-to-add-parentheses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0282-expression-add-operators](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0282-expression-add-operators/) | Hard |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 | [0509-fibonacci-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0509-fibonacci-number/) | Easy |
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -638,6 +639,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0312-burst-balloons](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0312-burst-balloons/) | Hard |
 | [0322-coin-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0322-coin-change/) | Medium |
 | [0337-house-robber-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0337-house-robber-iii/) | Medium |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 | [0392-is-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0392-is-subsequence/) | Easy |
 | [0410-split-array-largest-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0416-partition-equal-subset-sum/) | Medium |
@@ -897,6 +899,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 | [1025-divisor-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1025-divisor-game/) | Easy |
 ## Strongly Connected Component
 | Problem Name | Difficulty |
