@@ -70,6 +70,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0455-assign-cookies](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0455-assign-cookies/) | Easy |
 | [0463-island-perimeter](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0463-island-perimeter/) | Easy |
 | [0473-matchsticks-to-square](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0473-matchsticks-to-square/) | Medium |
+| [0486-predict-the-winner](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0486-predict-the-winner/) | Medium |
 | [0494-target-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0494-target-sum/) | Medium |
 | [0496-next-greater-element-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0496-next-greater-element-i/) | Easy |
 | [0502-ipo](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0502-ipo/) | Hard |
@@ -326,6 +327,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0206-reverse-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0241-different-ways-to-add-parentheses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0486-predict-the-winner](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0509-fibonacci-number/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -397,6 +399,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0241-different-ways-to-add-parentheses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0282-expression-add-operators](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0282-expression-add-operators/) | Hard |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
+| [0486-predict-the-winner](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0509-fibonacci-number/) | Easy |
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -644,6 +647,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0410-split-array-largest-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0473-matchsticks-to-square](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0473-matchsticks-to-square/) | Medium |
+| [0486-predict-the-winner](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0486-predict-the-winner/) | Medium |
 | [0494-target-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0494-target-sum/) | Medium |
 | [0509-fibonacci-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0509-fibonacci-number/) | Easy |
 | [0516-longest-palindromic-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0516-longest-palindromic-subsequence/) | Medium |
@@ -900,6 +904,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
+| [0486-predict-the-winner](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0486-predict-the-winner/) | Medium |
 | [1025-divisor-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1025-divisor-game/) | Easy |
 ## Strongly Connected Component
 | Problem Name | Difficulty |
