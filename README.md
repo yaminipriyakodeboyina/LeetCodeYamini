@@ -442,6 +442,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0438-find-all-anagrams-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
+| [0664-strange-printer](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0664-strange-printer/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0721-accounts-merge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0721-accounts-merge/) | Medium |
@@ -657,6 +658,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0516-longest-palindromic-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0518-coin-change-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0518-coin-change-ii/) | Medium |
 | [0646-maximum-length-of-pair-chain](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
+| [0664-strange-printer](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0664-strange-printer/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
