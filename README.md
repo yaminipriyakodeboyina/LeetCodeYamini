@@ -421,6 +421,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0044-wildcard-matching](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0044-wildcard-matching/) | Hard |
 | [0072-edit-distance](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0076-minimum-window-substring/) | Hard |
+| [0087-scramble-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0087-scramble-string/) | Hard |
 | [0091-decode-ways](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0091-decode-ways/) | Medium |
 | [0097-interleaving-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0097-interleaving-string/) | Medium |
 | [0115-distinct-subsequences](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0115-distinct-subsequences/) | Hard |
@@ -625,6 +626,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0070-climbing-stairs/) | Easy |
 | [0072-edit-distance](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0072-edit-distance/) | Medium |
 | [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
+| [0087-scramble-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0087-scramble-string/) | Hard |
 | [0091-decode-ways](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0091-decode-ways/) | Medium |
 | [0097-interleaving-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0097-interleaving-string/) | Medium |
 | [0115-distinct-subsequences](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0115-distinct-subsequences/) | Hard |
