@@ -18,16 +18,16 @@ class Solution:
         (()(())(
 
         (())
-)
+
         -1
         '''
 
         stack = []
+
         stack.append(-1)
         max_so_far = 0
-        curr = 0
-        for i,char in enumerate(s):
-            if char == "(":
+        for i in range(len(s)):
+            if s[i] == "(":
                 stack.append(i)
             else:
                 stack.pop()
@@ -35,7 +35,6 @@ class Solution:
                     stack.append(i)
                 else:
                     max_so_far = max(max_so_far, i-stack[-1])
-                
         return max_so_far
 
 
