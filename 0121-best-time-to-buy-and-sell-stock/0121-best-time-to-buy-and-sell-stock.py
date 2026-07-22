@@ -1,17 +1,49 @@
 class Solution:
     def maxProfit(self, prices: List[int]) -> int:
 
-        bday = prices[0]
-        sday = prices[0]
-        result = 0
+        '''
 
-        for i in range(1,len(prices)):
-            if prices[i] < bday:
-                bday = prices[i]
+        3,2,4,1
+
+        b = 3
+        s = 3
+
+        b = 2
+        s = 4
+
+        2
+        
+
+        '''
+
+
+        buy_day = prices[0]
+        result = float("-inf")
+        for i in range(len(prices)):
+            if buy_day > prices[i]:
+                buy_day = prices[i]
             else:
-                result = max(result, prices[i]-bday)
-                
+                result = max(result, prices[i]-buy_day)
         return result
+
+
+
+
+
+
+
+
+        # bday = prices[0]
+        # sday = prices[0]
+        # result = 0
+
+        # for i in range(1,len(prices)):
+        #     if prices[i] < bday:
+        #         bday = prices[i]
+        #     else:
+        #         result = max(result, prices[i]-bday)
+                
+        # return result
             
 
 
