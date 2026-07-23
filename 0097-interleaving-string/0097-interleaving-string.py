@@ -45,8 +45,8 @@ class Solution:
         @cache
         def dp(i,j):
 
-            if len(s3) == i+j:
-                return True
+            if len(s3) == i+j: # 1 
+                return len(s1) == i and len(s2) == j
             result = False
             if i < len(s1) and s1[i] == s3[i+j]:
                 result = dp(i+1,j)
@@ -58,8 +58,8 @@ class Solution:
 
             return result
 
-        if len(s1)+len(s2) != len(s3):
-            return False
+        # if len(s1)+len(s2) != len(s3):
+        #     return False
 
         return dp(0,0)
 
