@@ -51,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0174-dungeon-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0174-dungeon-game/) | Hard |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0198-house-robber](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0198-house-robber/) | Medium |
+| [0212-word-search-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0212-word-search-ii/) | Hard |
 | [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0221-maximal-square](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0221-maximal-square/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0238-product-of-array-except-self/) | Medium |
@@ -272,6 +273,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0037-sudoku-solver](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0037-sudoku-solver/) | Hard |
 | [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
 | [0174-dungeon-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0174-dungeon-game/) | Hard |
+| [0212-word-search-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0212-word-search-ii/) | Hard |
 | [0221-maximal-square](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0221-maximal-square/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
@@ -438,6 +440,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0131-palindrome-partitioning](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
+| [0212-word-search-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0212-word-search-ii/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
 | [0269-alien-dictionary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0269-alien-dictionary/) | Hard |
@@ -514,6 +517,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0014-longest-common-prefix/) | Easy |
 | [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
+| [0212-word-search-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0212-word-search-ii/) | Hard |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -872,6 +876,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0113-path-sum-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0113-path-sum-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
+| [0212-word-search-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0212-word-search-ii/) | Hard |
 | [0282-expression-add-operators](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0282-expression-add-operators/) | Hard |
 | [0473-matchsticks-to-square](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0473-matchsticks-to-square/) | Medium |
 | [0494-target-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0494-target-sum/) | Medium |
