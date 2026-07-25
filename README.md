@@ -441,6 +441,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0132-palindrome-partitioning-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
 | [0212-word-search-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0212-word-search-ii/) | Hard |
+| [0214-shortest-palindrome](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0214-shortest-palindrome/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
 | [0269-alien-dictionary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0269-alien-dictionary/) | Hard |
@@ -952,4 +953,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1094-car-pooling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1094-car-pooling/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2402-meeting-rooms-iii/) | Hard |
+## Rolling Hash
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0214-shortest-palindrome/) | Hard |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0214-shortest-palindrome/) | Hard |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0214-shortest-palindrome](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0214-shortest-palindrome/) | Hard |
 <!---LeetCode Topics End-->
