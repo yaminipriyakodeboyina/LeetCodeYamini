@@ -51,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0174-dungeon-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0174-dungeon-game/) | Hard |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0198-house-robber](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0198-house-robber/) | Medium |
+| [0200-number-of-islands](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0200-number-of-islands/) | Medium |
 | [0212-word-search-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0212-word-search-ii/) | Hard |
 | [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0221-maximal-square](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0221-maximal-square/) | Medium |
@@ -273,6 +274,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0037-sudoku-solver](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0037-sudoku-solver/) | Hard |
 | [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
 | [0174-dungeon-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0174-dungeon-game/) | Hard |
+| [0200-number-of-islands](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0200-number-of-islands/) | Medium |
 | [0212-word-search-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0212-word-search-ii/) | Hard |
 | [0221-maximal-square](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0221-maximal-square/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
@@ -358,6 +360,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0133-clone-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0133-clone-graph/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0200-number-of-islands](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0226-invert-binary-tree/) | Easy |
@@ -706,6 +709,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0112-path-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0112-path-sum/) | Easy |
 | [0127-word-ladder](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0127-word-ladder/) | Hard |
 | [0133-clone-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0133-clone-graph/) | Medium |
+| [0200-number-of-islands](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0226-invert-binary-tree/) | Easy |
@@ -845,6 +849,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0200-number-of-islands](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0200-number-of-islands/) | Medium |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0399-evaluate-division](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0399-evaluate-division/) | Medium |
 | [0547-number-of-provinces](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0547-number-of-provinces/) | Medium |
