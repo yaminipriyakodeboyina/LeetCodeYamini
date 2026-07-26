@@ -88,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0643-maximum-average-subarray-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0646-maximum-length-of-pair-chain](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
+| [0695-max-area-of-island](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0695-max-area-of-island/) | Medium |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0704-binary-search](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0704-binary-search/) | Easy |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
@@ -280,6 +281,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0463-island-perimeter](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0463-island-perimeter/) | Easy |
+| [0695-max-area-of-island](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0733-flood-fill/) | Easy |
 | [0778-swim-in-rising-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0864-shortest-path-to-get-all-keys](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
@@ -381,6 +383,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0543-diameter-of-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0684-redundant-connection/) | Medium |
+| [0695-max-area-of-island](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0695-max-area-of-island/) | Medium |
 | [0721-accounts-merge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0721-accounts-merge/) | Medium |
 | [0733-flood-fill](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0743-network-delay-time/) | Medium |
@@ -724,6 +727,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0530-minimum-absolute-difference-in-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0547-number-of-provinces](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0684-redundant-connection/) | Medium |
+| [0695-max-area-of-island](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0695-max-area-of-island/) | Medium |
 | [0721-accounts-merge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0721-accounts-merge/) | Medium |
 | [0733-flood-fill](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0733-flood-fill/) | Easy |
 | [0743-network-delay-time](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0743-network-delay-time/) | Medium |
@@ -854,6 +858,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0399-evaluate-division](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0399-evaluate-division/) | Medium |
 | [0547-number-of-provinces](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0684-redundant-connection/) | Medium |
+| [0695-max-area-of-island](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0695-max-area-of-island/) | Medium |
 | [0721-accounts-merge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0721-accounts-merge/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0785-is-graph-bipartite](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0785-is-graph-bipartite/) | Medium |
