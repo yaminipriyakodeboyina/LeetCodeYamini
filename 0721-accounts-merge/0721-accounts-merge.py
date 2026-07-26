@@ -129,10 +129,9 @@ class Solution:
 
         for account in accounts:
             n = len(account)
-            for i in range(1, n):
-                for j in range(i+1, n):
-                    edge_dict[account[i]].append(account[j])
-                    edge_dict[account[j]].append(account[i])
+            for j in range(2, n):
+                edge_dict[account[1]].append(account[j])
+                edge_dict[account[j]].append(account[1])
 
 
         def dfs(email):
@@ -154,5 +153,13 @@ class Solution:
                 dfs(account[1])
                 result.append([name]+sorted(emails))
         return result
+
+        '''
+        n - no of emails
+        TCO(n^2)
+        SC O(n^2)
+
+        '''
+
 
 
