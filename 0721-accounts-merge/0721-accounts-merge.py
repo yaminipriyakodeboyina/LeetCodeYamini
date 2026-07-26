@@ -156,8 +156,8 @@ class Solution:
 
         '''
         n - no of emails
-        TCO(n^2)
-        SC O(n^2)
+        TCO(nlogn)
+        SC O(n)
 
         '''
 
