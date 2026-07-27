@@ -13,48 +13,51 @@ class Solution:
         topological sort
         return order
         '''
-        # n = len(words)
-        # edge_dict = defaultdict(list)
-        # indegree = defaultdict(int)
+        n = len(words)
+        edge_dict = defaultdict(list)
+        indegree = defaultdict(int)
 
-        # for word in words:
-        #     for char in word:
-        #         if char not in indegree:
-        #             indegree[char] = 0
+        for word in words:
+            for char in word:
+                if char not in indegree:
+                    indegree[char] = 0
 
-        # for i in range(n-1):
-        #     word1 = words[i]
-        #     word2 = words[i+1]
-        #     word1_length = len(words[i])
-        #     word2_length = len(words[i+1])
-        #     if word2_length < word1_length and word2 == word1[:word2_length]:
-        #         return ""
-        #     elif word1==word2:
-        #         continue
+        for i in range(n-1):
+            word1 = words[i]
+            word2 = words[i+1]
+            word1_length = len(words[i])
+            word2_length = len(words[i+1])
+            if word2_length < word1_length and word2 == word1[:word2_length]:
+                return ""
+            elif word1==word2:
+                continue
 
-        #     w1, w2 = 0,0
-        #     while w1 <word1_length and  word1[w1] == word2[w2]:
-        #         w1+=1
-        #         w2+=1
-        #     if w1 < word1_length:
-        #         edge_dict[word1[w1]].append(word2[w2])
-        #         indegree[word2[w2]] +=1
-        # valid = {}
-        # queue = deque()
-        # for char in indegree:
-        #     valid[char] = False
-        #     if indegree[char] == 0:
-        #         queue.append(char)
-        # result = []
-        # while queue:
-        #     char = queue.popleft()
-        #     valid[char] = True
-        #     result.append(char)
-        #     for nei_char in edge_dict[char]:
-        #         indegree[nei_char] -=1
-        #         if indegree[nei_char] == 0:
-        #             queue.append(nei_char)
-        # return "".join(result)
+            w1, w2 = 0,0
+            while w1 <word1_length and  word1[w1] == word2[w2]:
+                w1+=1
+                w2+=1
+            if w1 < word1_length:
+                edge_dict[word1[w1]].append(word2[w2])
+                indegree[word2[w2]] +=1
+        valid = {}
+        queue = deque()
+        for char in indegree:
+            valid[char] = False
+            if indegree[char] == 0:
+                queue.append(char)
+        result = []
+        while queue:
+            char = queue.popleft()
+            valid[char] = True
+            result.append(char)
+            for nei_char in edge_dict[char]:
+                indegree[nei_char] -=1
+                if indegree[nei_char] == 0:
+                    queue.append(nei_char)
+        for key in valid:
+            if not valid[key]:
+                return ""
+        return "".join(result) 
 
 
 
@@ -95,41 +98,41 @@ class Solution:
         
         '''
 
-        result = []
-        edges = defaultdict(set) #  c -> b, a-> b
-        indegree = defaultdict(int) #  b-2
-        for word in words:
-            for char in word:
-                if char not in indegree:
-                    indegree[char] = 0
-        for i in range(len(words)-1):  #
-            word1, word2 = words[i], words[i+1]
-            if len(word1) > len(word2) and word1.startswith(word2):
-                return ""
-            # if len(word1) > len(word2):
-            #     word1, word2 = word2, word1
-            for i in range(len(word1)):
-                if word1[i] != word2[i]:
-                    if word2[i] not in edges[word1[i]]:
-                        edges[word1[i]].add(word2[i])
-                        indegree[word2[i]] += 1
-                    break
+        # result = []
+        # edges = defaultdict(set) #  c -> b, a-> b
+        # indegree = defaultdict(int) #  b-2
+        # for word in words:
+        #     for char in word:
+        #         if char not in indegree:
+        #             indegree[char] = 0
+        # for i in range(len(words)-1):  #
+        #     word1, word2 = words[i], words[i+1]
+        #     if len(word1) > len(word2) and word1.startswith(word2):
+        #         return ""
+        #     # if len(word1) > len(word2):
+        #     #     word1, word2 = word2, word1
+        #     for i in range(len(word1)):
+        #         if word1[i] != word2[i]:
+        #             if word2[i] not in edges[word1[i]]:
+        #                 edges[word1[i]].add(word2[i])
+        #                 indegree[word2[i]] += 1
+        #             break
             
 
-        start = [] # w,e
-        for letter in indegree.keys():
-            if indegree[letter] == 0:
-                start.append(letter)
+        # start = [] # w,e
+        # for letter in indegree.keys():
+        #     if indegree[letter] == 0:
+        #         start.append(letter)
         
-        queue = deque(start) # 
+        # queue = deque(start) # 
 
-        while queue:
-            curr_letter = queue.popleft() #
-            result.append(curr_letter) 
-            for edge_node in edges[curr_letter]: # r
-                indegree[edge_node] -=1
-                if indegree[edge_node] == 0:
-                    queue.append(edge_node)
-        if len(result) != len(indegree):
-            return ""
-        return "".join(result)
+        # while queue:
+        #     curr_letter = queue.popleft() #
+        #     result.append(curr_letter) 
+        #     for edge_node in edges[curr_letter]: # r
+        #         indegree[edge_node] -=1
+        #         if indegree[edge_node] == 0:
+        #             queue.append(edge_node)
+        # if len(result) != len(indegree):
+        #     return ""
+        # return "".join(result)
