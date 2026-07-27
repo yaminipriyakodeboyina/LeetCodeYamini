@@ -1,5 +1,67 @@
 class Solution:
     def alienOrder(self, words: List[str]) -> str:
+
+        '''
+        words = ["cot", "apple"]
+        c -> a 
+        
+
+        itrate over the i and i+1
+            compare and find the edge 
+            cal indegree
+
+        topological sort
+        return order
+        '''
+        # n = len(words)
+        # edge_dict = defaultdict(list)
+        # indegree = defaultdict(int)
+
+        # for word in words:
+        #     for char in word:
+        #         if char not in indegree:
+        #             indegree[char] = 0
+
+        # for i in range(n-1):
+        #     word1 = words[i]
+        #     word2 = words[i+1]
+        #     word1_length = len(words[i])
+        #     word2_length = len(words[i+1])
+        #     if word2_length < word1_length and word2 == word1[:word2_length]:
+        #         return ""
+        #     elif word1==word2:
+        #         continue
+
+        #     w1, w2 = 0,0
+        #     while w1 <word1_length and  word1[w1] == word2[w2]:
+        #         w1+=1
+        #         w2+=1
+        #     if w1 < word1_length:
+        #         edge_dict[word1[w1]].append(word2[w2])
+        #         indegree[word2[w2]] +=1
+        # valid = {}
+        # queue = deque()
+        # for char in indegree:
+        #     valid[char] = False
+        #     if indegree[char] == 0:
+        #         queue.append(char)
+        # result = []
+        # while queue:
+        #     char = queue.popleft()
+        #     valid[char] = True
+        #     result.append(char)
+        #     for nei_char in edge_dict[char]:
+        #         indegree[nei_char] -=1
+        #         if indegree[nei_char] == 0:
+        #             queue.append(nei_char)
+        # return "".join(result)
+
+
+
+
+
+
+
         '''
         topological sort
         return the letters in lexicographocal order
