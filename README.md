@@ -66,6 +66,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0312-burst-balloons](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0312-burst-balloons/) | Hard |
 | [0322-coin-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0322-coin-change/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+| [0332-reconstruct-itinerary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
@@ -206,6 +207,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
 | [0253-meeting-rooms-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0253-meeting-rooms-ii/) | Medium |
+| [0332-reconstruct-itinerary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0455-assign-cookies](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0455-assign-cookies/) | Easy |
@@ -374,6 +376,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0310-minimum-height-trees](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0310-minimum-height-trees/) | Medium |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+| [0332-reconstruct-itinerary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0337-house-robber-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0337-house-robber-iii/) | Medium |
 | [0399-evaluate-division](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0399-evaluate-division/) | Medium |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
@@ -460,6 +463,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0282-expression-add-operators](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0282-expression-add-operators/) | Hard |
 | [0290-word-pattern](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0290-word-pattern/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
+| [0332-reconstruct-itinerary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0344-reverse-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0344-reverse-string/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0392-is-subsequence/) | Easy |
@@ -539,6 +543,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0253-meeting-rooms-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0253-meeting-rooms-ii/) | Medium |
+| [0332-reconstruct-itinerary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
@@ -761,6 +766,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0310-minimum-height-trees](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0310-minimum-height-trees/) | Medium |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+| [0332-reconstruct-itinerary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0399-evaluate-division](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0399-evaluate-division/) | Medium |
 | [0547-number-of-provinces](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0684-redundant-connection/) | Medium |
@@ -989,4 +995,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1192-critical-connections-in-a-network/) | Hard |
+## Eulerian Circuit
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0332-reconstruct-itinerary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0332-reconstruct-itinerary/) | Hard |
 <!---LeetCode Topics End-->
