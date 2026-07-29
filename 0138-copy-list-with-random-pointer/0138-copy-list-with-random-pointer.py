@@ -56,41 +56,34 @@ class Solution:
 
         if not head:
             return None
-        p = head 
 
-    
-        while p:
+        current = head
 
-            new_node = Node(p.val,p.next, None)
-            p.next = new_node
-            p = new_node.next
+        while current:
 
-        p = head
-        result = p.next
-        
-        while p!= None:
-            if p.random:
-                p.next.random = p.random.next
-            p = p.next.next
+            copied = Node(current.val, current.next)
+            current.next = copied
+            current = copied.next
 
-        p = head
 
-        while p:
-            if p.next.next:
-                original_next = p.next.next
-                p.next.next = original_next.next
-                p.next=original_next
-            else:
-                p.next = p.next.next
-            p = p.next
+        current = head
+
+        while current:
+
+            if current.random:
+                current.next.random = current.random.next
+            current = current.next.next
+
+        current = head
+        result = current.next
+
+        while current:
+            original_next = current.next.next
+            if original_next:
+                current.next.next = original_next.next
+            current.next = original_next
+            current = current.next
+
 
         return result
 
-        
-
-
-
-
-
-
-        
