@@ -1,88 +1,69 @@
-from collections import OrderedDict
-
+class Node:
+    def __init__(self, key, val):
+        self.key = key
+        self.val = val
+        self.next = None
+        self.prev = None
 class LRUCache:
 
     def __init__(self, capacity: int):
-        '''
-        capacity = 
-        ordereddict
-
-        '''
+        self.head = Node(-1, -1)
+        self.tail = Node(-1,-1)
+        self.head.next = self.tail
+        self.tail.prev = self.head
+        self.cache = {}
         self.capacity = capacity
-        self.dict = collections.OrderedDict()
-    def get(self, key:int) -> int:
-        '''
-        move_to_end(key,false)
-        '''
-        if key not in self.dict:
+        
+
+    def get(self, key: int) -> int:
+
+        if key not in self.cache:
             return -1
-        self.dict.move_to_end(key, last=False)
-        return self.dict[key]
 
-    def put(self, key:int, value:int) -> None:
-        '''
+        node = self.cache[key]
+        self.moveFront(node)
+        return node.val
 
-        move_to_end(False)
+    def moveFront(self, node):
+        self.remove(node)
+        self.addFront(node)
+        
+    def addFront(self, node):
+        node.next = self.head.next
+        self.head.next.prev= node
+        self.head.next = node
+        node.prev = self.head
 
-        capacity > n
-        popiten(last==true)
-        '''
-        if self.capacity <= 0:
+    def remove(self, node):
+        node.prev.next=node.next
+        node.next.prev = node.prev
+
+
+        
+
+    def put(self, key: int, value: int) -> None:
+        if key in self.cache:
+            self.cache[key].val = value
+            self.moveFront(self.cache[key])
             return
-        if key not in self.dict:
-            if self.capacity == len(self.dict):
-                self.dict.popitem(last=True)
-        self.dict[key] = value
-        self.dict.move_to_end(key, last=False)
 
+        node = Node(key, value)
+
+        if len(self.cache) == self.capacity:
+            remove_key = self.tail.prev.key
+            self.remove(self.tail.prev)
+            del self.cache[remove_key]
+            
+            
+        
+        self.cache[key] = node
+        self.addFront(node)
+        
 
         
 
 
-
-
-
-# class LRUCache:
-
-#     def __init__(self, capacity: int):
-
-
-
-
-
-
-#         # self.list = OrderedDict()
-#         # self.capacity = capacity
-        
-
-#     def get(self, key: int) -> int:
-#         # if key in self.list:
-#         #     self.list.move_to_end(key)
-#         #     return self.list[key]
-#         # return -1
-        
-
-#     def put(self, key: int, value: int) -> None:
-#         # if key not in self.list: 
-#         #     if len(self.list)+1 > self.capacity:
-#         #         self.list.popitem(last=False)  
-#         # self.list[key] = value
-#         # self.list.move_to_end(key)
-        
-
-
-# # Your LRUCache object will be instantiated and called as such:
-# # obj = LRUCache(capacity)
-# # param_1 = obj.get(key)
-# # obj.put(key,value)
-
-
-cache = LRUCache(2)
-
-cache.put(1,3)
-print(cache.get(1))
-cache.put(2,4)
-cache.put(3,5)
-print(cache.get(1))
-print(cache.get(2))
-print(cache.get(3))
+# Your LRUCache object will be instantiated and called as such:
+# obj = LRUCache(capacity)
+# param_1 = obj.get(key)
+# obj.put(key,value)
