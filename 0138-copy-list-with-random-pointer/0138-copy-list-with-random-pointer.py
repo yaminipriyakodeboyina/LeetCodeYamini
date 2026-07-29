@@ -60,30 +60,25 @@ class Solution:
         current = head
 
         while current:
-
             copied = Node(current.val, current.next)
             current.next = copied
             current = copied.next
 
-
         current = head
 
         while current:
-
             if current.random:
                 current.next.random = current.random.next
             current = current.next.next
 
+        result = head.next
         current = head
-        result = current.next
 
         while current:
             original_next = current.next.next
             if original_next:
                 current.next.next = original_next.next
-            current.next = original_next
+            current.next= original_next
             current = current.next
 
-
         return result
-
