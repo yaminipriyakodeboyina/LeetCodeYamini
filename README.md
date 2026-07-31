@@ -70,6 +70,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [0380-insert-delete-getrandom-o1](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0399-evaluate-division](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0399-evaluate-division/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0416-partition-equal-subset-sum/) | Medium |
@@ -254,6 +255,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0290-word-pattern/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0380-insert-delete-getrandom-o1](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0432-all-oone-data-structure](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0432-all-oone-data-structure/) | Hard |
 | [0438-find-all-anagrams-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
@@ -430,6 +432,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0241-different-ways-to-add-parentheses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0282-expression-add-operators](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0282-expression-add-operators/) | Hard |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
+| [0380-insert-delete-getrandom-o1](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0486-predict-the-winner](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0509-fibonacci-number/) | Easy |
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
@@ -503,6 +506,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0146-lru-cache](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0146-lru-cache/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
+| [0380-insert-delete-getrandom-o1](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0432-all-oone-data-structure](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0432-all-oone-data-structure/) | Hard |
 | [0460-lfu-cache](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0460-lfu-cache/) | Hard |
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1570-dot-product-of-two-sparse-vectors/) | Medium |
@@ -524,6 +528,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Randomized
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
