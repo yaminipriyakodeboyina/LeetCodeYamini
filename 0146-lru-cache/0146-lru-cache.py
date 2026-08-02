@@ -1,105 +1,94 @@
-'''
-e,c,b
-doubly linked list
-
-get
-    key not in cache
-    return -1
-
-    get the node and remove the node
-    place in front
-
-impletemt remove node and addFront
-
-add:
-    if key in cache
-        move Front the node
-    replace the node val
-
-    if capacity == len(cache):
-        remove_key = tail.prev.key
-        remove tail.prev
-        del cache[remove_key.p]
-
-    create new Node with key and val
-    add cache[key] = new node
-    place node at fromt
-
-remove
-    node.prev.next = node.next
-    node.next.prev = node.prev
-
-add front
-    node.next = head.next
-    head.next = node
-    node.next.prev = node
-    node.prev = head
-
-moveFront:
-    remove node
-    add front
-'''
 
 class Node:
-    def __init__(self, key, val):
+    def __init__(self, key=-1, value=-1):
         self.key = key
-        self.val= val
+        self.value = value
         self.prev = None
-        self. next = None
+        self.next = None
+
 
 class LRUCache:
 
     def __init__(self, capacity: int):
-        self.cache = {}
         self.capacity = capacity
-        self.head = Node(-1,-1)
-        self.tail = Node(-1,-1)
-        self.head.next= self.tail
+        self.cache = {}
+        self.head = Node()
+        self.tail = Node()
+        self.head.next = self.tail
         self.tail.prev = self.head
 
-
     def get(self, key: int) -> int:
-
         if key not in self.cache:
             return -1
-
         node = self.cache[key]
+
+        if self.head.next == node:
+            return node.value
+
         self.move_front(node)
-        return node.val
+        return node.value
 
-        
+    def add(self, key, value):
+        if self.capacity == 0:
+            return
 
-        
-    def put(self, key: int, value: int) -> None:
         if key in self.cache:
             node = self.cache[key]
-            node.val = value
+            node.value = value
+            if self.head.next == node:
+                return
             self.move_front(node)
             return
 
         if len(self.cache) == self.capacity:
-            remove_key = self.tail.prev.key
-            self.remove_node(self.tail.prev)
-            del self.cache[remove_key]
-        
+            last_node = self.tail.prev
+            self.remove(last_node)
+
         new_node = Node(key, value)
-        self.cache[key] = new_node
+        
         self.add_front(new_node)
+        self.cache[key] = new_node
+        return
 
+    def put(self, key: int, value: int) -> None:
+        if self.capacity == 0:
+            return
 
-    def remove_node(self, node):
-        node.prev.next = node.next
+        if key in self.cache:
+            node = self.cache[key]
+            node.value = value
+            if self.head.next == node:
+                return
+            self.move_front(node)
+            return
+
+        if len(self.cache) == self.capacity:
+            last_node = self.tail.prev
+            self.remove(last_node)
+            del self.cache[last_node.key]
+
+        new_node = Node(key, value)
+        self.add_front(new_node)
+        self.cache[key] = new_node
+        return
+
+    def remove(self,node):
+        node.prev.next= node.next
         node.next.prev = node.prev
 
-    def add_front(self, node):
-        node.next = self.head.next
-        self.head.next=node
-        node.next.prev = node
+
+    def add_front(self,node):
         node.prev = self.head
-        
-    def move_front(self, node):
-        self.remove_node(node)
+        node.next = self.head.next
+        self.head.next = node
+        node.next.prev = node
+
+
+
+    def move_front(self,node):
+        self.remove(node)
         self.add_front(node)
+
 
 # Your LRUCache object will be instantiated and called as such:
 # obj = LRUCache(capacity)
