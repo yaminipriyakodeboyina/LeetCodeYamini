@@ -41,14 +41,15 @@ class Solution:
         area = 0
         while left < right:
 
-            max_left_height = max(max_left_height, height[left])
-            max_right_height = max(max_right_height, height[right])
+
 
             if height[left] < height[right]:
-                area += min(max_left_height, max_right_height) - height[left]
+                max_left_height = max(max_left_height, height[left])
+                area += max_left_height - height[left]
                 left += 1
             else:
-                area += min(max_left_height, max_right_height) - height[right]
+                max_right_height = max(max_right_height, height[right])
+                area += max_right_height - height[right]
                 right-=1
         return area
 
