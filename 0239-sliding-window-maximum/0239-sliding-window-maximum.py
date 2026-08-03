@@ -28,6 +28,10 @@ class Solution:
 
         return result
         '''
+        if len(nums) < k:
+            return [max(nums)]
+        if len(nums) == 0 or k ==0:
+            return []
         result = []
         queue = deque()
         for i in range(len(nums)):
