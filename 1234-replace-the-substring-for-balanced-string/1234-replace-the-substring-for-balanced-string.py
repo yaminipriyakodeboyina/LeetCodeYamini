@@ -83,7 +83,7 @@ class Solution:
 
 
 
-
+        aba - cbe
         '''
 
 
@@ -102,7 +102,8 @@ class Solution:
         for char in char_dict:
             if char_dict[char] > n//4:
                 extra_char[char] = char_dict[char] - n//4
-
+        if len(extra_char) == 0:
+            return 0
         result = float("inf")
         window = defaultdict(int) 
         need = 0
