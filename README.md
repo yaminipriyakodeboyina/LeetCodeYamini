@@ -127,6 +127,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1095-find-in-mountain-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1095-find-in-mountain-array/) | Hard |
 | [1229-meeting-scheduler](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1229-meeting-scheduler/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
+| [1248-count-number-of-nice-subarrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
 | [1539-kth-missing-positive-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
@@ -281,6 +282,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0959-regions-cut-by-slashes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0959-regions-cut-by-slashes/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [0997-find-the-town-judge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0997-find-the-town-judge/) | Easy |
+| [1248-count-number-of-nice-subarrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1570-dot-product-of-two-sparse-vectors/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2402-meeting-rooms-iii/) | Hard |
 ## Matrix
@@ -449,6 +451,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1025-divisor-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1025-divisor-game/) | Easy |
+| [1248-count-number-of-nice-subarrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -516,6 +519,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0992-subarrays-with-k-different-integers](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1234-replace-the-substring-for-balanced-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1234-replace-the-substring-for-balanced-string/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -542,6 +546,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0560-subarray-sum-equals-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1094-car-pooling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1094-car-pooling/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2406-divide-intervals-into-minimum-number-of-groups/) | Medium |
 ## Randomized
 | Problem Name | Difficulty |
