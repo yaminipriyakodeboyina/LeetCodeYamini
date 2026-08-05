@@ -500,6 +500,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0990-satisfiability-of-equality-equations](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1143-longest-common-subsequence/) | Medium |
+| [1234-replace-the-substring-for-balanced-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1234-replace-the-substring-for-balanced-string/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -511,6 +512,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0643-maximum-average-subarray-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1234-replace-the-substring-for-balanced-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1234-replace-the-substring-for-balanced-string/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
