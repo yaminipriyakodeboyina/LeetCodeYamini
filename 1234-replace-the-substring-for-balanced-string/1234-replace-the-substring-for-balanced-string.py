@@ -1,0 +1,137 @@
+class Solution:
+    def balancedString(self, s: str) -> int:
+
+
+        '''
+        n % 4 != 0:
+        return False
+        
+        
+        qeqq
+        qwer
+
+
+        qwerqwerqeqe
+
+        n/4  = 4/4 = 1
+
+    
+        q-1 correct
+        w-1 correct
+        e-2 
+
+        
+
+        n = len(s)
+        '''
+
+        '''
+        qwerqwerqqee
+        qwerqwerqwre. 12/4 = 3
+        q- count  4
+        w count 2
+        e count 4
+        r count 2
+        n/4
+        qe
+
+        iterate and count the no of q, w, e, r
+        add to a extra string which have more thean reqeuired
+
+        we need minimum substring which hold eacact no of chars in extra
+        use sliding window
+        iterate over original string
+        expand the window 
+        increment start to have the window to satisfly needed chars and count
+        decrement start to make it invalid and also cal min_length (like min window substring)
+        return min_length
+
+        '''
+        
+
+
+
+
+        '''
+        if n%4 != 0:
+            return 0
+
+        need = n/4
+
+        cal no of occurences of each char
+
+        extras dict
+
+        finding minimum widow with every element in extras dict
+
+        have 
+        and window dict
+
+        increment if the value in extras in the window or else continue
+        if window == extra dict
+            nead+=1
+
+        while need == len(extras)"
+            cal minimum resulty
+            decrement left
+            decremt the value in window if th elment in extras
+            if window char is less than needed
+            decremt need
+
+        
+
+
+
+
+
+        '''
+
+
+        n = len(s)
+
+        if n % 4 != 0:
+            return 0
+
+        char_dict = defaultdict(int)
+
+        for char in s:
+            char_dict[char] += 1
+
+        extra_char = defaultdict(int)
+
+        for char in char_dict:
+            if char_dict[char] > n//4:
+                extra_char[char] = char_dict[char] - n//4
+
+        result = float("inf")
+        window = defaultdict(int) 
+        need = 0
+        left = 0
+
+        for i in range(n):
+
+            if s[i] in extra_char:
+
+                window[s[i]] += 1
+
+                if window[s[i]] == extra_char[s[i]]:
+                    need += 1
+                
+                while need == len(extra_char):
+                    result = min(result, i-left+1)
+                    if s[left] in extra_char:
+                        window[s[left]] -= 1
+
+                        if window[s[left]] < extra_char[s[left]]:
+                            need -= 1
+
+                    left += 1
+        return result if result != float("inf") else 0
+
+
+
+
+                
+
+
+        
