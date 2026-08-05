@@ -1,0 +1,52 @@
+class Solution:
+    def numSubarraysWithSum(self, nums: List[int], goal: int) -> int:
+        
+
+        '''
+        1,0,1,0,1
+
+
+        do presum
+        along with it cal culate if the need in the dict
+
+        if yes add the count
+        
+
+        presum - presum_old = goal
+
+        '''
+
+        presum_dict = defaultdict(int)
+        presum = 0
+        result = 0
+        presum_dict[0] = 1
+        for i in range(len(nums)):
+            presum += nums[i]
+            
+            if presum - goal in presum_dict:
+                result += presum_dict[presum - goal]
+            presum_dict [presum] += 1
+            
+
+        return result
+            
+
+
+
+
+
+
+
+
+
+
+
+        '''
+        iterate through nums
+        add to the total_sum
+        if total_sum > goal
+        make the window valid  or < goal
+        add to result if tota_sum== goal
+        continue adding to window
+        '''
+        
