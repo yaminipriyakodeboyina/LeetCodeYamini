@@ -16,20 +16,39 @@ class Solution:
 
         '''
 
-        presum_dict = defaultdict(int)
-        presum = 0
-        result = 0
-        presum_dict[0] = 1
-        for i in range(len(nums)):
-            presum += nums[i]
+        # presum_dict = defaultdict(int)
+        # presum = 0
+        # result = 0
+        # presum_dict[0] = 1
+        # for i in range(len(nums)):
+        #     presum += nums[i]
             
-            if presum - goal in presum_dict:
-                result += presum_dict[presum - goal]
-            presum_dict [presum] += 1
+        #     if presum - goal in presum_dict:
+        #         result += presum_dict[presum - goal]
+        #     presum_dict [presum] += 1
             
 
-        return result
-            
+        # return result
+
+
+        def atmostx(x):
+
+            left = 0 
+            result = 0
+            window= 0
+            for i in range(len(nums)):
+
+                window += nums[i]
+
+                while window > x and left < i:
+                    window -= nums[left]
+                    left+=1
+                if window <= x:
+                    result += i-left+1
+            return result
+
+        return atmostx(goal) - atmostx(goal-1)
+
 
 
 
