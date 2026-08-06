@@ -40,7 +40,7 @@ class Solution:
 
                 window += nums[i]
 
-                while window > x and left < i:
+                while window > x and left <= i:
                     window -= nums[left]
                     left+=1
                 if window <= x:
