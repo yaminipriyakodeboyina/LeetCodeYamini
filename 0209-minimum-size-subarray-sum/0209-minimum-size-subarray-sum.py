@@ -1,5 +1,37 @@
 class Solution:
     def minSubArrayLen(self, target: int, nums: List[int]) -> int:
+        '''
+        iterate over the nums
+        add to teh total sum, till >= sum
+
+        when  totak_sum >= sym:
+            increamet start to male the window invalid
+            in trhis process store min_lenth in every loop
+        continue loop adding nums to total_sum
+        '''
+
+        
+        
+        
+        
+        
+        
+        
+        
+        '''
+        curr_sum = 0
+        iterate over nums:
+        add to curr_sum
+        if curr_sum >= target
+        loop till make the window invalid by incrementing start
+        cal min_length if window valid and has min_length
+        and continue with add to window
+        return min_length
+        '''
+
+
+
+
         if len(nums) < 1:
             return 0
         i = 0 
