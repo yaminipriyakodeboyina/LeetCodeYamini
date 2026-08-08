@@ -67,6 +67,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0312-burst-balloons](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0312-burst-balloons/) | Hard |
 | [0322-coin-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0322-coin-change/) | Medium |
+| [0327-count-of-range-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0327-count-of-range-sum/) | Hard |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -197,6 +198,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0278-first-bad-version](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0327-count-of-range-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0327-count-of-range-sum/) | Hard |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
@@ -575,6 +577,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0023-merge-k-sorted-lists](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0327-count-of-range-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0327-count-of-range-sum/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -868,6 +871,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0327-count-of-range-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0327-count-of-range-sum/) | Hard |
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
 ## Radix Sort
 | Problem Name | Difficulty |
@@ -1060,5 +1064,18 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0327-count-of-range-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0327-count-of-range-sum/) | Hard |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0327-count-of-range-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0327-count-of-range-sum/) | Hard |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0327-count-of-range-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0327-count-of-range-sum/) | Hard |
+## Treap
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0327-count-of-range-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0327-count-of-range-sum/) | Hard |
 <!---LeetCode Topics End-->
