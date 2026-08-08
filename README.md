@@ -106,6 +106,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0815-bus-routes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0815-bus-routes/) | Hard |
 | [0852-peak-index-in-a-mountain-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0860-lemonade-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0860-lemonade-change/) | Easy |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0864-shortest-path-to-get-all-keys](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0905-sort-array-by-parity/) | Easy |
@@ -202,6 +203,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0704-binary-search](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0704-binary-search/) | Easy |
 | [0778-swim-in-rising-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0852-peak-index-in-a-mountain-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1095-find-in-mountain-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1095-find-in-mountain-array/) | Hard |
@@ -522,6 +524,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0438-find-all-anagrams-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0643-maximum-average-subarray-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0643-maximum-average-subarray-i/) | Easy |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0930-binary-subarrays-with-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -553,6 +556,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0525-contiguous-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0525-contiguous-array/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0930-binary-subarrays-with-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1094-car-pooling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1094-car-pooling/) | Medium |
@@ -600,6 +604,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0767-reorganize-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0767-reorganize-string/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0787-cheapest-flights-within-k-stops](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0912-sort-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0912-sort-an-array/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1046-last-stone-weight/) | Easy |
@@ -909,6 +914,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0232-implement-queue-using-stacks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0387-first-unique-character-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -933,6 +939,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 ## Interactive
 | Problem Name | Difficulty |
