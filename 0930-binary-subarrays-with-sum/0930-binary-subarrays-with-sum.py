@@ -1,5 +1,8 @@
 class Solution:
     def numSubarraysWithSum(self, nums: List[int], goal: int) -> int:
+
+
+
         
 
         '''
@@ -31,23 +34,46 @@ class Solution:
         # return result
 
 
-        def atmostx(x):
+        # def atmostx(x):
 
-            left = 0 
+        #     left = 0 
+        #     result = 0
+        #     window= 0
+        #     for i in range(len(nums)):
+
+        #         window += nums[i]
+
+        #         while window > x and left <= i:
+        #             window -= nums[left]
+        #             left+=1
+        #         if window <= x:
+        #             result += i-left+1
+        #     return result
+
+        # return atmostx(goal) - atmostx(goal-1)
+
+
+
+        def atmost(x):
+
+            if x < 0:
+                return 0
+            
+            left = 0
             result = 0
-            window= 0
+            total = 0
+
             for i in range(len(nums)):
+                total += nums[i]
 
-                window += nums[i]
-
-                while window > x and left <= i:
-                    window -= nums[left]
-                    left+=1
-                if window <= x:
-                    result += i-left+1
+                while total > x:
+                    total -= nums[left]
+                    left += 1
+                result += i-left+1
             return result
 
-        return atmostx(goal) - atmostx(goal-1)
+        return atmost(goal) - atmost(goal-1)
+
 
 
 
