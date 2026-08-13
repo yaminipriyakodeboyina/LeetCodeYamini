@@ -263,6 +263,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0041-first-missing-positive](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0041-first-missing-positive/) | Hard |
 | [0076-minimum-window-substring](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0076-minimum-window-substring/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+| [0126-word-ladder-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0126-word-ladder-ii/) | Hard |
 | [0127-word-ladder](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0127-word-ladder/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0133-clone-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0133-clone-graph/) | Medium |
@@ -493,6 +494,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0097-interleaving-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0097-interleaving-string/) | Medium |
 | [0115-distinct-subsequences](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0115-distinct-subsequences/) | Hard |
 | [0125-valid-palindrome](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0125-valid-palindrome/) | Easy |
+| [0126-word-ladder-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0126-word-ladder-ii/) | Hard |
 | [0127-word-ladder](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0127-word-ladder/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0132-palindrome-partitioning-ii/) | Hard |
@@ -794,6 +796,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0112-path-sum/) | Easy |
+| [0126-word-ladder-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0126-word-ladder-ii/) | Hard |
 | [0127-word-ladder](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0127-word-ladder/) | Hard |
 | [0133-clone-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0133-clone-graph/) | Medium |
 | [0200-number-of-islands](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0200-number-of-islands/) | Medium |
@@ -984,6 +987,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0078-subsets](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0090-subsets-ii/) | Medium |
 | [0113-path-sum-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0113-path-sum-ii/) | Medium |
+| [0126-word-ladder-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0126-word-ladder-ii/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
 | [0212-word-search-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0212-word-search-ii/) | Hard |
@@ -1107,5 +1111,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bidirectional Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0126-word-ladder-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0126-word-ladder-ii/) | Hard |
 | [0127-word-ladder](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0127-word-ladder/) | Hard |
 <!---LeetCode Topics End-->
