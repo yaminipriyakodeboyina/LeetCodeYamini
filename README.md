@@ -40,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0130-surrounded-regions](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0130-surrounded-regions/) | Medium |
 | [0134-gas-station](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0134-gas-station/) | Medium |
 | [0140-word-break-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0140-word-break-ii/) | Hard |
 | [0149-max-points-on-a-line](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0149-max-points-on-a-line/) | Hard |
@@ -311,6 +312,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0036-valid-sudoku](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0037-sudoku-solver/) | Hard |
 | [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
+| [0130-surrounded-regions](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0130-surrounded-regions/) | Medium |
 | [0174-dungeon-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0174-dungeon-game/) | Hard |
 | [0200-number-of-islands](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0200-number-of-islands/) | Medium |
 | [0212-word-search-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0212-word-search-ii/) | Hard |
@@ -399,6 +401,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0113-path-sum-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0113-path-sum-ii/) | Medium |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
+| [0130-surrounded-regions](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0130-surrounded-regions/) | Medium |
 | [0133-clone-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0133-clone-graph/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
@@ -798,6 +801,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0112-path-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0112-path-sum/) | Easy |
 | [0126-word-ladder-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0126-word-ladder-ii/) | Hard |
 | [0127-word-ladder](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0127-word-ladder/) | Hard |
+| [0130-surrounded-regions](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0130-surrounded-regions/) | Medium |
 | [0133-clone-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0133-clone-graph/) | Medium |
 | [0200-number-of-islands](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0207-course-schedule/) | Medium |
@@ -949,6 +953,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0130-surrounded-regions](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0200-number-of-islands/) | Medium |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0399-evaluate-division](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0399-evaluate-division/) | Medium |
