@@ -53,32 +53,67 @@ class Solution:
 
         '''
 
-        edges = defaultdict(list) # []
+        # edges = defaultdict(list) # []
 
-        for word in wordList: # *ot* -> hot, lot,dot
-            for i in range(len(word)):
-                regex = word[:i]+ "*" + word[i+1:] # *ot
-                edges[regex].append(word) # *ot -> hot, lot, dot
+        # for word in wordList: # *ot* -> hot, lot,dot
+        #     for i in range(len(word)):
+        #         regex = word[:i]+ "*" + word[i+1:] # *ot
+        #         edges[regex].append(word) # *ot -> hot, lot, dot
         
-        queue = deque([beginWord]) # hit
+        # queue = deque([beginWord]) # hit
 
-        visited = set() # {hit}
-        visited.add(beginWord) # hot
-        level = 1 # 
-        while queue: # 
-            for _ in range(len(queue)): # 1
-                curr_word = queue.popleft() # hot
-                if curr_word == endWord: # hot == cog
-                    return level #
+        # visited = set() # {hit}
+        # visited.add(beginWord) # hot
+        # level = 1 # 
+        # while queue: # 
+        #     for _ in range(len(queue)): # 1
+        #         curr_word = queue.popleft() # hot
+        #         if curr_word == endWord: # hot == cog
+        #             return level #
 
-                for i in range(len(curr_word)): # *ot
-                    regex = curr_word[:i] + "*" + curr_word[i+1:]
-                    for neiword in edges[regex]: # cog 
-                        if neiword not in visited:
-                            queue.append(neiword)
-                            visited.add(neiword)
-                    edges[regex] = []
+        #         for i in range(len(curr_word)): # *ot
+        #             regex = curr_word[:i] + "*" + curr_word[i+1:]
+        #             for neiword in edges[regex]: # cog 
+        #                 if neiword not in visited:
+        #                     queue.append(neiword)
+        #                     visited.add(neiword)
+        #             edges[regex] = []
+        #     level += 1
+        # return 0
+        # n - no of words 
+        # m - no of chars in single word
+        # TC. O(n*m*m) + O(n*m*m) = O(n*m^2)
+
+
+        edge = defaultdict(list)
+
+        for word in wordList:
+            for i in range(len(word)):
+                key = word[:i]+'*'+word[i+1:]
+                edge[key].append(word)
+
+        
+        queue = deque([beginWord])
+
+
+        visited = set()
+        visited.add(beginWord)
+        level = 0
+        while queue:
+            n = len(queue)
             level += 1
+            for j in range(n):
+                word = queue.popleft()
+                if word == endWord:
+                    return level
+                
+                for i in range(len(word)):
+                    key = word[:i]+'*'+word[i+1:]
+
+                    for nei_word in edge[key]:
+                        if nei_word not in visited:
+                            queue.append(nei_word)
+                            visited.add(nei_word)
         return 0
 
         
