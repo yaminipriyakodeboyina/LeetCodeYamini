@@ -25,13 +25,13 @@ class Solution:
             else:
                 right2left.append(right2left[-1]*nums[n-1-i])
         
-        right2left = right2left[::-1]
+        # right2left = right2left[::-1]
         for i in range(n):
             result = 1
             if i-1 >= 0:
                 result *= left2right[i-1]
-            if i+1 <= n-1:
-                result *= right2left[i+1]
+            if n-2-i >= 0:
+                result *= right2left[n-2-i]
             nums[i] = result
         
         return nums
