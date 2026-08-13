@@ -69,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0312-burst-balloons](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0312-burst-balloons/) | Hard |
 | [0322-coin-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0322-coin-change/) | Medium |
+| [0325-maximum-size-subarray-sum-equals-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0325-maximum-size-subarray-sum-equals-k/) | Medium |
 | [0327-count-of-range-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0327-count-of-range-sum/) | Hard |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0332-reconstruct-itinerary/) | Hard |
@@ -272,6 +273,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0202-happy-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0202-happy-number/) | Easy |
 | [0242-valid-anagram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0290-word-pattern/) | Easy |
+| [0325-maximum-size-subarray-sum-equals-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0325-maximum-size-subarray-sum-equals-k/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
@@ -563,6 +565,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0253-meeting-rooms-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0253-meeting-rooms-ii/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0304-range-sum-query-2d-immutable](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+| [0325-maximum-size-subarray-sum-equals-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0325-maximum-size-subarray-sum-equals-k/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0525-contiguous-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0525-contiguous-array/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
