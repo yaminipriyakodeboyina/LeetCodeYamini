@@ -143,6 +143,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1570-dot-product-of-two-sparse-vectors/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+| [1590-make-sum-divisible-by-p](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1891-cutting-ribbons](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1891-cutting-ribbons/) | Medium |
@@ -300,6 +301,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0997-find-the-town-judge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0997-find-the-town-judge/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1570-dot-product-of-two-sparse-vectors/) | Medium |
+| [1590-make-sum-divisible-by-p](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2402-meeting-rooms-iii/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
@@ -580,6 +582,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1094-car-pooling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1094-car-pooling/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1314-matrix-block-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1314-matrix-block-sum/) | Medium |
+| [1590-make-sum-divisible-by-p](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2406-divide-intervals-into-minimum-number-of-groups/) | Medium |
 ## Randomized
 | Problem Name | Difficulty |
