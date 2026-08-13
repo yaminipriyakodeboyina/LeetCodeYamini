@@ -74,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0370-range-addition](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0370-range-addition/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
@@ -571,6 +572,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0303-range-sum-query-immutable](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0304-range-sum-query-2d-immutable](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0325-maximum-size-subarray-sum-equals-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0325-maximum-size-subarray-sum-equals-k/) | Medium |
+| [0370-range-addition](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0370-range-addition/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0523-continuous-subarray-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0525-contiguous-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0525-contiguous-array/) | Medium |
