@@ -46,14 +46,30 @@ class Solution:
         # # print(diff)
         # # return True
 
-        events = []
-        for n, start, end in trips:
-            events.append([start, n])
-            events.append([end,-n])
+        # events = []
+        # for n, start, end in trips:
+        #     events.append([start, n])
+        #     events.append([end,-n])
             
+        # events.sort()
+        # current = 0
+        # for event, change in events:
+        #     current += change
+        #     if current > capacity:
+        #         return False
+        # return True
+
+
+        events = []
+
+        for num, start, end in trips:
+            events.append((start,num))
+            events.append((end, -num))
         events.sort()
+
         current = 0
-        for event, change in events:
+
+        for time, change in events:
             current += change
             if current > capacity:
                 return False
