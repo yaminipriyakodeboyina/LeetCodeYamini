@@ -1104,4 +1104,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0523-continuous-subarray-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0523-continuous-subarray-sum/) | Medium |
+## Bidirectional Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0127-word-ladder](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0127-word-ladder/) | Hard |
 <!---LeetCode Topics End-->
