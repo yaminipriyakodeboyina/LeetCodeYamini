@@ -113,9 +113,8 @@ class Solution:
 
             prefix_mod = ((prefix % p)+p)%p
             
-            # norm_mode = ((prefix_mod - mod)+p)%p
+            norm_mode = ((prefix_mod - mod)+p)%p
 
-            norm_mode = (prefix_mod-mod+p)%p
             
             if norm_mode in mod_dict:
                 result = min(result, i-mod_dict[norm_mode])
