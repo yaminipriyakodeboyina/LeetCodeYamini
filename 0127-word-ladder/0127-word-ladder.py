@@ -114,6 +114,7 @@ class Solution:
                         if nei_word not in visited:
                             queue.append(nei_word)
                             visited.add(nei_word)
+                    edge[key] = []
         return 0
 
         
