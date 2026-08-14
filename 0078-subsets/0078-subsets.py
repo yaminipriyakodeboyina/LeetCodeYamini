@@ -4,9 +4,10 @@ class Solution:
 
         def dp(start):
 
-            result.append(path[::])
+            
             for i in range(start, n):
                 path.append(nums[i])
+                result.append(path.copy())
                 dp(i+1)
                 path.pop()
 
@@ -14,7 +15,7 @@ class Solution:
 
         n = len(nums)
         path = []
-        result = []
+        result = [[]]
         dp(0)
         return result
 
