@@ -997,6 +997,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0039-combination-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0051-n-queens/) | Hard |
+| [0077-combinations](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0077-combinations/) | Medium |
 | [0078-subsets](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0090-subsets-ii/) | Medium |
 | [0113-path-sum-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0113-path-sum-ii/) | Medium |
