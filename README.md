@@ -1138,4 +1138,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
+## Longest Common Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1143-longest-common-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1143-longest-common-subsequence/) | Medium |
 <!---LeetCode Topics End-->
