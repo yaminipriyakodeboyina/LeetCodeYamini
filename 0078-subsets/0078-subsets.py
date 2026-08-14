@@ -3,7 +3,8 @@ class Solution:
        
 
         def dp(start):
-
+            if start == n:
+                return
             
             for i in range(start, n):
                 path.append(nums[i])
