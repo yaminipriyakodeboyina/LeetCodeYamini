@@ -11,7 +11,7 @@ class Solution:
 
         @cache
         def getScore(left, right):
-            if right-left < 2:
+            if left+1==right:
                 return 0
             min_val = float("inf")
             for k in range(left+1, right):
