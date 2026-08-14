@@ -4,7 +4,7 @@ class Solution:
 
         def dp(start):
 
-            result.append(path.copy())
+            result.append(path[::])
             for i in range(start, n):
                 path.append(nums[i])
                 dp(i+1)
