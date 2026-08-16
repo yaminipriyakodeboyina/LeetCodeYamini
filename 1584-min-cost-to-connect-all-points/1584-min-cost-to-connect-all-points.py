@@ -32,7 +32,7 @@ class Solution:
 
                 if distance[next_node] > dist_node:
                     distance[next_node] = dist_node
-        return result
+        return sum(distance)
 
 
 
