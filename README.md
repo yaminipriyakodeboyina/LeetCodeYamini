@@ -643,6 +643,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1046-last-stone-weight/) | Easy |
 | [1094-car-pooling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1094-car-pooling/) | Medium |
+| [1135-connecting-cities-with-minimum-cost](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1135-connecting-cities-with-minimum-cost/) | Medium |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1514-path-with-maximum-probability/) | Medium |
@@ -871,6 +872,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0847-shortest-path-visiting-all-nodes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0990-satisfiability-of-equality-equations](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [0997-find-the-town-judge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0997-find-the-town-judge/) | Easy |
+| [1135-connecting-cities-with-minimum-cost](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1135-connecting-cities-with-minimum-cost/) | Medium |
 | [1192-critical-connections-in-a-network](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1192-critical-connections-in-a-network/) | Hard |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
@@ -976,6 +978,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0827-making-a-large-island](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0827-making-a-large-island/) | Hard |
 | [0959-regions-cut-by-slashes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0959-regions-cut-by-slashes/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
+| [1135-connecting-cities-with-minimum-cost](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1135-connecting-cities-with-minimum-cost/) | Medium |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | Hard |
 | [1584-min-cost-to-connect-all-points](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1631-path-with-minimum-effort/) | Medium |
@@ -1059,6 +1062,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Minimum Spanning Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1135-connecting-cities-with-minimum-cost](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1135-connecting-cities-with-minimum-cost/) | Medium |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | Hard |
 | [1584-min-cost-to-connect-all-points](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Brainteaser
