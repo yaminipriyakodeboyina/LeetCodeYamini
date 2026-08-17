@@ -56,7 +56,7 @@ class Solution:
             house2 = house3
         return house2
         '''
-        # # REBOCTT
+        # REBOCTT
         # if len(nums) == 1:
         #     return nums[0]
         # house1 = nums[0] # 2
@@ -72,18 +72,18 @@ class Solution:
         #TC O(n) SC O(1)
 
 
-        if nums == None:
-            return None
-        if len(nums)==1:
-            return nums[0]
-        house0 = nums[0]
-        house1 = max(house0, nums[1])
+        # if nums == None:
+        #     return None
+        # if len(nums)==1:
+        #     return nums[0]
+        # house0 = nums[0]
+        # house1 = max(house0, nums[1])
 
-        for i in range(2, len(nums)):
-            house2=max(house0+nums[i], house1)
-            house0 = house1
-            house1 = house2
-        return house1
+        # for i in range(2, len(nums)):
+        #     house2=max(house0+nums[i], house1)
+        #     house0 = house1
+        #     house1 = house2
+        # return house1
 
 
 
@@ -113,5 +113,19 @@ class Solution:
         #     dp1 = dp2
         #     dp2 = dp3
         # return dp2
+
+        if len(nums) == 0:
+            return 0
+        elif len(nums) <= 2:
+            return max(nums)
+        house1 = nums[0]
+        house2 = max(nums[0], nums[1])
+
+        for i in range(2, len(nums)):
+            
+            tmp = max(house1+nums[i], house2)
+            house1= house2
+            house2=tmp
+        return house2
 
             
