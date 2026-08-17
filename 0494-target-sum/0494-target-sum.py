@@ -2,6 +2,25 @@ class Solution:
     def findTargetSumWays(self, nums: List[int], target: int) -> int:
 
         '''
+        target
+        
+        dp(i, sum):
+
+        if i == len(nums):
+            return 1 if  sum == 0 else 0
+
+            
+
+        return dp(i+1, sum-nums[i]) + dp(i+1, sum+nums[i])
+
+        dp(0,0)
+
+
+        '''
+
+
+
+        '''
             +,-
             count the no of expression that can lead to target
 
@@ -36,10 +55,10 @@ class Solution:
         '''
         @cache
         def backtracking(i, cur_sum):
-            if target == cur_sum  and i == len(nums):
+            if target == cur_sum  and i == len(nums): # 3 == 0 and 0 == 3
                 return 1
 
-            if target != cur_sum and i == len(nums):
+            if target != cur_sum and i == len(nums): # 3 != 0 and 0 == 2
                 return 0
 
             # 2 choices
@@ -169,6 +188,5 @@ class Solution:
         # # return prev[-1]
 
         # # # TC O(target*n) SC O(target)
-        
         
         
