@@ -21,15 +21,34 @@ class Solution:
 
         '''
 
-        cur_far, cur_end = 0, 0
-        ans = 0
-        n = len(nums)
-        for i in range(n-1):
-            cur_far = max(cur_far, i+nums[i])
-            if i == cur_end:
-                ans+=1
-                cur_end = cur_far
-        return ans
+        # cur_far, cur_end = 0, 0
+        # ans = 0
+        # n = len(nums)
+        # for i in range(n-1):
+        #     cur_far = max(cur_far, i+nums[i])
+        #     if i == cur_end:
+        #         ans+=1
+        #         cur_end = cur_far
+        # return ans
+
+        '''
+        array that has
+        main jumps to reach that index
+
+        dp[0] = 0
+
+        dp[i] = max(dp[i-1] + dp[])
+
+        2,3,1,1,0
+       ,0
+
+        '''
+
+        # def dp(i):
+        #     if i >= len(nums)-1:
+        #         return 0
+            
+        #     return nums[i] + 
 
 
 
@@ -46,7 +65,27 @@ class Solution:
         #         end = far
         #         steps +=1
         #         far = 0
-        # return steps
+        # return 
+        
+
+        curr_end = 0
+        curr_far = 0
+        jumps = 0
+        n = len(nums)
+        for i in range(n-1):
+            curr_far = max(curr_far, nums[i]+i)
+
+            if curr_end == i:
+                jumps += 1
+                curr_end = curr_far
+        return jumps
+
+
+        
+
+
+
+
         
 
         
