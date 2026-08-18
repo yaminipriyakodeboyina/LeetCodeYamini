@@ -18,6 +18,13 @@ class Solution:
         return left
 
 
+        # left = 0
+        # right = len(nums)-1
+
+        # while left <= right:
+
+        #     if nums[mid+1] > nums[mid]:
+                
 
 
 
