@@ -45,5 +45,27 @@ class Solution:
         return result
 
 
+
+        # def backtracking(j):
+        #     nonlocal total, path, result
+        #     if total == target:
+        #         result.append(path[:])
+        #         return
+        #     elif total > target:
+        #         return
+
+        #     for i in range(j,len(candidates)): # 2
+        #         total += candidates[i]
+        #         path.append(candidates[i])
+        #         backtracking(i)
+        #         total -= path[-1]
+        #         path.pop()
+                
+        # path = [] # [2,3,6,7]. [2]
+        # total = 0 # 2
+        # result = []
+        # backtracking(0)
+        # return result
+
         
         
