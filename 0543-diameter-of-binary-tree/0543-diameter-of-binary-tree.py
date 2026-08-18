@@ -39,3 +39,5 @@ class Solution:
         preorder(root) # 1
         return maxLength
 
+
+        #TC O(n) O(n) O(h) h = logn
