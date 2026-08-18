@@ -3,7 +3,7 @@ class Solution:
 
         '''
         binary search tree
-        highest bound
+        lowest bound
         '''
         left = 0
         right = len(nums)-1
