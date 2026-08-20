@@ -15,19 +15,38 @@ class Solution:
         cal 
         end-start+1 and append to new list and return
         '''
-        ch ={}
+        # ch ={}
+
+        # for i in range(len(s)):
+        #     ch[s[i]] = i
+
+        
+        # start =0
+        # end = 0
+        # result = []
+        # for i in range(len(s)):
+        #     end = max(end,ch[s[i]])
+
+        #     if end == i:
+        #         result.append(end-start+1)
+        #         start = i+1
+        # return result
+
+
+
+        ch = {}
+        n = len(s)
+        result = []
 
         for i in range(len(s)):
             ch[s[i]] = i
-
-        
-        start =0
         end = 0
-        result = []
-        for i in range(len(s)):
-            end = max(end,ch[s[i]])
+        start = 0
+        for i in range(n):
+            end = max(end, ch[s[i]])
 
             if end == i:
-                result.append(end-start+1)
+                result.append(end - start +1)
                 start = i+1
         return result
+
