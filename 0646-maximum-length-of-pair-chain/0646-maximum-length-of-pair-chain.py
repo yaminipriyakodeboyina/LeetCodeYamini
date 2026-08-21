@@ -17,6 +17,7 @@ class Solution:
 
 
         pairs.sort(key = lambda x:x[1])
+        # pairs.sort(key = lambda x:x[0])
         last_end = float("-inf")
         chain = 0
         for pair in pairs:
