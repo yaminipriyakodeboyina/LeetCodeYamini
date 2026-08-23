@@ -156,6 +156,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1891-cutting-ribbons](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1891-cutting-ribbons/) | Medium |
 | [2050-parallel-courses-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2050-parallel-courses-iii/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2101-detonate-the-maximum-bombs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2101-detonate-the-maximum-bombs/) | Medium |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 | [2402-meeting-rooms-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2402-meeting-rooms-iii/) | Hard |
@@ -457,6 +458,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2101-detonate-the-maximum-bombs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2101-detonate-the-maximum-bombs/) | Medium |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 | [2360-longest-cycle-in-a-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 ## Doubly-Linked List
@@ -490,6 +492,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0976-largest-perimeter-triangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1025-divisor-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1025-divisor-game/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [2101-detonate-the-maximum-bombs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2101-detonate-the-maximum-bombs/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -859,6 +862,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2101-detonate-the-maximum-bombs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2101-detonate-the-maximum-bombs/) | Medium |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 | [2360-longest-cycle-in-a-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
@@ -897,6 +901,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1971-find-if-path-exists-in-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2050-parallel-courses-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2050-parallel-courses-iii/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2101-detonate-the-maximum-bombs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2101-detonate-the-maximum-bombs/) | Medium |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 | [2360-longest-cycle-in-a-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
@@ -1067,6 +1072,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0149-max-points-on-a-line](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [2101-detonate-the-maximum-bombs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2101-detonate-the-maximum-bombs/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
