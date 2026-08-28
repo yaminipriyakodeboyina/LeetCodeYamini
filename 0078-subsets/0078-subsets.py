@@ -26,12 +26,18 @@ class Solution:
         SC: n (rescursion tree)
             n*2^n + n. < space complexity including result
 
+        [1,1]
+
+        [],[1],[1]
+
         '''
 
         def dp(i):
             
             result.append(path.copy())
             for k in range(i,n):
+                if k-1 >=i and nums[k-1] == nums[k]:
+                    continue
                 path.append(nums[k])
                 dp(k+1)
                 path.pop()
