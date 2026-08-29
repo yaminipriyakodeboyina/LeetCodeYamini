@@ -4,24 +4,61 @@ class Solution:
 
         
 
-        n = len(isConnected)
+        # n = len(isConnected)
 
-        def dfs(i):
-            visited.add(i)
+        # def dfs(i):
+        #     visited.add(i)
 
-            for j in range(n):
-                if i != j and isConnected[i][j] == 1 and j not in visited:
-                    dfs(j)
+        #     for j in range(n):
+        #         if i != j and isConnected[i][j] == 1 and j not in visited:
+        #             dfs(j)
     
 
-        visited = set()
-        count = 0
-        for i in range(n):
-            if i not in visited:
-                dfs(i)
-                count += 1
-        return count
+        # visited = set()
+        # count = 0
+        # for i in range(n):
+        #     if i not in visited:
+        #         dfs(i)
+        #         count += 1
+        # return count
 
+        n = len(isConnected)
+
+        parent = [i for i in range(n)]
+
+        rank = [0] * n
+
+        def find(x):
+            if x != parent[x]:
+                parent[x] = find(parent[x])
+            return parent[x]
+
+        def union(a,b):
+            
+            roota = find(a)
+
+            rootb = find(b)
+
+            if roota == rootb:
+                return False
+
+
+            if rank[roota] > rank[rootb]:
+                parent[rootb] = roota
+            elif rank[roota] < rank[rootb]:
+                parent[roota] = rootb
+            else:
+                rank[roota] += 1
+                parent[rootb] = roota
+            return True
+
+        components = n
+        for i in range(n):
+            for j in range(n):
+                if isConnected[i][j] == 1:
+                    if union(i,j):
+                        components -= 1
+        return components
 
 
 
