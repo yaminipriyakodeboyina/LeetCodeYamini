@@ -9,8 +9,6 @@ class Solution:
             adj_list[a].append(b)
             adj_list[b].append(a)
 
-
-        
         
         def dfs(node, parent):
             nonlocal time
@@ -23,22 +21,13 @@ class Solution:
 
                 if nei_node == parent:
                     continue
-
                 elif disc[nei_node] == -1:
-
                     dfs(nei_node, node)
                     low[node] = min(low[node], low[nei_node])
-                    
                     if disc[node] < low[nei_node]:
                         bridges.append([node, nei_node])
-                    
                 else:
                     low[node] = min(low[node], disc[nei_node])
-
-
-
-
-
 
 
         disc = [-1] * n
