@@ -6,13 +6,13 @@ class Solution:
         gives unique elemnts
         '''
 
-        def dfs(node):
-            visited.add(node)
+        def dfs(node, prev):
+
             result.append(node)
 
             for nei_node in adj_list[node]:
-                if nei_node not in visited:
-                    dfs(nei_node)
+                if nei_node != prev:
+                    dfs(nei_node, node)
 
         adj_list = defaultdict(list)
         
@@ -21,7 +21,7 @@ class Solution:
             adj_list[v].append(u)
 
         
-        visited = set()
+
         result = []
         start = None
         for node in adj_list:
@@ -29,7 +29,7 @@ class Solution:
                 start = node
                 break
         
-        dfs(start)
+        dfs(start, None)
 
         return result
 
