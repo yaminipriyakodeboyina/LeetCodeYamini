@@ -1246,8 +1246,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0332-reconstruct-itinerary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0332-reconstruct-itinerary/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Semi-Eulerian Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0332-reconstruct-itinerary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0332-reconstruct-itinerary/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 <!---LeetCode Topics End-->
