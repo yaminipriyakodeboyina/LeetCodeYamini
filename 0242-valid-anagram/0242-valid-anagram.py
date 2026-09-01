@@ -18,10 +18,17 @@ class Solution:
         iterate over s dict:
         if s[char] > 0
             return False
+
+
+        Tc = O(s+t)
+        sc = O(s)
         '''
 
         ns = len(s)
         nt = len(t)
+        if ns != nt:
+            return False
+
         sdict = defaultdict(int)
 
         for char in s:
@@ -33,9 +40,6 @@ class Solution:
             if sdict[char] < 0:
                 return False
         
-        for char in sdict:
-            if sdict[char] > 0:
-                return False
         return True
                 
 
