@@ -14,6 +14,8 @@ class Solution:
         sufix = 1
         sufix = 1*5
                 30,24
+        O(n)
+        o(n)
 
         '''
         n = len(nums)
@@ -25,11 +27,10 @@ class Solution:
         for i in range(n-1, -1, -1):
             if i == n-1:
                 sufix = 1
-                result[i] = prefix[i]
             else:
                 sufix *= nums[i+1]
-                result[i] = prefix[i]*sufix
-        return result
+                prefix[i] *= sufix
+        return prefix
 
 
 
