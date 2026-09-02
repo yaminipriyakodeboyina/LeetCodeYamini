@@ -2,28 +2,24 @@ class Solution:
     def maxProfit(self, prices: List[int]) -> int:
 
         '''
-
-        3,2,4,1
-
-        b = 3
-        s = 3
-
-        b = 2
-        s = 4
-
-        2
-        
-
+        buy =. infinity 
+        sell
+        result 
+        iterate over the numbers:
+        if buy > nums[i]:
+            buy = nums[i]
+        else:
+            result = max(nums[i]-buy, result)
         '''
 
+        buy = float("inf")
+        result = 0
 
-        buy_day = prices[0]
-        result = float("-inf")
-        for i in range(len(prices)):
-            if buy_day > prices[i]:
-                buy_day = prices[i]
+        for price in prices:
+            if buy >= price:
+                buy = price
             else:
-                result = max(result, prices[i]-buy_day)
+                result = max(result, price - buy)
         return result
 
 
@@ -33,17 +29,49 @@ class Solution:
 
 
 
-        # bday = prices[0]
-        # sday = prices[0]
-        # result = 0
+        # '''
 
-        # for i in range(1,len(prices)):
-        #     if prices[i] < bday:
-        #         bday = prices[i]
+        # 3,2,4,1
+
+        # b = 3
+        # s = 3
+
+        # b = 2
+        # s = 4
+
+        # 2
+        
+
+        # '''
+
+
+        # buy_day = prices[0]
+        # result = float("-inf")
+        # for i in range(len(prices)):
+        #     if buy_day > prices[i]:
+        #         buy_day = prices[i]
         #     else:
-        #         result = max(result, prices[i]-bday)
-                
+        #         result = max(result, prices[i]-buy_day)
         # return result
+
+
+
+
+
+
+
+
+        # # bday = prices[0]
+        # # sday = prices[0]
+        # # result = 0
+
+        # # for i in range(1,len(prices)):
+        # #     if prices[i] < bday:
+        # #         bday = prices[i]
+        # #     else:
+        # #         result = max(result, prices[i]-bday)
+                
+        # # return result
             
 
 
@@ -61,37 +89,37 @@ class Solution:
 
 
 
-        # # buyDay = prices[0]
-        # # sellDay = prices[0]
-        # # maxProfit = 0
-        # # for i in range(0, len(prices)):
-        # #     if sellDay < prices[i]:
-        # #         sellDay = prices[i]
-        # #         maxProfit = max(maxProfit, sellDay - buyDay)
-        # #     elif buyDay > prices[i]:
-        # #         buyDay = prices[i]
-        # #         sellDay = prices[i]
-        # # return maxProfit
-        # min_price = float("inf")
-        # best = 0
-        # for i in range(len(prices)):
-        #     min_price = min(min_price, prices[i])
-        #     best = max(best, prices[i]-min_price)
-        # return best
+        # # # buyDay = prices[0]
+        # # # sellDay = prices[0]
+        # # # maxProfit = 0
+        # # # for i in range(0, len(prices)):
+        # # #     if sellDay < prices[i]:
+        # # #         sellDay = prices[i]
+        # # #         maxProfit = max(maxProfit, sellDay - buyDay)
+        # # #     elif buyDay > prices[i]:
+        # # #         buyDay = prices[i]
+        # # #         sellDay = prices[i]
+        # # # return maxProfit
+        # # min_price = float("inf")
+        # # best = 0
+        # # for i in range(len(prices)):
+        # #     min_price = min(min_price, prices[i])
+        # #     best = max(best, prices[i]-min_price)
+        # # return best
 
 
 
 
-        # bday=prices[0]
-        # sday=prices[0]
-        # maxpro=0
-        # for i in range(1,len(prices)):
-        #     if sday<prices[i]:
-        #         sday=prices[i]
-        #         maxpro=max(maxpro,sday-bday)
-        #     elif bday>prices[i]:
-        #         bday=prices[i]
-        #         sday=prices[i]
-        # return maxpro
+        # # bday=prices[0]
+        # # sday=prices[0]
+        # # maxpro=0
+        # # for i in range(1,len(prices)):
+        # #     if sday<prices[i]:
+        # #         sday=prices[i]
+        # #         maxpro=max(maxpro,sday-bday)
+        # #     elif bday>prices[i]:
+        # #         bday=prices[i]
+        # #         sday=prices[i]
+        # # return maxpro
                 
         
