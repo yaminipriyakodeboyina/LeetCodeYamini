@@ -16,7 +16,7 @@ class Solution:
         result = 0
 
         for price in prices:
-            if buy >= price:
+            if buy > price:
                 buy = price
             else:
                 result = max(result, price - buy)
