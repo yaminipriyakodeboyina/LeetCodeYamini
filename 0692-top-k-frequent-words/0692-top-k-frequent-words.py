@@ -1,26 +1,33 @@
-import heapq
+class Word:
+            def __init__(self, word, freq):
+                self.word = word
+                self.freq = freq
 
-class Pair:
-    def __init__(self, word, freq):
-        self.word = word
-        self.freq = freq
-    def __lt__(self, p):
-        return self.freq < p.freq or (self.freq == p.freq and self.word > p.word) # 2, zat.  2, pinc
-
+            def __lt__(self, other):
+                if self.freq != other.freq:
+                    return self.freq < other.freq
+                return self.word > other.word
 class Solution:
     def topKFrequent(self, words: List[str], k: int) -> List[str]:
 
-        h = []
-        cnts = Counter(words)
-
-        for word, count in cnts.items():
-            heapq.heappush(h, Pair(word, count))
-            if len(h) > k:
-                heapq.heappop(h)
-            
-        return [p.word for p in sorted(h, reverse=True)]
-
         
 
+        count = Counter(words)
+        
+        heap = []
 
-       
+        for key in count:
+            
+            heapq.heappush(heap, Word(key, count[key]))
+            if len(heap) > k:
+                heapq.heappop(heap)
+        result = []
+        while heap:
+            result.append(heapq.heappop(heap).word)
+        return result[::-1]
+
+
+
+                # 2.c 2a
+                # 2a 2c
+
