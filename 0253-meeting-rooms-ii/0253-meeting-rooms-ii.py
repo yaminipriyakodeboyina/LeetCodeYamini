@@ -16,7 +16,7 @@ class Solution:
         heap = []
         intervals.sort(key = lambda x:x[0])
         for x,y in intervals:
-            if heap and heap[0] <= x:
+            while heap and heap[0] <= x:
                 heapq.heappop(heap)    
             heapq.heappush(heap,y)
             result = max(result, len(heap))
