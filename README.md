@@ -194,6 +194,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0443-string-compression](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0443-string-compression/) | Medium |
 | [0455-assign-cookies](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0455-assign-cookies/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
+| [0567-permutation-in-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0567-permutation-in-string/) | Medium |
 | [0763-partition-labels](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0763-partition-labels/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0905-sort-array-by-parity/) | Easy |
@@ -311,6 +312,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0523-continuous-subarray-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0525-contiguous-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0567-permutation-in-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0567-permutation-in-string/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0721-accounts-merge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0721-accounts-merge/) | Medium |
@@ -551,6 +553,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0443-string-compression](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0443-string-compression/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
+| [0567-permutation-in-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0567-permutation-in-string/) | Medium |
 | [0639-decode-ways-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0639-decode-ways-ii/) | Hard |
 | [0664-strange-printer](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0664-strange-printer/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0678-valid-parenthesis-string/) | Medium |
@@ -572,6 +575,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0239-sliding-window-maximum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
+| [0567-permutation-in-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0567-permutation-in-string/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0643-maximum-average-subarray-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
