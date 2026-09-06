@@ -1,48 +1,32 @@
 class Solution:
     def isValid(self, s: str) -> bool:
 
-        ''''
-        stack and push if it is open bracket
-        if it is closed bracket, pop and see if it matching open bracket
-        if yes retirn true
-        else return false
+        '''
+        ({[]})
+        
+        (} return Fale
+        ({}) stack - True
+        ({} - return False
+
+        itearte over the s:
+            if open bracket
+                add to the stack
+            else:
+                stack top != corresponding open bracket
+                    return False
+        return True stack is empty or False if not empty
+
         '''
 
-        stack = [] # "([])"
-        parentheses = {"}":"{", ")":"(","]":"["} # 
-
+        bracket = {")":"(", "}":"{", "]":"["}
+        stack = []
         for char in s:
-            if char in "{([":
-                stack.append(char) # ([)
-            elif not stack or stack.pop() != parentheses[char]: # []
+            if char in "{[(":
+                stack.append(char)
+            else:
+                if not stack or stack.pop() != bracket[char]:
                     return False
-        return not stack
+        return True if not stack else False
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        # d = {"}":"{", "]":"[", ")":"("}
-        # stack = []
-        # for char in s:
-        #     if char in "({[":
-        #         stack.append(char)
-        #     elif char in "}])":
-        #         if not stack or stack[-1] != d[char]:
-        #             return False
-        #         last = stack.pop()
-        # return not stack
-                    
         
