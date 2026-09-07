@@ -2,23 +2,32 @@ class Solution:
     def minMeetingRooms(self, intervals: List[List[int]]) -> int:
         
         '''
-        O(n^2)
+        intervals
 
-        heap
-        count =0
-        ietrate over the meetings
-        heap
+        intervals.sort
+
+        iterate over the intervals:
+            interaval start > end of the smallest 
+                pop the heap
+            assign a interaval
+                push the end time of the interval
+            result = max(len(heap), result)
+        return result
+
+        Time complexity n logn
+        Space complexity n
+
         '''
 
-
-        result = 0
-
+        intervals.sort()
         heap = []
-        intervals.sort(key = lambda x:x[0])
-        for x,y in intervals:
-            while heap and heap[0] <= x:
-                heapq.heappop(heap)    
-            heapq.heappush(heap,y)
+        result = 0
+        for interval in intervals:
+
+            start, end = interval[0], interval[1]
+
+            while heap and heap[0] <= start:
+                    heapq.heappop(heap)
+            heapq.heappush(heap, end)
             result = max(result, len(heap))
         return result
-        
