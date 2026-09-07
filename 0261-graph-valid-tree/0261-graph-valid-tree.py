@@ -96,8 +96,8 @@ class Solution:
                 return True
 
         dsu = DSU(n)
-        if len(edges) != n-1:
-            return False
+        # if len(edges) != n-1:
+        #     return False
         components = n
         for u,v in edges:
             if not dsu.union(u,v):
