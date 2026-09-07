@@ -28,12 +28,12 @@ class Solution:
         return result
 
         '''
-        2, -1, 3, -6
+        2, 3, -2, 4
 
         max_prod    min_prod    temp_max
             2           2           
-            -1          -2            -1
-             3           -6              3
+            6          3            6
+            3           -6          -2
              36             -18              36
         
 
