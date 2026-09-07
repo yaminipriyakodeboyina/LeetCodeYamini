@@ -15,7 +15,8 @@ class Solution:
         1,1
         { - 0,1
         {} 0,0
-
+        time complexity 2 ^n
+        space n*2^n
         '''
 
         def dp(open_, close):
@@ -23,7 +24,7 @@ class Solution:
                 result.append("".join(path[::]))
                 return
             
-            if open_ == close or (open_ < close and open_ != 0):
+            if open_ > 0:
                 path.append("(")
                 dp(open_-1, close)
                 path.pop()
