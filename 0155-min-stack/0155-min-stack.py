@@ -13,7 +13,7 @@ class MinStack:
     def pop(self) -> None:
         if len(self.minStack) - 1 == self.monoMinStack[-1]:
             self.monoMinStack.pop()
-        return self.minStack.pop()
+        self.minStack.pop()
 
     def top(self) -> int:
         return self.minStack[-1]
@@ -31,3 +31,5 @@ class MinStack:
 # obj.pop()
 # param_3 = obj.top()
 # param_4 = obj.getMin()
+# time complexity O(1)
+# space complexity O()
