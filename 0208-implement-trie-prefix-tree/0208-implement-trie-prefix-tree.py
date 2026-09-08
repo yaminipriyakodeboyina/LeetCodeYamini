@@ -1,6 +1,6 @@
 class TrieNode:
     def __init__(self, neighbors=None):
-        self.neighbors = neighbors if neighbors else {}
+        self.neighbors = neighbors if neighbors != None else {}
         self.isWord = False
 
 class Trie:
@@ -9,7 +9,7 @@ class Trie:
         self.root = TrieNode()
         
 
-    def insert(self, word: str) -> None:
+    def insert(self, word: str) -> None: # Time complexity  O(n) n = no of chars in word space complexity Trie O(k) all nodes in Trienode
         node = self.root
         for char in word:
             if char in node.neighbors:
@@ -20,7 +20,7 @@ class Trie:
         node.isWord = True
         
 
-    def search(self, word: str) -> bool:
+    def search(self, word: str) -> bool: ## Time complexity  O(n) n = no of chars in word space complexity Trie O(k) all nodes in Trienode
         node = self.root
         for char in word:
             if char in node.neighbors:
@@ -30,7 +30,7 @@ class Trie:
         return node.isWord
         
 
-    def startsWith(self, prefix: str) -> bool:
+    def startsWith(self, prefix: str) -> bool: # Time complexity  O(n) n = no of chars in word space complexity Trie O(k) all nodes in Trienode
         node = self.root
         for char in prefix:
             if char in node.neighbors:
@@ -45,3 +45,5 @@ class Trie:
 # obj.insert(word)
 # param_2 = obj.search(word)
 # param_3 = obj.startsWith(prefix)
+
+# time comolexuty
