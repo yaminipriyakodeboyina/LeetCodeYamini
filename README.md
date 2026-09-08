@@ -1285,4 +1285,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0022-generate-parentheses/) | Medium |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
