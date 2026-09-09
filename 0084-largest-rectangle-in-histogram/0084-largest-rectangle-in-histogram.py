@@ -33,9 +33,10 @@ class Solution:
             return 0
         result = float("-inf")
         stack = [-1]
-        heights.append(0)
+        
         for i in range(n+1):
-            while stack[-1] != -1 and heights[stack[-1]] >= heights[i]:
+            current_height = heights[i] if i < n else 0
+            while stack[-1] != -1 and heights[stack[-1]] >= current_height:
                 index = stack.pop()
                 width = i-stack[-1]-1
                 result = max(result, heights[index] * width)
