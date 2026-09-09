@@ -35,7 +35,7 @@ class Solution:
         stack = [-1]
         
         for i in range(n+1):
-            current_height = heights[i] if i < n else 0
+            current_height = heights[i] if i < n else float("-inf")
             while stack[-1] != -1 and heights[stack[-1]] >= current_height:
                 index = stack.pop()
                 width = i-stack[-1]-1
