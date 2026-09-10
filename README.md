@@ -1234,6 +1234,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0646-maximum-length-of-pair-chain](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 ## Knapsack Problem
 | Problem Name | Difficulty |
