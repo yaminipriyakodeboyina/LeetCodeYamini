@@ -2,18 +2,46 @@ class Solution:
     def lengthOfLIS(self, nums: List[int]) -> int:
 
         '''
-        matrix 
+        5,2,6,7,1,9
 
+        5,6,7,9
+
+        1,6,7,9
+
+        Time complexity O(nlogn)
+        space complexity O(n)
 
         '''
-        sub = [nums[0]]
-        for i in range(1,len(nums)):
-            if sub[-1] < nums[i]: # 2, 3, 7, 18
-                sub.append(nums[i])
-            else:
-                j = 0 # 0 
-                while nums[i] > sub[j]: # 10 >
-                    j+= 1
-                sub[j] = nums[i]
-        return len(sub)
+        def insertPosition(target):
+            left  = 0
+            right = len(increasing) - 1
 
+            while left <= right:
+                
+                mid = (left+right) // 2
+
+                if increasing[mid] < target:
+                    left = mid + 1
+                elif increasing[mid] > target:
+                    right = mid - 1
+                else:
+                    return mid
+            return left
+
+
+
+        increasing = []
+
+        for i in range(len(nums)):
+            index = insertPosition(nums[i])
+
+            if index == len(increasing):
+                increasing.append(nums[i])
+            else:
+                increasing[index] = nums[i]
+
+        return len(increasing)
+
+        
+
+        
