@@ -35,6 +35,38 @@ class Solution:
         return health[0][0]
 
 
+
+
+
+
+
+
+
+
+
+        m = len(dungeon)
+        n = len(dungeon[0])
+
+        health = [[0]*n for _ in range(m)]
+
+        def getMinhealth(i,j):
+            right, down = float("inf"), float("inf")
+            if i+1 < m-1:
+                down = health[i+1][j]
+            
+            if j+1 < n-1:
+                right = health[i][j+1]
+            minhealth = min(down, right)
+
+            return minheath if minhealth != float("inf") else 1
+
+        for i in range(m-1, -1, -1):
+            for j in range(n-1, -1, -1):
+                health[i][j] = max(getMinhealth(i,j)-dungeon[i][j], 1)
+
+        return health[0][0]
+
+
         # '''
 
         # 0th row, 0th cols  has sum along rows and cols
