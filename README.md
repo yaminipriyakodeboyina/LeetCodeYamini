@@ -1230,6 +1230,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [2050-parallel-courses-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2050-parallel-courses-iii/) | Hard |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
