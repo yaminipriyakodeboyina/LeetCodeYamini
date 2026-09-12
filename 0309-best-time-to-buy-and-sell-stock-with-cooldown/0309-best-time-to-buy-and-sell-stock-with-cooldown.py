@@ -2,27 +2,126 @@ class Solution:
     def maxProfit(self, prices: List[int]) -> int:
 
         '''
-        prices
-        buy  sell 1cool off 
-        dynamic
+        prices[i]
 
-        i, buy, sell cool
+        max profit
+
+        trasaction - 1 buyt and 1 sell
+
+
+        buy sell colldown buy
+
+        2,3,2,2,1,5. return 5
+        input empty return 0
+
+        2,3,1,6
+        return 5
+
+        buy, sell, skip, colldown
+
+        dp(i, holding, cooldown)
+        max profit we can acheive ith day with holding and cooldown state
+        @cache
+        def dp :
+
+            base case
+                i == len(prices):
+                    return 0
+                
+                if cooldown:
+                    return dp(i, holding, False)
+                
+                // do something (buy or sell) or skip
+
+                result = 0
+
+                result = dp(i+1, holding, cooldown)
+
+                if holding:
+                    result = max(result, price[i]+dp(i+1, False, True))
+                else:
+                    result = max(result, -price[i]+dp(i+1, True, False))
+                return result
+        return dp(0, False, Fasle)
+
+        Time complexity O(n)
+        Space compexity O(n)
+        resursion(n)
         '''
-        for i in range(len(prices)):
-            hold = float("-inf")
-            sold = 0
-            rest = 0
+        @cache
+        def dp(i, holding, cooldown):
+            if i == n:
+                return 0
 
-            for price in prices:
-                prev_hold = hold
-                prev_sold = sold
-                prev_rest = rest
+            if cooldown:
+                return dp(i+1, holding, False)
 
-                hold = max(prev_hold, prev_rest - price)
-                sold = prev_hold + price
-                rest = max(prev_rest, prev_sold)
+            #skip
+            result = dp(i+1, holding, cooldown)
 
-            return max(sold, rest)
+            if holding: # sell
+                result = max(result, prices[i] + dp(i+1, False, True))
+            else:
+                result = max(result, -prices[i] + dp(i+1, True, False))
+
+            return result
+
+
+
+
+        n = len(prices)
+        return dp(0, False, False)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        # '''
+        # prices
+        # buy  sell 1cool off 
+        # dynamic
+
+        # i, buy, sell cool
+        # '''
+        # for i in range(len(prices)):
+        #     hold = float("-inf")
+        #     sold = 0
+        #     rest = 0
+
+        #     for price in prices:
+        #         prev_hold = hold
+        #         prev_sold = sold
+        #         prev_rest = rest
+
+        #         hold = max(prev_hold, prev_rest - price)
+        #         sold = prev_hold + price
+        #         rest = max(prev_rest, prev_sold)
+
+        #     return max(sold, rest)
 
 
         
