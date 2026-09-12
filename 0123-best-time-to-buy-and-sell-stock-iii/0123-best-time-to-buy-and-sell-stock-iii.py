@@ -1,39 +1,102 @@
 class Solution:
     def maxProfit(self, prices: List[int]) -> int:
+
+
+        '''
+        atmost 2 transactions
+
+        3   5   2   7
         
-        # @cache
-        # def dp(i, holding, transaction_left):
-        #     if  i == n or transaction_left == 0:
-        #         return 0 if not holding else float("-inf")
 
-        #     skip = dp(i+1, holding, transaction_left)
-
-        #     if holding:
-        #         sell = dp(i+1, False, transaction_left-1)+prices[i]
-        #         return max(sell, skip)
-
-        #     buy = dp(i+1, True, transaction_left) - prices[i]
-
-        #     return max(skip, buy)
+        2       sellbuy sell
 
 
-        # n = len(prices)
-        # return dp(0, False, 2)
+        def dp(i, holding, trasaction_left):
+            if trasaction_left == 0:
+                return 0
+            if trasaction_left > 0 and i == len(prices):
+                return float("-inf")
+
+            result = 0
+            # make the trasaction
+            if holding:
+
+                result = max(prices[i]+dp(i+1, False, trasaction_left-1), dp(i+1, True, trasaction_left))
+            else:
+                result = max(-prices[i]+dp(i+1, True, trasaction_left), dp(i+1, False, trasaction_left))
+
+            return result
+
+            
 
 
-        # n = len(prices)
-        # buy1 = float("-inf")
-        # sell1 = 0
-        # buy2 = float("-inf")
-        # sell2 = 0
+
+        dp(i, holding,trasaction_left)
+        dp(0, False, 2)
+        '''
+
+        @cache
+        def dp(i, holding, transaction_left):
+            if i == len(prices) or transaction_left == 0:
+                return 0 if not holding else float("-inf")
+
+
+            result = 0
+
+            if holding:
+                result = max(prices[i] + dp(i+1, False, transaction_left-1), dp(i+1, True, transaction_left))
+
+            else:
+                result = max(-prices[i] + dp(i+1, True, transaction_left), dp(i+1, False, transaction_left))
+            return result
+
+        return dp(0, False, 2)
+
+
+
+
+
+
+
+
+
+
+
+
         
-        # for i in range(n):
+        # # @cache
+        # # def dp(i, holding, transaction_left):
+        # #     if  i == n or transaction_left == 0:
+        # #         return 0 if not holding else float("-inf")
 
-        #     buy1 = max(buy1, -prices[i])
-        #     sell1 = max(sell1, buy1+prices[i])
-        #     buy2 = max(buy2, sell1-prices[i])
-        #     sell2 = max(sell2, buy2+prices[i])
-        # return sell2
+        # #     skip = dp(i+1, holding, transaction_left)
+
+        # #     if holding:
+        # #         sell = dp(i+1, False, transaction_left-1)+prices[i]
+        # #         return max(sell, skip)
+
+        # #     buy = dp(i+1, True, transaction_left) - prices[i]
+
+        # #     return max(skip, buy)
+
+
+        # # n = len(prices)
+        # # return dp(0, False, 2)
+
+
+        # # n = len(prices)
+        # # buy1 = float("-inf")
+        # # sell1 = 0
+        # # buy2 = float("-inf")
+        # # sell2 = 0
+        
+        # # for i in range(n):
+
+        # #     buy1 = max(buy1, -prices[i])
+        # #     sell1 = max(sell1, buy1+prices[i])
+        # #     buy2 = max(buy2, sell1-prices[i])
+        # #     sell2 = max(sell2, buy2+prices[i])
+        # # return sell2
 
 
         n = len(prices)
@@ -48,6 +111,9 @@ class Solution:
             buy2 = max(buy2, sell1-prices[i])
             sell2 = max(sell2, buy2+prices[i])
         return sell2
+
+
+        
 
 
         
