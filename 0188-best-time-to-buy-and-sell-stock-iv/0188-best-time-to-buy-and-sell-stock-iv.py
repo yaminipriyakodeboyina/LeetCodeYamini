@@ -27,6 +27,19 @@ class Solution:
                 sell[j] = max(sell[j], buy[j]+prices[i])
         return sell[k-1]
 
+        '''
+        2,1,3
+
+        3
+
+        i   price         buy                    sell               
+                        [-inf, -inf,-inf]         [0,0,0]   
+        0   2           [-2,-2,-2]                [0,0,0]
+        1   1           [-1, ]                    []
+
+
+
+        '''
 
 
 
