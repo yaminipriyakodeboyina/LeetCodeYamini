@@ -48,29 +48,50 @@ class Solution:
         Space compexity O(n)
         resursion(n)
         '''
-        @cache
-        def dp(i, holding, cooldown):
-            if i == n:
-                return 0
+        # @cache
+        # def dp(i, holding, cooldown):
+        #     if i == n:
+        #         return 0
 
-            if cooldown:
-                return dp(i+1, holding, False)
+        #     if cooldown:
+        #         return dp(i+1, holding, False)
 
-            #skip
-            result = dp(i+1, holding, cooldown)
+        #     #skip
+        #     result = dp(i+1, holding, cooldown)
 
-            if holding: # sell
-                result = max(result, prices[i] + dp(i+1, False, True))
-            else:
-                result = max(result, -prices[i] + dp(i+1, True, False))
+        #     if holding: # sell
+        #         result = max(result, prices[i] + dp(i+1, False, True))
+        #     else:
+        #         result = max(result, -prices[i] + dp(i+1, True, False))
 
-            return result
-
-
+        #     return result
 
 
-        n = len(prices)
-        return dp(0, False, False)
+
+
+        # n = len(prices)
+        # return dp(0, False, False)
+
+
+        hold = float("-inf")
+        sold = float("-inf")
+        rest = 0
+
+
+        for price in prices:
+
+            #
+            previous_hold = hold
+            previous_sold = sold
+            previous_rest = rest
+
+
+            hold = max(previous_hold, previous_rest-price)
+
+            sold = previous_hold+price
+
+            rest = max(previous_rest, previous_sold)
+        return max(sold, rest)
 
 
 
