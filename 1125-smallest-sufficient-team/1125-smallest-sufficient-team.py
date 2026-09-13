@@ -6,58 +6,124 @@ class Solution:
 
         people[i] contains list of skills of the person
 
-
-
-        f
-
-
-
-
-
-
         '''
-        
-        n = len(people)
+
         m = len(req_skills)
 
-        skill_id = dict()
+        n = len(people)
 
+        skill_id = dict()
+        
         for i, skill in enumerate(req_skills):
             skill_id[skill] = i
 
-        skills_mask_of_person = [0]* n
+        final_mask = (1 << m)-1
 
-        for i in range(n):
-            for skill in people[i]:
-                skills_mask_of_person[i] |= 1 << skill_id[skill]
+        person_mask = [0]*n
 
-        final_mask = (1 << m) - 1
+        for i,person_skills in enumerate(people):
+            for skill in person_skills:
+                person_mask[i] |= 1 << skill_id[skill]
+   
         @cache
         def dp(i, mask):
+            
             if mask == final_mask:
                 return ()
-            
+
             if i == n:
                 return None
-            take  = None
-            new_mask = skills_mask_of_person[i] | mask
-            if new_mask != mask:
-                take = dp(i+1, skills_mask_of_person[i] | mask)
 
+            # take
+            take = None
+            new_mask = mask | person_mask[i]
+            if new_mask != mask:
+                take = dp(i+1, new_mask)
+            if take is not None:
+                take = (i,) + take
+            # skip
             skip = dp(i+1, mask)
 
             if take is None:
                 return skip
-            take = (i,)+take
+
             if skip is None:
                 return take
 
             if len(take) < len(skip):
                 return take
-
             return skip
 
-        return dp(0, 0)
+            
+
+
+
+        return list(dp(0, 0))
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        # n = len(people)
+        # m = len(req_skills)
+
+        # skill_id = dict()
+
+        # for i, skill in enumerate(req_skills):
+        #     skill_id[skill] = i
+
+        # skills_mask_of_person = [0]* n
+
+        # for i in range(n):
+        #     for skill in people[i]:
+        #         skills_mask_of_person[i] |= 1 << skill_id[skill]
+
+        # final_mask = (1 << m) - 1
+        # @cache
+        # def dp(i, mask):
+        #     if mask == final_mask:
+        #         return ()
+            
+        #     if i == n:
+        #         return None
+        #     take  = None
+        #     new_mask = skills_mask_of_person[i] | mask
+        #     if new_mask != mask:
+        #         take = dp(i+1, skills_mask_of_person[i] | mask)
+
+        #     skip = dp(i+1, mask)
+
+        #     if take is None:
+        #         return skip
+        #     take = (i,)+take
+        #     if skip is None:
+        #         return take
+
+        #     if len(take) < len(skip):
+        #         return take
+
+        #     return skip
+
+        # return list(dp(0, 0))
+
+
+        
 
             
         
