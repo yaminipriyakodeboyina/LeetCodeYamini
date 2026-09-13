@@ -34,25 +34,43 @@ class Solution:
         return dp(root, False)
 
         ''' 
-        @cache
-        def dp(node, parent_rob):
+        # @cache
+        # def dp(node, parent_rob):
+        #     if not node:
+        #         return 0, 0
+
+        #     result = dp(node.left, False) + dp(node.right, False)
+
+        #     if not parent_rob:
+        #         rob = dp(node.left, True) + dp(node.right, True) + node.val
+        #         result = max(result, rob)
+        #     return result
+
+        # return dp(root,  False)
+
+        # '''
+        # Time complexity O(n)
+        # Space complexioty O(n)
+        # recursion worst caseO(n)
+        # '''
+
+        def dfs(node):
             if not node:
-                return 0
+                return 0, 0
 
-            result = dp(node.left, False) + dp(node.right, False)
+            skip_left, rob_left = dfs(node.left)
 
-            if not parent_rob:
-                rob = dp(node.left, True) + dp(node.right, True) + node.val
-                result = max(result, rob)
-            return result
+            skip_right, rob_right = dfs(node.right)
 
-        return dp(root,  False)
+            rob_current = skip_left + skip_right + node.val
+            
+            skip_current = max(rob_left, skip_left) + max(skip_right, rob_right)
 
-        '''
-        Time complexity O(n)
-        Space complexioty O(n)
-        recursion worst caseO(n)
-        '''
+            return skip_current, rob_current
+        
+        skip , rob = dfs(root)
+        return max(skip, rob)
+                
 
 
 
