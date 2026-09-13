@@ -6,20 +6,86 @@
 #         self.right = right
 class Solution:
     def rob(self, root: Optional[TreeNode]) -> int:
-        
-        @cache
-        def helper(node, parent_robbed):
+
+        '''
+        dp()
+
+        rob the house or skip
+
+        it will automatically contact the police if two directly-linked houses were broken into on the same night.
+
+            parent
+        left        right
+        dp()
+
+
+        dp(node) :# maximum amount rob from ith node onwards
+
+        def dp(node, parent_rob):
             if not node:
                 return 0
-            if parent_robbed:
-                return helper(node.left, False) + helper(node.right, False)
-            else:
-                return max(helper(node.left, False) + helper(node.right, False), node.val+helper(node.left, True) + helper(node.right, True))
+            
+            
+            skip_rob = dp(node.left, False)+dp(node.right,False)
+
+            if not parent_rob:
+                rob = dp(node.left, True)+dp(node.right,True)+node.val
+            return max(skip_rob, rob)
+        return dp(root, False)
+
+        ''' 
+        @cache
+        def dp(node, parent_rob):
+            if not node:
+                return 0
+
+            result = dp(node.left, False) + dp(node.right, False)
+
+            if not parent_rob:
+                rob = dp(node.left, True) + dp(node.right, True) + node.val
+                result = max(result, rob)
+            return result
+
+        return dp(root,  False)
+
+        '''
+        Time complexity O(n)
+        Space complexioty O(n)
+        recursion worst caseO(n)
+        '''
 
 
 
 
-        return helper(root, False)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        # @cache
+        # def helper(node, parent_robbed):
+        #     if not node:
+        #         return 0
+        #     if parent_robbed:
+        #         return helper(node.left, False) + helper(node.right, False)
+        #     else:
+        #         return max(helper(node.left, False) + helper(node.right, False), node.val+helper(node.left, True) + helper(node.right, True))
+
+
+
+
+        # return helper(root, False)
 
 
 
