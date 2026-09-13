@@ -39,8 +39,10 @@ class Solution:
             
             if i == n:
                 return None
-
-            take = dp(i+1, skills_mask_of_person[i] | mask)
+            take  = None
+            new_mask = skills_mask_of_person[i] | mask
+            if new_mask != mask:
+                take = dp(i+1, skills_mask_of_person[i] | mask)
 
             skip = dp(i+1, mask)
 
