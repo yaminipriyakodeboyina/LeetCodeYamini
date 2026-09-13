@@ -143,6 +143,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1091-shortest-path-in-binary-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1094-car-pooling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1094-car-pooling/) | Medium |
 | [1095-find-in-mountain-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1095-find-in-mountain-array/) | Hard |
+| [1125-smallest-sufficient-team](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1125-smallest-sufficient-team/) | Hard |
 | [1229-meeting-scheduler](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1229-meeting-scheduler/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1248-count-number-of-nice-subarrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -836,6 +837,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0968-binary-tree-cameras](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0968-binary-tree-cameras/) | Hard |
 | [1025-divisor-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1025-divisor-game/) | Easy |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
+| [1125-smallest-sufficient-team](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1125-smallest-sufficient-team/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
@@ -1080,6 +1082,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0864-shortest-path-to-get-all-keys](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0864-shortest-path-to-get-all-keys/) | Hard |
+| [1125-smallest-sufficient-team](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1125-smallest-sufficient-team/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1139,6 +1142,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0473-matchsticks-to-square](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0473-matchsticks-to-square/) | Medium |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
+| [1125-smallest-sufficient-team](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1125-smallest-sufficient-team/) | Hard |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
