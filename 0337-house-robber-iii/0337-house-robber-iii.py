@@ -34,19 +34,19 @@ class Solution:
         return dp(root, False)
 
         ''' 
-        # @cache
-        # def dp(node, parent_rob):
-        #     if not node:
-        #         return 0, 0
+        @cache
+        def dp(node, parent_rob):
+            if not node:
+                return 0
 
-        #     result = dp(node.left, False) + dp(node.right, False)
+            result = dp(node.left, False) + dp(node.right, False)
 
-        #     if not parent_rob:
-        #         rob = dp(node.left, True) + dp(node.right, True) + node.val
-        #         result = max(result, rob)
-        #     return result
+            if not parent_rob:
+                rob = dp(node.left, True) + dp(node.right, True) + node.val
+                result = max(result, rob)
+            return result
 
-        # return dp(root,  False)
+        return dp(root,  False)
 
         # '''
         # Time complexity O(n)
@@ -54,22 +54,22 @@ class Solution:
         # recursion worst caseO(n)
         # '''
 
-        def dfs(node):
-            if not node:
-                return 0, 0
+        # def dfs(node):
+        #     if not node:
+        #         return 0, 0
 
-            skip_left, rob_left = dfs(node.left)
+        #     skip_left, rob_left = dfs(node.left)
 
-            skip_right, rob_right = dfs(node.right)
+        #     skip_right, rob_right = dfs(node.right)
 
-            rob_current = skip_left + skip_right + node.val
+        #     rob_current = skip_left + skip_right + node.val
             
-            skip_current = max(rob_left, skip_left) + max(skip_right, rob_right)
+        #     skip_current = max(rob_left, skip_left) + max(skip_right, rob_right)
 
-            return skip_current, rob_current
+        #     return skip_current, rob_current
         
-        skip , rob = dfs(root)
-        return max(skip, rob)
+        # skip , rob = dfs(root)
+        # return max(skip, rob)
                 
 
 
