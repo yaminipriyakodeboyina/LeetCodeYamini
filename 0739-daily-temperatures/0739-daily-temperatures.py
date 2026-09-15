@@ -1,22 +1,49 @@
 class Solution:
     def dailyTemperatures(self, temperatures: List[int]) -> List[int]:
 
+
         '''
-        iterate through the array
-        while stack and nums[stack[-1]] < nums[i]:
-            index = stack.pop()
-            result[index] = i - index
-        return result
+        73,78,72,71,70,79
+
+        stack
+        montonically decreasing stack
+        indexex stack
+
+        iterate over the elments:
+            while stack and temperate < current:
+                pop
+                answer[pooped vcalue] = current-index
+            append
+
         '''
 
-        stack = [] # [2,5] [73,74,75,71,69,72,76,73]
-        result = [0]* len(temperatures) # [1,1,4,2,1,1,0,0]
-        for i in range(len(temperatures)): # 4
+
+        stack = []
+        n = len(temperatures)
+        ans = [0]*n
+        for i in range(len(temperatures)):
             while stack and temperatures[stack[-1]] < temperatures[i]:
                 index = stack.pop()
-                result[index] = i-index
+                ans[index] = i - index
             stack.append(i)
-        return result
+        return ans
+
+        # '''
+        # iterate through the array
+        # while stack and nums[stack[-1]] < nums[i]:
+        #     index = stack.pop()
+        #     result[index] = i - index
+        # return result
+        # '''
+
+        # stack = [] # [2,5] [73,74,75,71,69,72,76,73]
+        # result = [0]* len(temperatures) # [1,1,4,2,1,1,0,0]
+        # for i in range(len(temperatures)): # 4
+        #     while stack and temperatures[stack[-1]] < temperatures[i]:
+        #         index = stack.pop()
+        #         result[index] = i-index
+        #     stack.append(i)
+        # return result
 
        
        
