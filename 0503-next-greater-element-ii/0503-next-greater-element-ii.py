@@ -1,61 +1,32 @@
 class Solution:
-    def nextGreaterElements(self, nums: List[int]) -> List[int]:
+    def nextGreaterElements(self, nums: list[int]) -> list[int]:
 
 
         '''
-        3,2,5,4
-        0,1,2,3
         
-        3-2
-        2-1
-        4-2
-        5- -1
+        nums
 
-        2   4   1   3   1   2   4   1   3   1
+        n in nums
 
-        4                       4       3   1             
-
-        4       3   4    2    4     3
-
-
-        result = [0]*n
-        nums + nums
+        nums = nums + nums
+        stack
         iterate over the nums:
-            while stack ans stack[-1] < nums:
-                pop
-                if i<= n:
-                add to the ans
-
-
+            while stack and stack[-1] < num:
+                    pop from the value form stack
+                    if i < len(nums)
+                        result [i] = nums[1]
+            stack.append(nums[i])
         '''
-
-
-        double_nums = nums + nums
+        n = len(nums)
+        nums = nums+nums
+        
+        result = [-1]*n
         stack = []
-        ans = [-1]*len(nums)
-        for i, num in enumerate(double_nums):
-
-            while stack and double_nums[stack[-1]] < num:
+        for i in range(len(nums)):    
+            while stack and nums[stack[-1]] < nums[i]:
                 index = stack.pop()
-                if index < len(nums):
-                    ans[index] = num
+                if index < n:
+                    result[index] = nums[i]
             stack.append(i)
-        return ans
-
-
-
-        # res = [-1] * len(nums)
-        # stack = []
-        # n = len(nums)
-
-        # for i in range(2 * n):
-        #     index = i % n
-
-        #     while stack and nums[stack[-1]] < nums[index]:
-        #         res[stack.pop()] = nums[index]
-
-        #     if i < n:
-        #         stack.append(index)
-
-        # return res
-       
+        return result
+        
