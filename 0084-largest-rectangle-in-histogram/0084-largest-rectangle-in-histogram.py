@@ -1,5 +1,62 @@
 class Solution:
     def largestRectangleArea(self, heights: List[int]) -> int:
+
+        '''
+        3,2,1,4,5
+
+        stack
+
+        -1 2
+
+        3* (i-stack[-1]-1)
+        
+        iterate over the nums+!
+            current -inf
+            use a monotonic increasing stack
+            if stack[-1] > nums
+                pop amd cal the area
+                save the max
+        
+
+        '''
+        nums = heights
+        n = len(nums)
+        stack = []
+        max_area = float("-inf")
+        
+        for i in range(n+1):
+            
+            current = nums[i] if i < n else float("-inf")
+
+            while stack and nums[stack[-1]] > current:
+                index = stack.pop()
+                prev = stack[-1] if stack else -1
+                area = nums[index] * (i-prev-1)
+                max_area = max(max_area, area)
+            stack.append(i)
+        return max_area
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
         
         '''
 
@@ -28,20 +85,20 @@ class Solution:
         Space compelxity = O(n)
 
         '''
-        n = len(heights)
-        if n == 0:
-            return 0
-        result = float("-inf")
-        stack = [-1]
+        # n = len(heights)
+        # if n == 0:
+        #     return 0
+        # result = float("-inf")
+        # stack = [-1]
         
-        for i in range(n+1):
-            current_height = heights[i] if i < n else float("-inf")
-            while stack[-1] != -1 and heights[stack[-1]] > current_height:
-                index = stack.pop()
-                width = i-stack[-1]-1
-                result = max(result, heights[index] * width)
-            stack.append(i)
+        # for i in range(n+1):
+        #     current_height = heights[i] if i < n else float("-inf")
+        #     while stack[-1] != -1 and heights[stack[-1]] > current_height:
+        #         index = stack.pop()
+        #         width = i-stack[-1]-1
+        #         result = max(result, heights[index] * width)
+        #     stack.append(i)
 
-        return result
+        # return result
 
 
