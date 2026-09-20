@@ -161,6 +161,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1631-path-with-minimum-effort](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1743-restore-the-array-from-adjacent-pairs/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
+| [1856-maximum-subarray-min-product](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1856-maximum-subarray-min-product/) | Medium |
 | [1891-cutting-ribbons](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1891-cutting-ribbons/) | Medium |
 | [2050-parallel-courses-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2050-parallel-courses-iii/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -406,6 +407,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0907-sum-of-subarray-minimums](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1856-maximum-subarray-min-product](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1856-maximum-subarray-min-product/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -638,6 +640,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1248-count-number-of-nice-subarrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1314-matrix-block-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1314-matrix-block-sum/) | Medium |
 | [1590-make-sum-divisible-by-p](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1590-make-sum-divisible-by-p/) | Medium |
+| [1856-maximum-subarray-min-product](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1856-maximum-subarray-min-product/) | Medium |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2406-divide-intervals-into-minimum-number-of-groups/) | Medium |
 ## Randomized
 | Problem Name | Difficulty |
@@ -991,6 +994,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0739-daily-temperatures](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0739-daily-temperatures/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [1856-maximum-subarray-min-product](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1856-maximum-subarray-min-product/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -1314,4 +1318,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0322-coin-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0322-coin-change/) | Medium |
 | [0518-coin-change-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0518-coin-change-ii/) | Medium |
+## Cartesian Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1856-maximum-subarray-min-product](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1856-maximum-subarray-min-product/) | Medium |
 <!---LeetCode Topics End-->
