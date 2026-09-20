@@ -19,8 +19,11 @@ class Solution:
         
 
         '''
+        
         nums = heights
         n = len(nums)
+        if n ==0:
+            return 0
         stack = []
         max_area = float("-inf")
         
