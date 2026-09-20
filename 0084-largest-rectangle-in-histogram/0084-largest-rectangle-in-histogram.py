@@ -33,7 +33,8 @@ class Solution:
                 prev = stack[-1] if stack else -1
                 area = nums[index] * (i-prev-1)
                 max_area = max(max_area, area)
-            stack.append(i)
+            if i < n:
+                stack.append(i)
         return max_area
             
 
