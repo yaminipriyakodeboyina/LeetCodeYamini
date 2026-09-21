@@ -61,6 +61,15 @@ class Solution:
                 dp[total] += dp[total-coin]
         return dp[amount]
 
+        '''
+        1,2,5
+
+        0   1   2   3   4   5   
+        1   1   2   2   3   4
+
+        1, 5
+        '''
+
 
 
 
