@@ -32,7 +32,7 @@ class Solution:
 
         for price in prices:
             
-            if buy <= price:
+            if buy < price:
                 profit += price-buy
             buy = price 
         return profit
