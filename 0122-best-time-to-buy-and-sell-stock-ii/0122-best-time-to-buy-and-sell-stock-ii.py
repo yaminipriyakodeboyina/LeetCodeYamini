@@ -17,13 +17,24 @@ class Solution:
 
         '''
 
-        buy = prices[0]
+        # buy = prices[0]
+        # profit = 0
+
+        # for i in range(len(prices)):
+        #     if buy < prices[i]:
+        #         profit += prices[i]-buy
+        #     buy= prices[i]
+        # return profit
+
+
+        buy = float("inf")
         profit = 0
 
-        for i in range(len(prices)):
-            if buy < prices[i]:
-                profit += prices[i]-buy
-            buy= prices[i]
+        for price in prices:
+            
+            if buy <= price:
+                profit += price-buy
+            buy = price 
         return profit
         
         
