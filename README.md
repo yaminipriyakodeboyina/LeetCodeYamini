@@ -400,6 +400,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0224-basic-calculator](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0224-basic-calculator/) | Hard |
 | [0232-implement-queue-using-stacks](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0402-remove-k-digits](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0678-valid-parenthesis-string/) | Medium |
@@ -561,6 +562,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0387-first-unique-character-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0392-is-subsequence/) | Easy |
 | [0399-evaluate-division](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0399-evaluate-division/) | Medium |
+| [0402-remove-k-digits](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0402-remove-k-digits/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0443-string-compression](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0443-string-compression/) | Medium |
@@ -989,6 +991,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
+| [0402-remove-k-digits](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0739-daily-temperatures/) | Medium |
@@ -1007,6 +1010,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0134-gas-station](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0134-gas-station/) | Medium |
 | [0179-largest-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0179-largest-number/) | Medium |
 | [0253-meeting-rooms-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0253-meeting-rooms-ii/) | Medium |
+| [0402-remove-k-digits](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0402-remove-k-digits/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
