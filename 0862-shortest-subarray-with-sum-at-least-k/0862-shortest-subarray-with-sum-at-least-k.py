@@ -48,26 +48,51 @@ class Solution:
         '''
 
 
+        # prefix = [0]
+
+        # for number in nums:
+        #     prefix.append(prefix[-1]+number)
+
+
+        # candidate = deque()
+
+        # result = len(nums)+1
+
+        # for i in range(len(prefix)):
+
+        #     while candidate and prefix[i] - prefix[candidate[0]] >= k:
+        #         result = min(result, i-candidate.popleft())
+
+        #     while candidate and prefix[candidate[-1]] >= prefix[i]:
+        #         candidate.pop()
+
+        #     candidate.append(i)
+        # return result if result != len(nums)+1 else -
+        
+
+
+        n = len(nums)
+
+        queue = deque()
+
         prefix = [0]
+        result = n+1
+        for i in range(n):
+            prefix.append(prefix[-1] + nums[i])
 
-        for number in nums:
-            prefix.append(prefix[-1]+number)
+        for right in range(n+1):
 
+            while queue and prefix[right] - prefix[queue[0]] >= k:
+                left = queue.popleft()
+                result = min(result, right-left)
 
-        candidate = deque()
+            while queue and prefix[queue[-1]] > prefix[right]:
+                queue.pop()
+            queue.append(right)
 
-        result = len(nums)+1
+        return -1 if result == n+1 else result
+                
 
-        for i in range(len(prefix)):
-
-            while candidate and prefix[i] - prefix[candidate[0]] >= k:
-                result = min(result, i-candidate.popleft())
-
-            while candidate and prefix[candidate[-1]] >= prefix[i]:
-                candidate.pop()
-
-            candidate.append(i)
-        return result if result != len(nums)+1 else -1
 
 
             
