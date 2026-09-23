@@ -28,20 +28,31 @@ class Solution:
 
         '''
 
+        # n = len(nums)
+        # stack = []
+        
+        # for i in range(n):
+        #     if not stack or nums[stack[-1]] > nums[i]:
+        #         stack.append(i)     
+
+
+        # result = 0
+        # for i in range(n-1, -1, -1):
+        #     while stack and nums[stack[-1]] <= nums[i]:
+        #         result = max(result, i-stack.pop())
+        # return result
+
         n = len(nums)
         stack = []
-        
+        result = 0
         for i in range(n):
             if not stack or nums[stack[-1]] > nums[i]:
-                stack.append(i)     
-
-
-        result = 0
+                stack.append(i)
+        
         for i in range(n-1, -1, -1):
             while stack and nums[stack[-1]] <= nums[i]:
                 result = max(result, i-stack.pop())
         return result
-
 
 
         
