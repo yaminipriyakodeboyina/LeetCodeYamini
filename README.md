@@ -163,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1856-maximum-subarray-min-product](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1856-maximum-subarray-min-product/) | Medium |
 | [1891-cutting-ribbons](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1891-cutting-ribbons/) | Medium |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2050-parallel-courses-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2050-parallel-courses-iii/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2101-detonate-the-maximum-bombs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2101-detonate-the-maximum-bombs/) | Medium |
@@ -411,6 +412,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1856-maximum-subarray-min-product](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1856-maximum-subarray-min-product/) | Medium |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -1004,6 +1006,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1856-maximum-subarray-min-product](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1856-maximum-subarray-min-product/) | Medium |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
