@@ -114,6 +114,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [0721-accounts-merge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0721-accounts-merge/) | Medium |
 | [0733-flood-fill](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0733-flood-fill/) | Easy |
+| [0735-asteroid-collision](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0739-daily-temperatures/) | Medium |
 | [0740-delete-and-earn](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0746-min-cost-climbing-stairs/) | Easy |
@@ -406,6 +407,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0496-next-greater-element-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0735-asteroid-collision](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0739-daily-temperatures/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
@@ -1175,6 +1177,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0735-asteroid-collision](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0735-asteroid-collision/) | Medium |
 | [1094-car-pooling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1094-car-pooling/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2402-meeting-rooms-iii/) | Hard |
 ## Rolling Hash
