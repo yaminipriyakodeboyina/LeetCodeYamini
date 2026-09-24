@@ -1,6 +1,31 @@
 class Solution:
     def findKthLargest(self, nums: List[int], k: int) -> int:
 
+
+        
+        heap = []
+
+        for num in nums:
+            heapq.heappush(heap, num)
+            if len(heap) > k:
+                heapq.heappop(heap)
+        return heap[0]
+
+
+        heap = []
+
+        for num in nums:
+            if len(heap) < k:
+                heapq.heappush(heap, num)
+            else:
+                if heap[0] > num:
+                    hepaq.heappush(heap, num)
+                    heapq.heappop(heap)
+        return heap[0]
+
+
+
+
         '''
         heap[0]  >= num   add to heap
         heap[0] < num. ignore
@@ -9,15 +34,15 @@ class Solution:
         '''
 
 
-        heap = []
+        # heap = []
 
-        for num in nums:
-            if len(heap) < k:
-                heapq.heappush(heap, num)
-            elif heap[0] < num:
-                heapq.heappop(heap)
-                heapq.heappush(heap, num)
-        return heap[0]
+        # for num in nums:
+        #     if len(heap) < k:
+        #         heapq.heappush(heap, num)
+        #     elif heap[0] < num:
+        #         heapq.heappop(heap)
+        #         heapq.heappush(heap, num)
+        # return heap[0]
 
 
         # '''
