@@ -3,13 +3,13 @@ class Solution:
 
 
         
-        heap = []
+        # heap = []
 
-        for num in nums:
-            heapq.heappush(heap, num)
-            if len(heap) > k:
-                heapq.heappop(heap)
-        return heap[0]
+        # for num in nums:
+        #     heapq.heappush(heap, num)
+        #     if len(heap) > k:
+        #         heapq.heappop(heap)
+        # return heap[0]
 
 
         heap = []
@@ -18,8 +18,8 @@ class Solution:
             if len(heap) < k:
                 heapq.heappush(heap, num)
             else:
-                if heap[0] > num:
-                    hepaq.heappush(heap, num)
+                if heap[0] < num:
+                    heapq.heappush(heap, num)
                     heapq.heappop(heap)
         return heap[0]
 
