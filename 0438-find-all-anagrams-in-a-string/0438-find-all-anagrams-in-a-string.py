@@ -19,6 +19,7 @@ class Solution:
         p_code = [0]*26
         p_len = len(p)
         result = []
+        left = 0
         for char in p:
             p_code[ord(char) - ord('a')] += 1
 
@@ -26,13 +27,14 @@ class Solution:
 
         for i in range(len(s)):
 
-            if i >= p_len:
-                s_code[ord(s[i-p_len])- ord('a')] -= 1
-
             s_code[ord(s[i])-ord('a')] += 1
 
-            if i >= p_len-1 and s_code == p_code:
-                result.append(i-p_len+1)
+            if i >= p_len-1:
+                if s_code == p_code:
+                    result.append(left)
+                s_code[ord(s[left])-ord('a')] -= 1
+                left += 1
+
         return result
 
 
