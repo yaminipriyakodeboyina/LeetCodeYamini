@@ -14,21 +14,6 @@ class Solution:
         return longest
         '''
 
-        # window = {}
-        # left = 0 
-        # result = float("-inf")
-        # for i, char in enumerate(s):
-
-        #     if char in window:
-        #         index = window[char]
-        #         while left <= index:
-        #             del window[s[left]]
-        #             left + 1
-            
-        #     window[char] = i
-        #     result = max(result, i-left+1)
-        # return result
-
         if not s:
             return 0
 
@@ -37,12 +22,30 @@ class Solution:
         result = float("-inf")
         for i, char in enumerate(s):
 
-            if char in window and window[char] >= left:
-                left = window[char]+1
-                
+            if char in window:
+                index = window[char]
+                while left <= index:
+                    del window[s[left]]
+                    left += 1
+            
             window[char] = i
             result = max(result, i-left+1)
         return result
+
+        # if not s:
+        #     return 0
+
+        # window = {}
+        # left = 0 
+        # result = float("-inf")
+        # for i, char in enumerate(s):
+
+        #     if char in window and window[char] >= left:
+        #         left = window[char]+1
+                
+        #     window[char] = i
+        #     result = max(result, i-left+1)
+        # return result
 
 
 
