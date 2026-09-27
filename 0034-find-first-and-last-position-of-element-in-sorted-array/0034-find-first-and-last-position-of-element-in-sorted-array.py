@@ -22,7 +22,7 @@ class Solution:
                     right = mid
                 else:
                     left = mid + 1
-            return left if nums and nums[left] == target else -1
+            return left if nums[left] == target else -1
 
         
         def last():
@@ -38,9 +38,10 @@ class Solution:
                     left = mid
                 else:
                     right = mid - 1
-            return right if nums and nums[right] == target else -1
+            return right if nums[right] == target else -1
 
-
+        if not nums:
+            return [-1,-1]
         return [first(), last()]
         
 
