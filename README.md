@@ -425,6 +425,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
+| [1544-make-the-string-great](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1544-make-the-string-great/) | Easy |
 | [1856-maximum-subarray-min-product](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1856-maximum-subarray-min-product/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -601,6 +602,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1234-replace-the-substring-for-balanced-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1234-replace-the-substring-for-balanced-string/) | Medium |
+| [1544-make-the-string-great](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1544-make-the-string-great/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
