@@ -9,7 +9,6 @@ class Solution:
 
             if stack and stack[-1].swapcase() == char:
                 stack.pop()
-                continue
             else:
                 stack.append(char)
         return "".join(stack)
