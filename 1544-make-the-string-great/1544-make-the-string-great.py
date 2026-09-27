@@ -1,14 +1,31 @@
 class Solution:
     def makeGood(self, s: str) -> str:
+        '''
 
-        stack = []
+          
+        leEt
 
-        for char in s:
-            if stack and stack[-1].swapcase() == char:
-                stack.pop()
+
+        ''' 
+        write = 0
+        s = list(s)
+        for read in range(len(s)):
+
+            if write > 0 and s[write-1].swapcase() == s[read]:
+                write -= 1
             else:
-                stack.append(char)
-        return "".join(stack)
+                s[write] = s[read]
+                write += 1
+        return "".join(s[:write])
+
+        # stack = []
+
+        # for char in s:
+        #     if stack and stack[-1].swapcase() == char:
+        #         stack.pop()
+        #     else:
+        #         stack.append(char)
+        # return "".join(stack)
 
         # stack = []
 
