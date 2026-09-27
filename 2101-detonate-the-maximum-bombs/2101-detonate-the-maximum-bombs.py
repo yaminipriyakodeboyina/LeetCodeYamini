@@ -58,9 +58,24 @@ class Solution:
                     queue.append(y)
             return len(visited)
 
+
+        def dfs(start, visited):
+            visited.add(start)
+
+            for nei in graph[start]:
+                if nei not in visited:
+                    dfs(nei, visited)
+
+        # result = 0
+        # for i in range(n):
+        #     result = max(result, bfs(i))
+        # return result
+
         result = 0
         for i in range(n):
-            result = max(result, bfs(i))
+            visited = set()
+            dfs(i, visited)
+            result = max(result, len(visited))
         return result
 
 
