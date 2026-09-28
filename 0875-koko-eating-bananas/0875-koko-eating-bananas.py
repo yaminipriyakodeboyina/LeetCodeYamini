@@ -1,5 +1,69 @@
 class Solution:
     def minEatingSpeed(self, piles: List[int], h: int) -> int:
+
+
+        '''
+        n piles
+
+        h hours
+
+        k banans per hr
+
+        F   F   T   T   T   
+
+        left = 1
+        right = max(piles)
+
+        while ;eft < right:
+            mid
+
+            if caneat(mid):
+                right = mid
+            else:
+                left = mid+1
+        return left
+
+        '''
+
+        def canEat(k):
+
+            total = 0
+            for pile in piles:
+                total += pile//k
+                if pile%k != 0:
+                    total+=1
+            return total <= h
+
+        left = 1
+        right = max(piles)
+
+
+        while left < right:
+            mid = (left+right)//2
+
+            if canEat(mid):
+                right = mid
+            else:
+                left = mid+1
+        return left
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
         
         
         '''
