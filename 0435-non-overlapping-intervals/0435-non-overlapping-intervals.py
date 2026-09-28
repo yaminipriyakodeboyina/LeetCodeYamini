@@ -2,71 +2,33 @@ class Solution:
     def eraseOverlapIntervals(self, intervals: List[List[int]]) -> int:
 
         '''
-        oerder start
+        sort with end to greedily save more intervals
 
-        order end
-        greedily accept tasks that ends early
+        write = 0
 
-        sort by end
+        for j in 1, :
+            < end:
+            count+1
+            else:
+                write=j
+        return count
 
-        [1,3], [1,4]
-
-        [1,2], [2,3], [3,4], [1,3]
-
-        [1,2], [1,3], [2,3]
 
         '''
+        n = len(intervals)
+        if n==0:
+            return 0
+        
+        intervals.sort(key=lambda x:x[1])
 
-        intervals.sort(key = lambda x:x[1])
-
-        lastend = float("-inf")
-        result = 0
-        for interval in intervals:
-
-            if interval[0] >= lastend:
-                lastend = interval[1]
+        prev = 0
+        count = 0
+        for current in range(1,n):
+            if intervals[current][0] < intervals[prev][1]:
+                count +=1
             else:
-                result +=1
-        return result
+                prev = current
+        return count
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        # #greedy
-        # intervals.sort(key=lambda x:x[1])
-        # end = float("-inf")
-        # count = 0
-        # for x,y in intervals:
-        #     if end <= x:
-        #         end = y
-        #     else:
-        #         count+=1
-        # return count
-
-            
-
+        
         
