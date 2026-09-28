@@ -1325,6 +1325,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+| [1095-find-in-mountain-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1095-find-in-mountain-array/) | Hard |
 ## Bridge (Graph)
 | Problem Name | Difficulty |
 | ------- | ------- |
