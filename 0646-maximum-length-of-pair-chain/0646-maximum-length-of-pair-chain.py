@@ -23,15 +23,15 @@ class Solution:
         '''
 
         pairs.sort(key = lambda x:x[1])
-        result = []
-        
+        end = float("-inf")
+        count = 0
         for i, pair in enumerate(pairs):
-            if not result:
-                result.append(pair)
-            else:
-                if result[-1][1] < pair[0]:
-                    result.append(pair)
-        return len(result)
+            if end < pair[0]:
+                count+=1
+                end = pair[1]
+
+
+        return count
 
 
 
