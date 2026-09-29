@@ -25,30 +25,30 @@ class Solution:
         O(t)
         '''
 
-        max_to = 0
-        for i in range(len(trips)):
-            _, _, to = trips[i]
+        # max_to = 0
+        # for i in range(len(trips)):
+        #     _, _, to = trips[i]
 
-            max_to = max(to, max_to)
+        #     max_to = max(to, max_to)
 
-        distance = [0]*(max_to+1)
+        # distance = [0]*(max_to+1)
 
-        for entry in trips:
+        # for entry in trips:
 
-            numPassengers, from_, to = entry
+        #     numPassengers, from_, to = entry
 
-            distance[from_] += numPassengers
-            distance[to] -= numPassengers
+        #     distance[from_] += numPassengers
+        #     distance[to] -= numPassengers
 
-        if distance[0] > capacity:
-            return False
+        # if distance[0] > capacity:
+        #     return False
 
-        for i in range(1, len(distance)):
-            distance[i] += distance[i-1]
+        # for i in range(1, len(distance)):
+        #     distance[i] += distance[i-1]
 
-            if distance[i] > capacity:
-                return False
-        return True
+        #     if distance[i] > capacity:
+        #         return False
+        # return True
 
 
 
@@ -131,3 +131,31 @@ class Solution:
         #     if current > capacity:
         #         return False
         # return True
+
+
+        events = []
+
+        # intervals = trips
+
+        for interval in trips:
+            [num, from_, to_] = interval
+
+            events.append((from_, num))
+            events.append((to_, -num))
+
+        events.sort()
+        passengers = 0
+        max_passengers = 0
+        
+        for event in events:
+
+            passengers += event[1]
+
+            max_passengers = max(passengers, max_passengers)
+            if max_passengers > capacity:
+                return False
+        
+        return True
+
+
+        
