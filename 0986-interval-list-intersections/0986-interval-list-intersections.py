@@ -30,36 +30,58 @@ class Solution:
 
         O(1)
 
+        [a1,b1]
+                    [a2,b2]
+
+                    [a1,b1]
+        [a2,b2]
+
+        [a1,    b1]
+            [a2     b2]
+
+            [a1     b1]
+        [a2     b2]
+
+
+        [a1                 b1]
+
+            a2      b2
+
+             a1  b1
+        [a2         b2]
+           
         '''
 
 
         i = 0
-        j = 0
+
+        j = 0   
 
         n = len(firstList)
         m = len(secondList)
-
-        if n == 0 or m ==0:
-            return []
         result = []
+
         while i < n and j < m:
+            
+            starti, endi = firstList[i]
+            startj, endj = secondList[j]
 
-            [starti, endi] = firstList[i]
+            max_start, min_end = max(starti, startj), min(endi, endj)
 
-            [startj, endj] = secondList[j]
+            if max_start <= min_end:
+                result.append([max_start, min_end])
 
-            if endi < startj:
+            if endi < endj:
                 i+=1
-            elif endj < starti:
-                j+=1
             else:
-                intersection = [max(starti, startj), min(endi, endj)]
-                result.append(intersection)
-                if endi < endj:
-                    i+=1
-                else:
-                    j+=1
+                j+=1
+                
         return result
+
+
+
+
+
 
 
 
