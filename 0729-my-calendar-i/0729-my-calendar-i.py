@@ -7,7 +7,7 @@ class MyCalendar:
         
 
     def book(self, startTime: int, endTime: int) -> bool:
-        
+        # print(self.bookings)
         if not self.bookings:
             self.bookings.append([startTime, endTime])
             return True
@@ -27,18 +27,27 @@ class MyCalendar:
     
     def findIndex(self,startTime):
 
-        left = 0
-        right = len(self.bookings)
+        # left = 0
+        # right = len(self.bookings)
 
-        while left < right:
+        # while left < right:
 
-            mid = (left+right)//2
+        #     mid = (left+right)//2
 
-            if self.bookings[mid][0] >= startTime:
-                right = mid
-            else:
-                left  = mid+1
-        return left
+        #     if self.bookings[mid][0] >= startTime:
+        #         right = mid
+        #     else:
+        #         left  = mid+1
+        # return left
+
+        for i in range(len(self.bookings)):
+            if startTime < self.bookings[i][0]:
+                return i
+
+        return len(self.bookings)
+
+
+        
 
         
 
