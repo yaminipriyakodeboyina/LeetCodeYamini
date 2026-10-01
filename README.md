@@ -512,6 +512,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0938-range-sum-of-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0959-regions-cut-by-slashes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0959-regions-cut-by-slashes/) | Medium |
 | [0968-binary-tree-cameras](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0968-binary-tree-cameras/) | Hard |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1192-critical-connections-in-a-network](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1192-critical-connections-in-a-network/) | Hard |
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1631-path-with-minimum-effort/) | Medium |
@@ -798,6 +799,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0938-range-sum-of-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0968-binary-tree-cameras](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0968-binary-tree-cameras/) | Hard |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -835,6 +837,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0938-range-sum-of-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0968-binary-tree-cameras](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0968-binary-tree-cameras/) | Hard |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -955,6 +958,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0959-regions-cut-by-slashes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0959-regions-cut-by-slashes/) | Medium |
 | [0994-rotting-oranges](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1631-path-with-minimum-effort/) | Medium |
