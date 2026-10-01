@@ -1,5 +1,82 @@
 class Solution:
     def canJump(self, nums: List[int]) -> bool:
+
+
+
+        '''
+
+        1,1,2,3
+
+        1,0,2,3
+
+        1,0,23
+
+        max_so_far = 0
+        iterate over the nums:
+            max of max_so_far and current
+            if max_so_far >= n-1:
+                return True
+            if max_so_far == i
+            return False
+        return True
+
+        Time complexity O(n)
+        space complexity O(1)
+        '''
+
+
+            
+        max_so_far = 0
+        n = len(nums)
+        for i in range(len(nums)):
+
+            max_so_far = max(max_so_far, nums[i]+i)
+
+            if max_so_far >= n-1:
+                return True
+            elif max_so_far <= i:
+                return False
+
+        return True
+
+
+        '''
+
+        1,1,2,3
+
+        max_so_far  i   nums[i]+i   
+        0           
+        1           0       1
+        2           1       2      
+        4           2.      4
+        6           3       6    
+
+        '''
+            
+
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
+       
         '''
         farthest = 0
 
@@ -56,12 +133,22 @@ class Solution:
         #         return True
         # return False
 
+        # n = len(nums)
+        # end = 0
+        # for i in range(n):
+        #     end  = max(end, nums[i]+ i)
+        #     if end >= n-1:
+        #         return True
+        #     elif end <= i:
+        #         return False
+        # return False
         n = len(nums)
-        end = 0
+        cur_far = 0
+
         for i in range(n):
-            end  = max(end, nums[i]+ i)
-            if end >= n-1:
+            cur_far = max(cur_far, nums[i]+i)
+            if cur_far >= n-1:
                 return True
-            elif end <= i:
+            elif cur_far <= i:
                 return False
         return False
