@@ -26,18 +26,32 @@ class Solution:
 
 
             
-        max_so_far = 0
-        n = len(nums)
+        # max_so_far = 0
+        # n = len(nums)
+        # for i in range(len(nums)):
+
+        #     max_so_far = max(max_so_far, nums[i]+i)
+
+        #     if max_so_far >= n-1:
+        #         return True
+        #     elif max_so_far <= i:
+        #         return False
+
+        # return True
+
+        farthest = 0
+        target = len(nums)-1
         for i in range(len(nums)):
 
-            max_so_far = max(max_so_far, nums[i]+i)
-
-            if max_so_far >= n-1:
-                return True
-            elif max_so_far <= i:
+            if i > farthest:
                 return False
+            
+            farthest = max(farthest, nums[i]+i)
 
+            if farthest >= target:
+                return True
         return True
+
 
 
         '''
