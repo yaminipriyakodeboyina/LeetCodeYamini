@@ -173,6 +173,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1856-maximum-subarray-min-product](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1856-maximum-subarray-min-product/) | Medium |
 | [1891-cutting-ribbons](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1891-cutting-ribbons/) | Medium |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2050-parallel-courses-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2050-parallel-courses-iii/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -384,6 +385,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1314-matrix-block-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1314-matrix-block-sum/) | Medium |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 ## Linked List
@@ -964,6 +966,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2101-detonate-the-maximum-bombs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2101-detonate-the-maximum-bombs/) | Medium |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
