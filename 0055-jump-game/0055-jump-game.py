@@ -48,8 +48,8 @@ class Solution:
             
             farthest = max(farthest, nums[i]+i)
 
-            if farthest >= target:
-                return True
+            # if farthest >= target:
+            #     return True
         return True
 
 
