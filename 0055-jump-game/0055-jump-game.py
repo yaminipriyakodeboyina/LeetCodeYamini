@@ -39,19 +39,25 @@ class Solution:
 
         # return True
 
-        farthest = 0
-        target = len(nums)-1
-        for i in range(len(nums)):
+        # farthest = 0
+        # target = len(nums)-1
+        # for i in range(len(nums)):
 
-            if i > farthest:
-                return False
+        #     if i > farthest:
+        #         return False
             
-            farthest = max(farthest, nums[i]+i)
+        #     farthest = max(farthest, nums[i]+i)
 
-            # if farthest >= target:
-            #     return True
-        return True
+        #     # if farthest >= target:
+        #     #     return True
+        # return True
+        n = len(nums)
 
+        last_pos = n-1
+        for i in range(n-1,-1,-1):
+            if i+nums[i] >= last_pos:
+                last_pos = i
+        return last_pos == 0
 
 
         '''
