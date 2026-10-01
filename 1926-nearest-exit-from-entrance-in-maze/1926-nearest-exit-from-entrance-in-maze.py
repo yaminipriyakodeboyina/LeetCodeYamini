@@ -1,5 +1,50 @@
 class Solution:
     def nearestExit(self, maze: List[List[str]], entrance: List[int]) -> int:
+
+
+        
+
+        '''
+        start
+
+        diretion
+
+        add start in the queue
+        mark start as "+"
+        level = 1
+        while queue
+            for in range(len(queue))
+                popleft the node
+
+                node is a border
+
+                row 0 or col 0 or row n-1 or col n-1
+
+                    return level
+                
+                iterate on nei:
+                    nei with in the matrix and is ".":
+                        append to queue
+                        mark it "."
+                
+
+
+            level += 1
+
+        return -1
+
+        '''
+
+
+
+
+
+
+
+
+
+
+
         
         # neighbours
         
@@ -23,7 +68,7 @@ class Solution:
         maze[ex][ey] = "+"
         
         # define stack
-        queue = deque([(ex,ey,0)])
+        queue = deque([(ex,ey,1)])
         
         # create seen set (x, y, steps)
        
@@ -44,7 +89,7 @@ class Solution:
                 next_row,next_col= x+dx,y+dy
                 if vaid_nei(next_row,next_col) :
                     if valid_exit(next_row,next_col):
-                        return steps+1
+                        return steps
                     maze[next_row][next_col]='+'
                     queue.append((next_row,next_col,steps+1))
         return -1
