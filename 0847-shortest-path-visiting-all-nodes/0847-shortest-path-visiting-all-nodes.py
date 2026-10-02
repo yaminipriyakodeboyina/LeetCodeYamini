@@ -34,3 +34,5 @@ class Solution:
             
             steps += 1
             queue = next_queue
+
+        return -1
