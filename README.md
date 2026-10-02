@@ -1416,4 +1416,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0056-merge-intervals/) | Medium |
 | [0252-meeting-rooms](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0252-meeting-rooms/) | Easy |
+## Graph Coloring
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0785-is-graph-bipartite/) | Medium |
+## Bipartite Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0785-is-graph-bipartite/) | Medium |
 <!---LeetCode Topics End-->
