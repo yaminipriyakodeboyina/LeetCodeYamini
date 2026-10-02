@@ -105,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0523-continuous-subarray-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0525-contiguous-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0525-contiguous-array/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0528-random-pick-with-weight/) | Medium |
+| [0542-01-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0542-01-matrix/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
@@ -374,6 +375,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0463-island-perimeter](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0463-island-perimeter/) | Easy |
+| [0542-01-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0542-01-matrix/) | Medium |
 | [0695-max-area-of-island](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0695-max-area-of-island/) | Medium |
 | [0733-flood-fill](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0733-flood-fill/) | Easy |
 | [0778-swim-in-rising-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0778-swim-in-rising-water/) | Hard |
@@ -892,6 +894,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0509-fibonacci-number](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0509-fibonacci-number/) | Easy |
 | [0516-longest-palindromic-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0518-coin-change-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0518-coin-change-ii/) | Medium |
+| [0542-01-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0542-01-matrix/) | Medium |
 | [0639-decode-ways-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0639-decode-ways-ii/) | Hard |
 | [0646-maximum-length-of-pair-chain](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [0664-strange-printer](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0664-strange-printer/) | Hard |
@@ -942,6 +945,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0463-island-perimeter](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0463-island-perimeter/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
+| [0542-01-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0542-01-matrix/) | Medium |
 | [0547-number-of-provinces](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0684-redundant-connection](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0684-redundant-connection/) | Medium |
