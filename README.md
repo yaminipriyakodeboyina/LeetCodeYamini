@@ -360,6 +360,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1570-dot-product-of-two-sparse-vectors/) | Medium |
 | [1590-make-sum-divisible-by-p](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1650-lowest-common-ancestor-of-a-binary-tree-iii/) | Medium |
+| [1676-lowest-common-ancestor-of-a-binary-tree-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1676-lowest-common-ancestor-of-a-binary-tree-iv/) | Medium |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1743-restore-the-array-from-adjacent-pairs/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2402-meeting-rooms-iii/) | Hard |
 ## Matrix
@@ -523,6 +524,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
+| [1676-lowest-common-ancestor-of-a-binary-tree-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1676-lowest-common-ancestor-of-a-binary-tree-iv/) | Medium |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1743-restore-the-array-from-adjacent-pairs/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -809,6 +811,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1650-lowest-common-ancestor-of-a-binary-tree-iii/) | Medium |
+| [1676-lowest-common-ancestor-of-a-binary-tree-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1676-lowest-common-ancestor-of-a-binary-tree-iv/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -848,6 +851,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1650-lowest-common-ancestor-of-a-binary-tree-iii/) | Medium |
+| [1676-lowest-common-ancestor-of-a-binary-tree-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1676-lowest-common-ancestor-of-a-binary-tree-iv/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1434,10 +1438,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1650-lowest-common-ancestor-of-a-binary-tree-iii/) | Medium |
+| [1676-lowest-common-ancestor-of-a-binary-tree-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1676-lowest-common-ancestor-of-a-binary-tree-iv/) | Medium |
 ## Lowest Common Ancestor
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1650-lowest-common-ancestor-of-a-binary-tree-iii/) | Medium |
+| [1676-lowest-common-ancestor-of-a-binary-tree-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1676-lowest-common-ancestor-of-a-binary-tree-iv/) | Medium |
 <!---LeetCode Topics End-->
