@@ -333,6 +333,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0290-word-pattern](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0290-word-pattern/) | Easy |
 | [0325-maximum-size-subarray-sum-equals-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0325-maximum-size-subarray-sum-equals-k/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0359-logger-rate-limiter](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0359-logger-rate-limiter/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
 | [0387-first-unique-character-in-a-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -664,6 +665,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0303-range-sum-query-immutable](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0304-range-sum-query-2d-immutable](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+| [0359-logger-rate-limiter](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0359-logger-rate-limiter/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
 | [0432-all-oone-data-structure](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0432-all-oone-data-structure/) | Hard |
@@ -1453,4 +1455,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1650-lowest-common-ancestor-of-a-binary-tree-iii/) | Medium |
 | [1676-lowest-common-ancestor-of-a-binary-tree-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1676-lowest-common-ancestor-of-a-binary-tree-iv/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0359-logger-rate-limiter](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0359-logger-rate-limiter/) | Easy |
 <!---LeetCode Topics End-->
