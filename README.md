@@ -364,6 +364,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1650-lowest-common-ancestor-of-a-binary-tree-iii/) | Medium |
 | [1676-lowest-common-ancestor-of-a-binary-tree-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1676-lowest-common-ancestor-of-a-binary-tree-iv/) | Medium |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1743-restore-the-array-from-adjacent-pairs/) | Medium |
+| [1804-implement-trie-ii-prefix-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1804-implement-trie-ii-prefix-tree/) | Medium |
 | [2402-meeting-rooms-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2402-meeting-rooms-iii/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
@@ -630,6 +631,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1143-longest-common-subsequence](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1234-replace-the-substring-for-balanced-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1234-replace-the-substring-for-balanced-string/) | Medium |
 | [1544-make-the-string-great](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1544-make-the-string-great/) | Easy |
+| [1804-implement-trie-ii-prefix-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1804-implement-trie-ii-prefix-tree/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -669,6 +671,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0729-my-calendar-i](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0729-my-calendar-i/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1570-dot-product-of-two-sparse-vectors/) | Medium |
+| [1804-implement-trie-ii-prefix-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1804-implement-trie-ii-prefix-tree/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -723,6 +726,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0208-implement-trie-prefix-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0212-word-search-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0212-word-search-ii/) | Hard |
 | [0692-top-k-frequent-words](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0692-top-k-frequent-words/) | Medium |
+| [1804-implement-trie-ii-prefix-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1804-implement-trie-ii-prefix-tree/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
