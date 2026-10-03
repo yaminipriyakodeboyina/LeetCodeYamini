@@ -28,20 +28,20 @@ class Solution:
 
         '''
 
-        intervals.sort()
-        heap = []
-        result = 0
-        for interval in intervals:
+        # intervals.sort()
+        # heap = []
+        # result = 0
+        # for interval in intervals:
 
-            start, end = interval[0], interval[1]
+        #     start, end = interval[0], interval[1]
 
-            while heap and heap[0] <= start:
-                heapq.heappop(heap)
+        #     while heap and heap[0] <= start:
+        #         heapq.heappop(heap)
 
-            heapq.heappush(heap, end)
+        #     heapq.heappush(heap, end)
 
-            result = max(result, len(heap))
-        return result
+        #     result = max(result, len(heap))
+        # return result
 
         '''
 
@@ -58,7 +58,26 @@ class Solution:
         return count
 
 
+        _______
+
+
+
         '''
+        events = []
+        for interval in intervals:
+            start, end = interval[0], interval[1]
+
+            events.append((start,1))
+            events.append((end, -1))
+
+        events.sort()
+        rooms = 0
+        result = 0
+        for event in events:
+            rooms += event[1]
+            result = max(result, rooms)
+        return result
+
 
 
 
