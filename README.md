@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0046-permutations](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0051-n-queens/) | Hard |
+| [0053-maximum-subarray](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0075-sort-colors/) | Medium |
@@ -716,6 +717,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0023-merge-k-sorted-lists](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0053-maximum-subarray](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0053-maximum-subarray/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0327-count-of-range-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0327-count-of-range-sum/) | Hard |
@@ -872,6 +874,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0042-trapping-rain-water/) | Hard |
 | [0044-wildcard-matching](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0044-wildcard-matching/) | Hard |
 | [0045-jump-game-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0045-jump-game-ii/) | Medium |
+| [0053-maximum-subarray](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0055-jump-game/) | Medium |
 | [0070-climbing-stairs](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0070-climbing-stairs/) | Easy |
 | [0072-edit-distance](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0072-edit-distance/) | Medium |
