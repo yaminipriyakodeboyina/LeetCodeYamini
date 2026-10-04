@@ -20,15 +20,16 @@ class Solution:
                 path.pop
         '''
         def backtracking(i):
-            result.append(path[:])
+            
             for j in range(i, n):
                 path.append(nums[j])
+                result.append(path[:])
                 backtracking(j+1)
                 path.pop()
 
 
         path = []
-        result = []
+        result = [[]]
         n = len(nums)
         backtracking(0)
         return result
