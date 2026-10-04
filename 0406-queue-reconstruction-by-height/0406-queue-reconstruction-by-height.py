@@ -3,19 +3,30 @@ class Solution:
 
 
         '''
-        hi -> ki >= hi
+        hi, ki. 
 
-        j
+        k oether people whose height >=hi
 
-        [hi,ki] [hi,ki]
+        queue
 
-        7       h,k
+
+        7,0 4,4. 7,1
+
+        [7,0],[4,4],[7,1],[5,0],[6,1],[5,2]
+
+        [5,0][7,0],[6,1][7,1][5,2][4,4]
+
+
+
+
+
+
         '''
 
-        people.sort(key = lambda x: (-x[0], x[1]))
-        output = []
 
-        for p in people:
-            output.insert(p[1], p)
-        
-        return output
+        people.sort(key = lambda x:(-x[0],x[1]))
+        result = []
+        for person in people:
+            result.insert(person[1], person)
+        return result
+
