@@ -8,16 +8,26 @@ class Solution:
         total_gas += nums[i]
 
 
+      '''
+      
+
+        '''
+        gas[i] - amount of gas at ist station
+        cost[i] - gas needed from i to i+1
+
+        gas[i] - cost[i] > 0 and continues till the end
+
+        iet
         '''
         n = len(gas)
-        total_gas = 0
-        start = 0
+        total_gain = 0
         curr_gain = 0
+        start = 0
         for i in range(n):
-            total_gas += gas[i]-cost[i]
+            total_gain += gas[i] - cost[i]
             curr_gain += gas[i] - cost[i]
             if curr_gain < 0:
-                curr_gain = 0
                 start = i+1
-        return start if total_gas >= 0 else -1
-        
+                curr_gain = 0
+
+        return start if total_gain >=0 else -1
