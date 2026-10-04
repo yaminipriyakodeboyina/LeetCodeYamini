@@ -2,35 +2,78 @@ import heapq
 class Solution:
     def largestNumber(self, nums: List[int]) -> str:
         
-        def mergeSort(nums):
+        # def mergeSort(nums):
             
-            if  len(nums) == 1:
+        #     if  len(nums) == 1:
+        #         return [str(nums[0])]
+        #     l = 0
+        #     r = len(nums)-1
+
+        #     mid = (l+r)//2
+
+        #     left = mergeSort(nums[:mid+1])
+        #     right = mergeSort(nums[mid+1:])
+        #     return merge(left, right)
+
+
+        # def merge(left, right):
+
+        #     l, r = 0,0
+        #     result = []
+        #     while l < len(left) and r < len(right):
+        #         if compare(left[l], right[r]):
+        #             result.append(left[l])
+        #             l += 1
+        #         else:
+        #             result.append(right[r])
+        #             r += 1
+                
+        #     result.extend(left[l:])
+        #     result.extend(right[r:])
+            
+        #     return result
+
+        # def compare(a,b):
+        #     if a+b > b+a:
+        #         return True
+        #     return False
+
+        # ans  = mergeSort(nums)
+        # return "".join(ans) if ans[0] != "0" else "0"
+
+
+
+        
+        def mergeSort(nums):
+
+            if len(nums) == 1:
                 return [str(nums[0])]
+           
             l = 0
             r = len(nums)-1
 
             mid = (l+r)//2
-
             left = mergeSort(nums[:mid+1])
             right = mergeSort(nums[mid+1:])
+
             return merge(left, right)
 
-
         def merge(left, right):
-
-            l, r = 0,0
+            l = 0
+            r = 0
             result = []
+            
             while l < len(left) and r < len(right):
+                
                 if compare(left[l], right[r]):
                     result.append(left[l])
-                    l += 1
+                    l+=1
                 else:
                     result.append(right[r])
-                    r += 1
-                
+                    r+=1
+
             result.extend(left[l:])
-            result.extend(right[r:])
-            
+            result.extend(right[r:])    
             return result
 
         def compare(a,b):
@@ -38,8 +81,26 @@ class Solution:
                 return True
             return False
 
-        ans  = mergeSort(nums)
-        return "".join(ans) if ans[0] != "0" else "0"
+
+
+
+        result = mergeSort(nums)
+        return "".join(result) if result[0] != "0" else "0"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
