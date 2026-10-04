@@ -163,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1235-maximum-profit-in-job-scheduling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1248-count-number-of-nice-subarrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1314-matrix-block-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1314-matrix-block-sum/) | Medium |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1353-maximum-number-of-events-that-can-be-attended/) | Medium |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1514-path-with-maximum-probability/) | Medium |
@@ -301,6 +302,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1101-the-earliest-moment-when-everyone-become-friends](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1101-the-earliest-moment-when-everyone-become-friends/) | Medium |
 | [1229-meeting-scheduler](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1229-meeting-scheduler/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1353-maximum-number-of-events-that-can-be-attended/) | Medium |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/) | Hard |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
 | [1552-magnetic-force-between-two-balls](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
@@ -758,6 +760,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1046-last-stone-weight](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1046-last-stone-weight/) | Easy |
 | [1094-car-pooling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1094-car-pooling/) | Medium |
 | [1135-connecting-cities-with-minimum-cost](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1135-connecting-cities-with-minimum-cost/) | Medium |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1353-maximum-number-of-events-that-can-be-attended/) | Medium |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1514-path-with-maximum-probability/) | Medium |
@@ -1122,6 +1125,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0860-lemonade-change](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0860-lemonade-change/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
+| [1353-maximum-number-of-events-that-can-be-attended](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1353-maximum-number-of-events-that-can-be-attended/) | Medium |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2406-divide-intervals-into-minimum-number-of-groups/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
