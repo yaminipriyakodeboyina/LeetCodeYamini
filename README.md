@@ -31,6 +31,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0056-merge-intervals](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0079-word-search/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
@@ -380,6 +381,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0037-sudoku-solver/) | Hard |
+| [0079-word-search](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0079-word-search/) | Medium |
 | [0085-maximal-rectangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0085-maximal-rectangle/) | Hard |
 | [0130-surrounded-regions](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0130-surrounded-regions/) | Medium |
 | [0174-dungeon-game](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0174-dungeon-game/) | Hard |
@@ -476,6 +478,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0079-word-search/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0099-recover-binary-search-tree/) | Medium |
@@ -590,6 +593,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0049-group-anagrams](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0049-group-anagrams/) | Medium |
 | [0072-edit-distance](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0076-minimum-window-substring/) | Hard |
+| [0079-word-search](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0079-word-search/) | Medium |
 | [0087-scramble-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0087-scramble-string/) | Hard |
 | [0091-decode-ways](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0091-decode-ways/) | Medium |
 | [0097-interleaving-string](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0097-interleaving-string/) | Medium |
@@ -1186,6 +1190,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0051-n-queens](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0051-n-queens/) | Hard |
 | [0077-combinations](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0077-combinations/) | Medium |
 | [0078-subsets](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0079-word-search/) | Medium |
 | [0090-subsets-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0090-subsets-ii/) | Medium |
 | [0113-path-sum-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0113-path-sum-ii/) | Medium |
 | [0126-word-ladder-ii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0126-word-ladder-ii/) | Hard |
