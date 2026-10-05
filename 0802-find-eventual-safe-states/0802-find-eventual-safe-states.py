@@ -10,6 +10,24 @@ class Solution:
 
         1 -> 2 -> 3
         \---------^
+
+        0, n-1
+
+        [[1,2]]
+
+        0<- 2
+        ^
+        |
+        1
+
+        no outdegree are terminal nodes
+
+
+        0
+
+
+
+
         '''
 
         queue = deque()
