@@ -25,31 +25,42 @@ class Solution:
         # and level gives you min months
 
         # '''
-        graph = defaultdict(list)
-        indegree = [0] * n
-        
-        for (x, y) in relations:
-            graph[x - 1].append(y - 1)
-            indegree[y - 1] += 1
-        
+
+        '''
+        1, n
+
+        time 0
+
+
+        '''
+        edges = defaultdict(list)
+        indegree = defaultdict(int)
+
+        for u, v in relations:
+            edges[u].append(v)
+            indegree[v] += 1
+
         queue = deque()
-        max_time = [0] * n
-        
-        for node in range(n):
-            if indegree[node] == 0:
-                queue.append(node)
-                max_time[node] = time[node]
+        max_time = [0]*(n+1)
+
+        for i in range(1,n+1):
+            if indegree[i] == 0:
+                queue.append(i)
+                max_time[i]=time[i-1]
 
         while queue:
             node = queue.popleft()
-            for neighbor in graph[node]:
-                max_time[neighbor] = max(max_time[neighbor], max_time[node] + time[neighbor])
-                indegree[neighbor] -= 1
-                if indegree[neighbor] == 0:
-                    queue.append(neighbor)
 
+            for nei_node in edges[node]:
+                max_time[nei_node] = max(max_time[nei_node], max_time[node]+time[nei_node-1])
+                indegree[nei_node] -= 1
+                if indegree[nei_node] == 0:
+                    queue.append(nei_node)
         return max(max_time)
-        
+
+
+
+
 
 
 
