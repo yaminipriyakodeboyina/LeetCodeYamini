@@ -1036,6 +1036,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0990-satisfiability-of-equality-equations](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [0997-find-the-town-judge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0997-find-the-town-judge/) | Easy |
 | [1135-connecting-cities-with-minimum-cost](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1135-connecting-cities-with-minimum-cost/) | Medium |
+| [1136-parallel-courses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1136-parallel-courses/) | Medium |
 | [1192-critical-connections-in-a-network](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1192-critical-connections-in-a-network/) | Hard |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
@@ -1060,6 +1061,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0310-minimum-height-trees](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0310-minimum-height-trees/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0802-find-eventual-safe-states](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0802-find-eventual-safe-states/) | Medium |
+| [1136-parallel-courses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1136-parallel-courses/) | Medium |
 | [1462-course-schedule-iv](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1462-course-schedule-iv/) | Medium |
 | [2050-parallel-courses-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2050-parallel-courses-iii/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
@@ -1375,6 +1377,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0207-course-schedule/) | Medium |
 | [0269-alien-dictionary](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0269-alien-dictionary/) | Hard |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+| [1136-parallel-courses](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1136-parallel-courses/) | Medium |
 | [2050-parallel-courses-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/2050-parallel-courses-iii/) | Hard |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
