@@ -22,7 +22,7 @@ class Solution:
 
         count = Counter(nums)
 
-        max_num =  max(nums)
+        max_num =  max(count.keys())
 
         points = [0]*(max_num+1)
         for num, freq in count.items():
