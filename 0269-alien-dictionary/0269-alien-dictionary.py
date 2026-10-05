@@ -54,8 +54,9 @@ class Solution:
                 indegree[nei_char] -=1
                 if indegree[nei_char] == 0:
                     queue.append(nei_char)
-        for key in valid:
-            if not valid[key]:
+        # for key in valid:
+        #     if not valid[key]:
+        if len(indegree) != len(result):
                 return ""
         return "".join(result) 
 
