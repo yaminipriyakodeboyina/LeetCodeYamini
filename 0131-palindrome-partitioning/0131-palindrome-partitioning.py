@@ -1,6 +1,31 @@
 class Solution:
     def partition(self, s: str) -> List[List[str]]:
 
+
+
+        '''
+        s
+        aab
+
+        a,a,b,aa
+
+        aab
+        iterover teh length
+            a| a|b
+
+            aa|b
+        if i ==n:
+            add result to 
+        '''
+
+
+
+
+
+
+
+
+
         def palindrome(word):
             return word == word[::-1]
 
@@ -48,23 +73,23 @@ class Solution:
 
 
         
-        # n = len(s)
-        # def palidrome(word):
-        #     return word == word[::-1]
+        # # n = len(s)
+        # # def palidrome(word):
+        # #     return word == word[::-1]
 
-        # def recursion(start):
-        #     if start==n:
-        #         return [[]]
-        #     result = []
-        #     for end in range(start, n):  
-        #         if palidrome(s[start:end+1]):
-        #             prefix = s[start:end+1]
-        #             for rest in recursion(end+1):
-        #                 print(prefix,rest)
-        #                 result.append([prefix]+rest)
-        #     return result
+        # # def recursion(start):
+        # #     if start==n:
+        # #         return [[]]
+        # #     result = []
+        # #     for end in range(start, n):  
+        # #         if palidrome(s[start:end+1]):
+        # #             prefix = s[start:end+1]
+        # #             for rest in recursion(end+1):
+        # #                 print(prefix,rest)
+        # #                 result.append([prefix]+rest)
+        # #     return result
         
-        # return recursion(0)
+        # # return recursion(0)
 
         
         
