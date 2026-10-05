@@ -14,18 +14,16 @@ class Solution:
         '''
         def insertPosition(target):
             left  = 0
-            right = len(increasing) - 1
+            right = len(increasing)
 
-            while left <= right:
+            while left < right:
                 
                 mid = (left+right) // 2
 
-                if increasing[mid] < target:
-                    left = mid + 1
-                elif increasing[mid] > target:
-                    right = mid - 1
+                if increasing[mid] >= target:
+                    right = mid
                 else:
-                    return mid
+                    left = mid + 1
             return left
 
 
