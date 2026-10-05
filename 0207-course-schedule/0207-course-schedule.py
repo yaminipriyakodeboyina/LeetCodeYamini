@@ -2,6 +2,13 @@ class Solution:
     def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
 
         '''
+        b -> a
+
+        1 -> 0
+
+
+
+
         [a,b]
         b -> a
 
@@ -26,7 +33,6 @@ class Solution:
         for a,b in prerequisites:
             indegree[a] +=1
             edge_dict[b].append(a)
-            edge_dict[a].append(b)
 
         queue = deque()
         visited = set()
