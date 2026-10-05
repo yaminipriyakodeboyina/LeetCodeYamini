@@ -46,22 +46,44 @@ class Solution:
         # return backtracking(0)
 
 
+        # def palindrome(word):
+        #     return word == word[::-1]
+
+        # def backtracking(start, partition):
+        #     if start == n:
+        #         result.append(partition)
+
+        #     for end in range(start+1,n+1):
+        #         if palindrome(s[start:end]):
+        #             backtracking(end, partition+[s[start:end]])
+
+            
+
+        # result = []
+        # n = len(s)
+        # backtracking(0, [])
+        # return result
+
+
         def palindrome(word):
             return word == word[::-1]
 
-        def backtracking(start, partition):
+        def backtracking(start):
             if start == n:
-                result.append(partition)
+                result.append(partition[::])
 
             for end in range(start+1,n+1):
                 if palindrome(s[start:end]):
-                    backtracking(end, partition+[s[start:end]])
+                    partition.append(s[start:end])
+                    backtracking(end)
+                    partition.pop()
 
             
 
         result = []
         n = len(s)
-        backtracking(0, [])
+        partition = []
+        backtracking(0)
         return result
 
 
