@@ -29,7 +29,7 @@ class Solution:
         def palindrome(word):
             return word == word[::-1]
 
-        @cache
+        
         def backtracking(start):
             if start == n:
                 return [[]]
