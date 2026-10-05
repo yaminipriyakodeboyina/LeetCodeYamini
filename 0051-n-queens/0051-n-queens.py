@@ -63,5 +63,7 @@ class Solution:
         10  11  12
         20  21  22
 
+        Time complexity O(n!) = N!+s(N)*N^2= N!
+        space compelxity O(n^2)
         '''
         
