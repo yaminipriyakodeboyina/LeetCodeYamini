@@ -1,6 +1,31 @@
 from collections import defaultdict
 class Solution:
     def findOrder(self, numCourses: int, prerequisites: List[List[int]]) -> List[int]:
+        edges = defaultdict(list)
+        indegree = defaultdict(int)
+
+        for u, v in prerequisites:
+            edges[v].append(u)
+            indegree[u] += 1
+
+        queue = deque()
+
+        for i in range(numCourses):
+            if indegree[i] == 0:
+                queue.append(i)
+                
+        nodesVisited = []
+        
+        while queue:
+            node = queue.popleft()
+            nodesVisited.append(node)
+
+            for nei_node in edges[node]:
+                indegree[nei_node] -= 1
+                if indegree[nei_node] == 0:
+                    queue.append(nei_node)
+
+        return nodesVisited if len(nodesVisited) ==  numCourses  else []
 
 
 
@@ -54,33 +79,33 @@ class Solution:
 
         # def getOrderedCourses(n, edges)
         
-        edges = defaultdict(list)
-        indegree = defaultdict(int)
+        # edges = defaultdict(list)
+        # indegree = defaultdict(int)
         
-        for u, v in prerequisites:
-            edges[v].append(u)
-            indegree[u] += 1
+        # for u, v in prerequisites:
+        #     edges[v].append(u)
+        #     indegree[u] += 1
 
-        queue = deque()
+        # queue = deque()
 
-        for i in range(numCourses):
-            if indegree[i] == 0:
-                queue.append(i)    
+        # for i in range(numCourses):
+        #     if indegree[i] == 0:
+        #         queue.append(i)    
 
-        result = []
+        # result = []
 
-        while queue:
+        # while queue:
 
-            node = queue.popleft()
-            result.append(node)
+        #     node = queue.popleft()
+        #     result.append(node)
 
-            for nei_node in edges[node]:
-                indegree[nei_node] -= 1
+        #     for nei_node in edges[node]:
+        #         indegree[nei_node] -= 1
 
-                if indegree[nei_node] == 0:
-                    queue.append(nei_node)
+        #         if indegree[nei_node] == 0:
+        #             queue.append(nei_node)
         
-        return result if numCourses == len(result) else []
+        # return result if numCourses == len(result) else []
 
 
         '''
@@ -166,6 +191,53 @@ class Solution:
         # #     return result
         # # return []
 
+
+    # def detect_nearby_duplicates(nums):
+
+
+    #     itearte i over the nums:
+    #         if num in dic:
+    #             j = dict[num]
+    #             j-i <=k:
+    #                 retrun True
+    #         put the dict[num] = i
+    #     return False
+
+    #     TC o(n) sc O(n)
+
+    '''
+
+    [1,2,3,1]
+
+    [1,2,1]
+
+    [1,2,3]
+
+    []
+
+    dist 3
+
+    k = 2,3,4 
+
+    k < min_dist:
+        return False
+    else:
+        return True
+
+    recompute the min_dist
+
+    iterate over the nums:
+        if num in dict
+            min_val = min(i-j, min_val)
+        dict[num]=i
+    return min_val
+
+    O(n)tc
+    sc O(n)
+    '''
+
+
+    
     
         
         
