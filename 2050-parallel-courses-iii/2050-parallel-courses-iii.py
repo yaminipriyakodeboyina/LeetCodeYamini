@@ -1,12 +1,30 @@
 class Solution:
     def minimumTime(self, n: int, relations: List[List[int]], time: List[int]) -> int:
-        '''
-        indegree
-        state = (node,  monthsleft)
-        do bfs with indegree 0 nodes and if monthsleft keep append to queue
-        and level gives you min months
+
 
         '''
+        prev = > next
+
+        indegree 0 courses to queue
+        array
+        3
+
+        popleft <- heap
+
+            3+6
+        months
+
+        
+        '''
+
+
+        # '''
+        # indegree
+        # state = (node,  monthsleft)
+        # do bfs with indegree 0 nodes and if monthsleft keep append to queue
+        # and level gives you min months
+
+        # '''
         graph = defaultdict(list)
         indegree = [0] * n
         
@@ -16,6 +34,7 @@ class Solution:
         
         queue = deque()
         max_time = [0] * n
+        
         for node in range(n):
             if indegree[node] == 0:
                 queue.append(node)
