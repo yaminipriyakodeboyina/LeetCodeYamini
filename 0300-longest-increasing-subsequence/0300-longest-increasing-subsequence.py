@@ -42,6 +42,46 @@ class Solution:
 
         return len(increasing)
 
+
+        '''
+        5,2,1,7,8
+
+        [1]*n
+
+        dp[i] = max(dp[j]+1, dp[i])
+
+        '''
+        # n = len(nums)
+        # dp = [1] * n
+        
+        # for i in range(1,n):
+        #     for j in range(0, i):
+        #         if nums[j] < nums[i]:
+        #             dp[i] = max(dp[i], dp[j]+1)
+
+        # return max(dp)
+
+        '''
+        Time complexity O(n^2)
+        Space comnplexity O(n)
+        '''
+
+
+        '''
+        2   3   7   18
+
+        0   1   2   3
+
+        increasing monotonic stack
+        iterate over the nums
+            index = lowe_bound on the stack
+            replace the value in index
+        return len(stack)
+        '''
+
+
+            
+
         
 
         
