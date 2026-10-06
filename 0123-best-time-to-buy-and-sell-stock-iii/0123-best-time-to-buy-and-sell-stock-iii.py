@@ -1,8 +1,23 @@
 class Solution:
     def maxProfit(self, prices: List[int]) -> int:
 
+        hold1 = float("-inf")
+        sold1 = 0
+        hold2= float("-inf")
+        sold2= 0
+
+        for price in prices:
+
+            hold1 = max(hold1, -price)
+            sold1 = max(sold1, hold1+price)
+            hold2 = max(hold2, sold1-price)
+            sold2 = max(sold2, hold2+price)
+        return sold2
 
         '''
+
+
+
         atmost 2 transactions
 
         3   5   2   7
