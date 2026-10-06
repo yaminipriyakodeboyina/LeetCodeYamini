@@ -1,7 +1,22 @@
 class Solution:
     def canPartition(self, nums: List[int]) -> bool:
 
+        '''
+        nums
+        [] []
 
+        sum(nums) //2
+        len(nums)//2
+        dp(i, sum):
+            if sun == target sum:
+                return True
+            if i==len(nums) or sum > targert:
+                return False
+            #take
+            dp(i+1, sum+nums[i])
+            #skip
+            dp(i+1, sum)
+        '''
 
 
         '''
