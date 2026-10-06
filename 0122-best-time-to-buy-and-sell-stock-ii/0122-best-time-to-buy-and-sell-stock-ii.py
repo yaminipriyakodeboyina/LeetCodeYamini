@@ -3,6 +3,22 @@ class Solution:
 
 
         '''
+
+        '''
+
+        buy = float("inf")
+
+        profit = 0
+
+        for price in prices:
+            if price < buy:
+                buy = price
+            else:
+                profit += price-buy
+                buy = price
+        return profit
+
+        '''
         1 share 
 
         buy the stock
