@@ -8,20 +8,34 @@ class Solution:
 
         dp(0, remaining)
 
+
+
+        dp(i,remain)
+            if reamaini == amount:
+                return 1
+            #pic
+            dp(i, k+1)
+            don't pic
+            dp(i+1,k)
+
+            for coin in coins:
+                for amount in amounr
+                    dp[amount] += dp[amount-coin]+1
+
         # '''
-        # @cache
-        # def dp(i, remaining):
+        @cache
+        def dp(i, remaining):
             
-        #     if remaining == 0:
-        #         return 1
+            if remaining == 0:
+                return 1
             
-        #     if  remaining < 0 i == len(coins) :
-        #         return 0
+            if  (remaining < 0 or i == len(coins)) :
+                return 0
 
             
-        #     return dp(i, remaining - coins[i]) +  dp(i+1, remaining)
+            return dp(i, remaining - coins[i]) +  dp(i+1, remaining)
 
-        # return dp(0, amount)
+        return dp(0, amount)
 
         '''
         time compelxity 
@@ -53,13 +67,14 @@ class Solution:
 
         '''
 
-        dp = [0] * (amount+1)
-        dp[0] = 1
+        # dp = [0] * (amount+1)
+        # dp[0] = 1
 
-        for coin in coins:
-            for total in range(coin, amount+1):
-                dp[total] += dp[total-coin]
-        return dp[amount]
+        # for coin in coins:
+        #     for total in range(coin, amount+1):
+        #         dp[total] += dp[total-coin]
+        # return dp[amount]
+
 
         '''
         1,2,5
