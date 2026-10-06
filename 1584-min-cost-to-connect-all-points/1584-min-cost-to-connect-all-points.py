@@ -133,7 +133,7 @@ class Solution:
         nodes = 0
         result = 0
 
-        while nodes < n:
+        for _ in range(n):
 
             current = -1
             min_dist = float("inf")
@@ -145,7 +145,6 @@ class Solution:
 
             node = points[current]
             is_mst[current] = True
-            nodes += 1
             result += distance[current]
             x, y = node[0], node[1]
 
