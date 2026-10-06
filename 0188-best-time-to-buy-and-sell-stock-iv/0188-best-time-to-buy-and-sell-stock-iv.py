@@ -3,6 +3,15 @@ class Solution:
 
         '''
 
+        buy = float(-"inf")
+        sell = 0
+        buy_2  = float("-inf")
+        sell_2 = 0
+
+        buy = max(buy, -price)
+        sell = max(sell, buy+price)
+        buy_2 = max(buy_2, )
+
         kth time 
 
         max()
@@ -49,24 +58,36 @@ class Solution:
         '''
 
 
+        # n = len(prices)
+
+        # buy = [float("-inf")]*k
+        # profit = [0]*k
+
+        # for i in range(n):
+
+        #     for j in range(k):
+        #         if j ==0:
+        #             buy[0] = max(buy[0], -prices[i])
+        #         else:
+        #             buy[j] = max(buy[j], profit[j-1] - prices[i])
+
+        #         profit[j] = max(profit[j], buy[j]+prices[i])
+        # return profit[k-1]
+                
+
         n = len(prices)
 
         buy = [float("-inf")]*k
         profit = [0]*k
 
         for i in range(n):
-
             for j in range(k):
-                if j ==0:
+                if j == 0:
                     buy[0] = max(buy[0], -prices[i])
                 else:
-                    buy[j] = max(buy[j], profit[j-1] - prices[i])
-
+                    buy[j] = max(buy[j], profit[j-1]-prices[i])
                 profit[j] = max(profit[j], buy[j]+prices[i])
         return profit[k-1]
-                
-
-
 
 
 
