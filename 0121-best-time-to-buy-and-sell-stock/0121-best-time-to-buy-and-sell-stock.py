@@ -2,6 +2,20 @@ class Solution:
     def maxProfit(self, prices: List[int]) -> int:
 
 
+        '''
+
+        '''
+
+        buy = float("inf")
+        profit = 0
+
+        for i in range(len(prices)):
+            if buy > prices[i]:
+                buy = prices[i]
+            profit = max(profit, prices[i]-buy)
+        return profit
+
+
         # ''''
         # buy the stock
         # sell the stock on next 
@@ -20,18 +34,24 @@ class Solution:
         # return the profit
         # ''''
 
-        if len(prices) == 0:
-            return 0
+        # if len(prices) == 0:
+        #     return 0
 
-        buy = prices[0]
-        profit = 0
+        # buy = prices[0]
+        # profit = 0
 
-        for i in range(1, len(prices)):
-            if buy > prices[i]:
-                buy = prices[i]
-            else:
-                profit = max(profit, prices[i] - buy)
-        return profit
+        # for i in range(1, len(prices)):
+        #     if buy > prices[i]:
+        #         buy = prices[i]
+        #     else:
+        #         profit = max(profit, prices[i] - buy)
+        # return profit
+
+        '''
+        TC : O(n)
+
+        sc: O(1)
+        '''
 
         # '''
         # buy =. infinity 
