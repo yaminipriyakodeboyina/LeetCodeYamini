@@ -57,25 +57,87 @@ class Solution:
 
         j = 0   
 
-        n = len(firstList)
-        m = len(secondList)
-        result = []
+        # n = len(firstList)
+        # m = len(secondList)
+        # result = []
 
-        while i < n and j < m:
+        # while i < n and j < m:
             
-            starti, endi = firstList[i]
-            startj, endj = secondList[j]
+        #     starti, endi = firstList[i]
+        #     startj, endj = secondList[j]
 
-            max_start, min_end = max(starti, startj), min(endi, endj)
+        #     max_start, min_end = max(starti, startj), min(endi, endj)
 
-            if max_start <= min_end:
-                result.append([max_start, min_end])
+        #     if max_start <= min_end:
+        #         result.append([max_start, min_end])
 
-            if endi < endj:
+        #     if endi < endj:
+        #         i+=1
+        #     else:
+        #         j+=1
+                
+        # return result
+
+
+        i = 0
+        j = 0
+        m = len(firstList)
+        n = len(secondList)
+        result = []
+        while i < m and j < n:
+
+            starta, enda = firstList[i]
+            startb, endb = secondList[j]
+
+            resulta, resultb = max(starta, startb), min(enda, endb)
+            if resulta <= resultb:
+                result.append([resulta, resultb])
+            
+            if enda < endb:
                 i+=1
             else:
                 j+=1
-                
+        return result
+
+
+
+
+        #A-B
+
+    def intervalDifference(firstList, secondList):
+        j = 0
+        result = []
+
+        for startA, endA in firstList:
+            current = startA
+
+            # Skip B intervals that finish before this A interval
+            while j < len(secondList) and secondList[j][1] < current:
+                j += 1
+
+            # Remove every B interval that overlaps this A interval
+            while j < len(secondList) and secondList[j][0] <= endA:
+                startB, endB = secondList[j]
+
+                # Portion before B is still part of A
+                if current < startB:
+                    result.append([
+                        current,
+                        min(endA, startB - 1)
+                    ])
+
+                # Continue after the removed B interval
+                current = max(current, endB + 1)
+
+                if current > endA:
+                    break
+
+                j += 1
+
+            # Remaining portion of A
+            if current <= endA:
+                result.append([current, endA])
+
         return result
 
 
