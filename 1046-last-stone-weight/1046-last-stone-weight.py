@@ -10,7 +10,7 @@ class Solution:
         while len(heap) > 1:
             y = heapq.heappop(heap) #  -8
             x = heapq.heappop(heap) # -7
-            diff = -y+x
+            diff = abs(-y+x)
             if diff > 0:
                 heapq.heappush(heap, -diff)
         
