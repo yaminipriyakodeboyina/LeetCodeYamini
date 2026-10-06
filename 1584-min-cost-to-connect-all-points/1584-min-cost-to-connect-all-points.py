@@ -89,38 +89,76 @@ class Solution:
         # # # return sum(dist)
 
 
+        # n = len(points)
+
+        # distance = [float("inf")]*n
+
+        # is_mst = [False]*n
+        # distance[0] = 0
+        # nodes = 0
+        # result = 0
+
+        # while nodes < n:
+
+        #     current = -1
+        #     min_distance = float("inf")
+
+        #     for node in range(n):
+        #         if not is_mst[node] and min_distance > distance[node]:
+        #             min_distance = distance[node]
+        #             current = node
+
+        #     is_mst[current] = True
+        #     result += distance[current]
+        #     nodes += 1
+        #     for nei_node in range(n):
+        #         if is_mst[nei_node]:
+        #             continue
+
+        #         weight = abs(points[current][0]-points[nei_node][0]) + abs(points[current][1]-points[nei_node][1])
+
+        #         if weight < distance[nei_node]:
+        #             distance[nei_node]= weight
+
+        # return result
+
+
         n = len(points)
 
-        distance = [float("inf")]*n
-
         is_mst = [False]*n
+
+        distance = [float("inf")]*n
         distance[0] = 0
+
         nodes = 0
         result = 0
 
         while nodes < n:
 
             current = -1
-            min_distance = float("inf")
+            min_dist = float("inf")
 
-            for node in range(n):
-                if not is_mst[node] and min_distance > distance[node]:
-                    min_distance = distance[node]
-                    current = node
+            for i in range(n):
+                if not is_mst[i] and distance[i] < min_dist:
+                    current = i
+                    min_dist = distance[i]
 
+            node = points[current]
             is_mst[current] = True
-            result += distance[current]
             nodes += 1
-            for nei_node in range(n):
-                if is_mst[nei_node]:
+            result += distance[current]
+            x, y = node[0], node[1]
+
+            for j in range(n):
+                if is_mst[j]:
                     continue
 
-                weight = abs(points[current][0]-points[nei_node][0]) + abs(points[current][1]-points[nei_node][1])
-
-                if weight < distance[nei_node]:
-                    distance[nei_node]= weight
-
+                nx, ny = points[j][0], points[j][1]
+                cal_dist = abs(x-nx)+abs(y-ny)
+                if cal_dist < distance[j]:
+                    distance[j] = cal_dist
         return result
+
 
             
 
