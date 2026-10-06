@@ -66,24 +66,24 @@ class Solution:
 
 
 
-        INF = float("inf")
-        dist = [INF] * n
-        dist[src] = 0
+        # INF = float("inf")
+        # dist = [INF] * n
+        # dist[src] = 0
 
-        for i in range(k+1):
-            tmp = dist.copy()
+        # for i in range(k+1):
+        #     tmp = dist.copy()
 
-            for u, v, price in flights:
+        #     for u, v, price in flights:
 
-                if dist[u] == INF:
-                    continue
+        #         if dist[u] == INF:
+        #             continue
 
-                new_cost = dist[u] + price
+        #         new_cost = dist[u] + price
 
-                if tmp[v] > new_cost:
-                    tmp[v] = new_cost
-            dist = tmp
-        return dist[dst] if dist[dst] != INF else -1
+        #         if tmp[v] > new_cost:
+        #             tmp[v] = new_cost
+        #     dist = tmp
+        # return dist[dst] if dist[dst] != INF else -1
 
 
 
@@ -124,6 +124,65 @@ class Solution:
         # route = [dst]
         # city = dst
         # edges_used = best_edges
+
+
+
+        '''
+
+        n cities
+        flights - frm, to ,prices
+        src, dst, k
+        atmost k stops
+        
+        restuurn cheespest price from src to dest using kstops
+            return -1 if no such route
+
+        Bellman fords
+
+        k stops - k+1 edges
+        dist = [inf]*n
+        min_dist[src] = 0
+        iterate k+1 edges:
+            tmp = dist.copy()
+            iterave each edge (u,v, w)
+                if u is inf:
+                    continue
+                
+                cost_v = dist[u] + weight
+
+                if cost_v < tmp[v]:
+                    tmp[v]
+            dist = tmp
+
+        retun dist[dst] if not inf or -1
+        O(ne)
+        space o(N)
+
+
+
+        '''
+
+        best_cost = [float("inf")]*n
+
+        best_cost[src] = 0
+
+        for _ in range(k+1):
+            tmp = best_cost.copy()
+            for u, v, w in flights:
+                
+                if best_cost[u] == float("inf"):
+                    continue
+
+                new_cost = best_cost[u] + w
+
+                if new_cost < tmp[v]:
+                    tmp[v] = new_cost
+            best_cost = tmp
+
+        return best_cost[dst] if best_cost[dst] != float("inf") else -1
+
+
+
 
         
 
