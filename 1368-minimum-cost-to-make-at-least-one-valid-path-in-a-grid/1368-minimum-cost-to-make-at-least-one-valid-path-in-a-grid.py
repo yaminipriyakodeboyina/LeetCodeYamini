@@ -54,6 +54,9 @@ class Solution:
 
             cost, r, c = queue.popleft()
 
+            if r == rows - 1 and c == cols -1:
+                return cost 
+
             for index, (dr, dc) in enumerate(directions):
 
                 nr = r+dr
@@ -75,7 +78,7 @@ class Solution:
                     else:
                         queue.append((new_cost, nr, nc))
 
-        return min_cost[rows-1][cols-1]
+        return -1
 
 
 
