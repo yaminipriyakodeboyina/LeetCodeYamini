@@ -53,5 +53,20 @@ class Solution:
 
         #time complexity O(n^2) SC O(n) or 1 since 26 chars
 
+'''
+Time: O(m * α(n))
+Space: O(n)
 
+Common interview shortcut
+
+For graph problems with V nodes and E edges:
+
+Time: O(E * α(V))
+Space: O(V)
+
+Practically:
+
+Time: almost O(E)
+Space: O(V)
+'''
         
