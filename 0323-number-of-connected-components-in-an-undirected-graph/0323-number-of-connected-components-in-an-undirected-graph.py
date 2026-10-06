@@ -5,15 +5,15 @@ class Solution:
 
         #dsu edge -> nei
 
-        def find(x):
-            while x != parent[x]:
-                x= parent[x]
-            return x
-        
         # def find(x):
-        #     if x != parent[x]:
-        #         parent[x] = find(parent[x])
-        #     return parent[x]
+        #     while x != parent[x]:
+        #         x= parent[x]
+        #     return x
+        
+        def find(x):
+            if x != parent[x]:
+                parent[x] = find(parent[x])
+            return parent[x]
 
         def union(a,b):
             roota = find(a)
