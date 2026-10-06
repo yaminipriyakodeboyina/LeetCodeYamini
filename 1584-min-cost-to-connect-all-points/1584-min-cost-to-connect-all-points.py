@@ -123,40 +123,78 @@ class Solution:
         # return result
 
 
+        # n = len(points)
+
+        # is_mst = [False]*n
+
+        # distance = [float("inf")]*n
+        # distance[0] = 0
+
+        # nodes = 0
+        # result = 0
+
+        # for _ in range(n):
+
+        #     current = -1
+        #     min_dist = float("inf")
+
+        #     for i in range(n):
+        #         if not is_mst[i] and distance[i] < min_dist:
+        #             current = i
+        #             min_dist = distance[i]
+
+        #     node = points[current]
+        #     is_mst[current] = True
+        #     result += distance[current]
+        #     x, y = node[0], node[1]
+
+        #     for j in range(n):
+        #         if is_mst[j]:
+        #             continue
+
+        #         nx, ny = points[j][0], points[j][1]
+        #         cal_dist = abs(x-nx)+abs(y-ny)
+        #         if cal_dist < distance[j]:
+        #             distance[j] = cal_dist
+        # return result
+
+
+
+
+        result = 0
         n = len(points)
 
         is_mst = [False]*n
 
-        distance = [float("inf")]*n
-        distance[0] = 0
-
-        nodes = 0
-        result = 0
+        min_dist = [float("inf")]*n
+        min_dist[0] = 0
+        
 
         for _ in range(n):
 
-            current = -1
-            min_dist = float("inf")
+            node = -1
+            best_dist = float("inf")
 
             for i in range(n):
-                if not is_mst[i] and distance[i] < min_dist:
-                    current = i
-                    min_dist = distance[i]
+                if not is_mst[i] and min_dist[i] < best_dist:
+                    best_dist = min_dist[i]
+                    node = i
 
-            node = points[current]
-            is_mst[current] = True
-            result += distance[current]
-            x, y = node[0], node[1]
+            is_mst[node] = True
+            result += min_dist[node]
 
-            for j in range(n):
-                if is_mst[j]:
-                    continue
-
-                nx, ny = points[j][0], points[j][1]
-                cal_dist = abs(x-nx)+abs(y-ny)
-                if cal_dist < distance[j]:
-                    distance[j] = cal_dist
+            for nei_node in range(n):
+                if not is_mst[nei_node]:
+                    dist = abs(points[node][0] - points[nei_node][0]) + abs(points[node][1] - points[nei_node][1])
+                    if dist < min_dist[nei_node]:
+                        min_dist[nei_node] = dist
         return result
+
+                
+
+
+
+
 
 
             
