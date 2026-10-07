@@ -6,29 +6,16 @@
 #         self.right = right
 class Solution:
     def invertTree(self, root: Optional[TreeNode]) -> Optional[TreeNode]:
-        '''
-        inorder Traversal and reverse the left na dright till root
+        
+        # return root
 
-        def inordre(root):
-            if not root:
-                return None:
-
-            inorder(root.left)
-            inorder(root.right)
-            root.left, root.right = root.right, root.left
-
-        inorder(root)
-        '''
-
-        def inorder(root):
+        def postOrder(root):
             if not root:
                 return None
-
-            inorder(root.left)
-            inorder(root.right)
             root.left, root.right = root.right, root.left
+            postOrder(root.left)
+            postOrder(root.right)
+            return root
+            
 
-        inorder(root)
-        return root
-
-        
+        return postOrder(root)
