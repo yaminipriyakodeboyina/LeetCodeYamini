@@ -30,28 +30,28 @@ class Solution:
         return result
         '''
 
-        def preorder(root):
-            nonlocal result
-            if not root:
-                return False
+        # def preorder(root):
+        #     nonlocal result
+        #     if not root:
+        #         return False
 
-            left = preorder(root.left)
+        #     left = preorder(root.left)
 
-            right = preorder(root.right)
+        #     right = preorder(root.right)
 
 
-            if (left and right) or ((root == p or root == q) and  (left or right)):
-                result = root
-                return True
-            if left or right or root == p or root == q:
-                return True
-            return False
+        #     if (left and right) or ((root == p or root == q) and  (left or right)):
+        #         result = root
+        #         return True
+        #     if left or right or root == p or root == q:
+        #         return True
+        #     return False
 
         
 
-        result = None
-        preorder(root)
-        return result
+        # result = None
+        # preorder(root)
+        # return result
         
         
         
@@ -72,3 +72,23 @@ class Solution:
         # result = None
         # dfs(root)
         # return result
+
+
+        def preorder(root):
+            nonlocal ans
+            if not root:
+                return None
+
+            left = preorder(root.left)
+            right = preorder(root.right)
+
+            if (left and right) or ((root==p or root == q) and (left or right)):
+                ans = root
+                return True
+            
+            if left or right or root== p or root == q:
+                return True
+            return False
+        ans = None
+        preorder(root)
+        return ans
