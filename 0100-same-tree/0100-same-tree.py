@@ -20,17 +20,35 @@ class Solution:
                 
         '''
 
-        def preorder(p,q):
+        # def preorder(p,q):
+        #     if not p and not q:
+        #         return True
+        #     elif not p or not q:
+        #         return False
+
+        #     if p.val != q.val:
+        #         return False
+        #     return preorder(p.left, q.left) and preorder(p.right, q.right)
+
+        # return preorder(p,q)
+
+        #Tc o(n) SQ O(n)
+
+
+        def sameTree(p,q):
             if not p and not q:
                 return True
-            elif not p or not q:
+            if (p and not q) or (q and not p):
                 return False
 
-            if p.val != q.val:
-                return False
-            return preorder(p.left, q.left) and preorder(p.right, q.right)
-
-        return preorder(p,q)
+            left = sameTree(p.left,q.left)
+            if not left:
+                return left
+            right = sameTree(p.right, q.right)
+            if not right:
+                return right
+            return p.val == q.val
+        return sameTree(p,q)
 
 
 
