@@ -9,27 +9,38 @@ class Solution:
     def lowestCommonAncestor(self, root: 'TreeNode', p: 'TreeNode', q: 'TreeNode') -> 'TreeNode':
 
 
+        # def lca(root):
+           
+        #     if p_val < root.val and q_val < root.val:
+        #         return lca(root.left)
+        #     elif p_val > root.val and q_val > root.val:
+        #         return lca(root.right)
+        #     else:
+        #         return root
+                
+
+
+        # p_val = p.val
+        # q_val = q.val
+        # return lca(root)
+
+
+
         def lca(root):
-            nonlocal result
+
             if not root:
-                return False
-            left, right = False, False
-            if root.val > p.val:
-                left = lca(root.left)
+                return None
 
-            if root.val < q.val:
-                right = lca(root.right)
-
-            if (left and right) or ((root==p or root == q) and (left or right)):
-                result = root
-                return True
             
-            if root == p or root == q or left or right:
-                return True
-            return False
+            if p.val < root.val and q.val < root.val:
+                return lca(root.left)
+            elif p.val > root.val and q.val > root.val:
+                return lca(root.right)
+            else:
+                return root
+       
+        return lca(root)
+        
 
-        result = None
-        if p.val > q.val:
-            p,q = q,p
-        lca(root)
-        return result
+
+
