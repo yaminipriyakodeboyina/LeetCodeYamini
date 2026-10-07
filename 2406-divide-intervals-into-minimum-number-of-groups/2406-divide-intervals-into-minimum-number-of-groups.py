@@ -12,6 +12,7 @@ class Solution:
             heap push
             store max heap lean
         return heap len
+        nlogn
         '''
 
         intervals.sort()
@@ -37,4 +38,31 @@ class Solution:
         #     heapq.heappush(heap, end)
         #     result = max(result, len(heap))
         # return result
+
+
+        # events = []
+
+
+        # for interval in intervals:
+            
+        #     num, from_, to = interval
+
+        #     events.append((from_, num))
+        #     events.append((to_, -num))
+
+        # events.sort()
+        # passengers = 0
+        # max_passengers = 0
+        
+        # for event in events:
+
+        #     passengers += event[1]
+
+        #     max_passengers = max(passengers, max_passengers)
+        #     if max_passengers > capacity:
+        #         return False
+        
+        # return True
+
+
         
