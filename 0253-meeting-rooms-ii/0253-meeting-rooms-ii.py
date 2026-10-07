@@ -42,6 +42,45 @@ class Solution:
 
         #     result = max(result, len(heap))
         # return result
+        '''
+         if in interval = [id, start, end]
+         result id -> car
+        '''
+
+        # free_room = []
+        # intervals.sort()
+        # heap = []
+        # result = {}
+        # for interval in intervals:
+
+        #     id_, start, end = interval[0], interval[1], interval[2]
+
+        #     while heap and heap[0] <= start:
+        #         _, room = heapq.heappop(heap)
+        #         heapq.heappush(free_room, room)
+
+        #     if free_room:
+        #         room = heapq.heappop(free_room)
+        #         heapq.heappush(heap, (end,room))
+        #     else:
+        #         room= len(heap)
+        #         heapq.heappush(heap, (end,room))
+
+        #     result[id_] = room
+        # return result
+
+
+
+        intervals.sort()
+        result = 0
+        busy = []
+        for start, end in intervals:
+            while busy and busy[0] <= start:
+                heapq.heappop(busy)
+
+            heapq.heappush(busy, end)
+            result = max(result, len(busy))
+        return result
 
         '''
 
@@ -63,20 +102,20 @@ class Solution:
 
 
         '''
-        events = []
-        for interval in intervals:
-            start, end = interval[0], interval[1]
+        # events = []
+        # for interval in intervals:
+        #     start, end = interval[0], interval[1]
 
-            events.append((start,1))
-            events.append((end, -1))
+        #     events.append((start,1))
+        #     events.append((end, -1))
 
-        events.sort()
-        rooms = 0
-        result = 0
-        for event in events:
-            rooms += event[1]
-            result = max(result, rooms)
-        return result
+        # events.sort()
+        # rooms = 0
+        # result = 0
+        # for event in events:
+        #     rooms += event[1]
+        #     result = max(result, rooms)
+        # return result
 
 
 
@@ -108,6 +147,9 @@ class Solution:
         #     heapq.heappush(heap, interval[1])
         #     result = max(result, len(heap))
         # return result
+
+
+       # intervals.sort(key = lambda x:x[1]). if  x looks like [id, start, end]. I want to sort by start time
 
             
 
@@ -161,3 +203,39 @@ class Solution:
         # #     heapq.heappush(heap, end)
         # #     result = max(result, len(heap))
         # # return result
+
+
+        '''
+        logger rate limitter
+
+        last 10 sec
+
+     3-yiou......12-hi. 10-hi
+
+    (i-0)
+
+
+
+  deque  (timestamp, message)
+
+
+    message  -> timestamp dict
+
+
+        shoulePrintmesage:
+        if timestamp < deque[-1][1]:
+            return false
+            add to  deque
+            remove timestamp - 10 log with popleft
+            remove from message -> timestap
+            
+            check if new_message in dict, if yes  update dict to latest time stamp return False
+            if not in dict add message -> timestamp and return True
+        
+
+
+
+
+    
+
+        '''
