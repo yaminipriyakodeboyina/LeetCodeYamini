@@ -14,37 +14,37 @@ class Solution:
         '''
 
 
-        # def atmostk(k):
-        #     n = len(nums)
-        #     left = 0
-        #     total = 0
-        #     result = 0
-        #     for i in range(n):
-        #         total += nums[i]
+        def atmostk(k):
+            n = len(nums)
+            left = 0
+            total = 0
+            result = 0
+            for i in range(n):
+                total += nums[i]
 
-        #         while left <=i and total > k:
-        #             total -= nums[left]
-        #             left += 1
-        #         result += i-left+1
+                while left <=i and total > k:
+                    total -= nums[left]
+                    left += 1
+                result += i-left+1
                 
-        #     return result
-        # return atmostk(goal) - atmostk(goal-1)
+            return result
+        return atmostk(goal) - atmostk(goal-1)
 
 
-        n = len(nums)
-        prefix = [nums[0]]
+        # n = len(nums)
+        # prefix = [nums[0]]
 
-        for i in range(1,n):
-            prefix.append(prefix[-1]+nums[i]) 
+        # for i in range(1,n):
+        #     prefix.append(prefix[-1]+nums[i]) 
 
-        compliment = defaultdict(int)
-        compliment[0] = 1
-        count = 0
-        for i in range(n):
-            if prefix[i] - goal in compliment:
-                count += compliment[prefix[i] - goal]
-            compliment[prefix[i]] += 1
-        return count
+        # compliment = defaultdict(int)
+        # compliment[0] = 1
+        # count = 0
+        # for i in range(n):
+        #     if prefix[i] - goal in compliment:
+        #         count += compliment[prefix[i] - goal]
+        #     compliment[prefix[i]] += 1
+        # return count
 
 
 
