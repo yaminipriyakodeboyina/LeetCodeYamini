@@ -147,6 +147,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0959-regions-cut-by-slashes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0959-regions-cut-by-slashes/) | Medium |
 | [0962-maximum-width-ramp](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0962-maximum-width-ramp/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [0974-subarray-sums-divisible-by-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [0986-interval-list-intersections](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0986-interval-list-intersections/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
@@ -370,6 +371,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0904-fruit-into-baskets](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0959-regions-cut-by-slashes](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0959-regions-cut-by-slashes/) | Medium |
+| [0974-subarray-sums-divisible-by-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0981-time-based-key-value-store/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [0997-find-the-town-judge](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0997-find-the-town-judge/) | Easy |
@@ -714,6 +716,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0713-subarray-product-less-than-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0930-binary-subarrays-with-sum](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [0974-subarray-sums-divisible-by-k](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1094-car-pooling](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1094-car-pooling/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
