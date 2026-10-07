@@ -99,8 +99,8 @@ N N          N       N
         """
         def  preorder():
             nonlocal index
-            if index == n:
-                return None
+            # if index == n:
+            #     return None
             val = data[index]
             index +=1
             if val == "None":
