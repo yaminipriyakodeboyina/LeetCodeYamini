@@ -25,6 +25,14 @@ class Solution:
                 adj_list[first_email].append(email)
             
         
+        # def dfs(email):
+        #     visited.add(email)
+        #     global_visisted.add(email)
+        #     for nei_email in adj_list[email]:
+        #         if nei_email not in visited:
+        #             dfs(nei_email)
+
+
         def dfs(email):
             visited.add(email)
             global_visisted.add(email)
@@ -40,6 +48,9 @@ class Solution:
                     dfs(account[1])
                     result.append([account[0]]+ sorted(list(visited)))
         return result
+
+        # TC: n log n + e
+        # SC: n+e
 
 
 
