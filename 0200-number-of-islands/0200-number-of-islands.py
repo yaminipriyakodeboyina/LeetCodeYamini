@@ -15,12 +15,12 @@ class Solution:
         def getIslandCount(matrix: List[List[str]]) -> int
         '''
         def dfs(r: int, c:int) -> None:
-            if not (0<= r < rows and 0 <= c < cols) or grid[r][c]== "0" :
-                return None
             grid[r][c] = "0"
             for dr, dc in directions:
-                dfs(r+dr, c+dc)
-            return None
+                nr, nc = r+dr, c+dc
+                if (0<= nr < rows and 0 <= nc < cols) and grid[nr][nc]== "1" :
+                    dfs(nr, nc)
+
 
         if not grid or not grid[0]:
             return 0
