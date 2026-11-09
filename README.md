@@ -1357,6 +1357,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0743-network-delay-time](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/0743-network-delay-time/) | Medium |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
 | [1514-path-with-maximum-probability](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/yaminipriyakodeboyina/LeetCodeYamini/tree/main/1631-path-with-minimum-effort/) | Medium |
