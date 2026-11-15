@@ -34,7 +34,8 @@ class Solution:
 
 
 
-
+        if not grid or not grid[0]:
+            return 0
         rows = len(grid)
         cols = len(grid[0])
         directions = [(1,0), (-1,0),(0,-1),(0,1)]
