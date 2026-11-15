@@ -29,10 +29,8 @@ class Solution:
                     queue.append((r,c))
         
         time = 0
-        if fresh ==0:
-            return time 
-        while queue:
-            time += 1
+
+        while queue and fresh > 0:
             for _ in range(len(queue)):
                 r, c = queue.popleft()
                 
@@ -43,9 +41,8 @@ class Solution:
                         grid[nr][nc] = 2
                         queue.append((nr,nc))
                         fresh -= 1
-                        if fresh == 0:
-                            return time
-        return -1
+            time += 1
+        return time if fresh == 0 else -1
 
 
 
