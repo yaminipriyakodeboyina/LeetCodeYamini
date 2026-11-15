@@ -44,21 +44,26 @@ class Solution:
 
     '''
         
-    def __init__(self):
-        self.visited = {}
 
-    def cloneGraph(self, root: Optional['Node']) -> Optional['Node']:
-        if not root:
-            return None
 
-        if root in self.visited:
-            return self.visited[root] 
-        
-        new_node = Node(root.val)
-        self.visited[root] = new_node
-        for nei_node in root.neighbors:
-            new_node.neighbors.append(self.cloneGraph(nei_node))
-        return new_node
+    def cloneGraph(self, node: Optional['Node']) -> Optional['Node']:
+
+        visited = {}
+
+        def dfs(root):
+            if not root:
+                return None
+
+            if root in visited:
+                return visited[root] 
+            
+            new_node = Node(root.val)
+            visited[root] = new_node
+            for nei_node in root.neighbors:
+                new_node.neighbors.append(dfs(nei_node))
+            return new_node
+
+        return dfs(node)
 
 
 
