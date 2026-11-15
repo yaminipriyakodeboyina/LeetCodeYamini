@@ -1,141 +1,50 @@
 class Solution:
     def numIslands(self, grid: List[List[str]]) -> int:
 
-
         '''
-        return no of islands
 
-        iterate over the matrix
+        1's and 0's
+
+        no of islands
+
+        dfs:
+            mark the cell visisted by assigning the value to 0
+        iterate overeach cell:
             if 1
-                dfs
-                    visited = 0
-                count+=1
-        return count
+                do dfs
+                island +=1
+        return island
 
-        def getIslandCount(matrix: List[List[str]]) -> int
+        time complexity O(ROWS*COLS)
+        
+        space complexity O(ROWS*COLS)
+
         '''
-        def dfs(r: int, c:int) -> None:
+
+        def dfs(r,c):
+
+            if r < 0 or r >= rows or c < 0 or c >= cols or grid[r][c] == "0":
+                return
+
             grid[r][c] = "0"
+            
             for dr, dc in directions:
                 nr, nc = r+dr, c+dc
-                if (0<= nr < rows and 0 <= nc < cols) and grid[nr][nc]== "1" :
-                    dfs(nr, nc)
+                dfs(nr, nc)
 
 
-        if not grid or not grid[0]:
-            return 0
+
 
         rows = len(grid)
         cols = len(grid[0])
-        directions = [(0,1),(1,0),(-1,0),(0,-1)]
-        count = 0
+        directions = [(1,0), (-1,0),(0,-1),(0,1)]
+
+        islands = 0
         for r in range(rows):
             for c in range(cols):
                 if grid[r][c] == "1":
                     dfs(r,c)
-                    count += 1
-
-        return count
-
-
-
-
-
-
-
-
-
-
-        # '''
-
-        # def:
-        #         value = 0
-        #         for i,j in fdirections
-        #             nr, nc isvalid
-        #             dfs(nrm nc)
-
-        # iterate over th rows
-        #     iterate over cols
-        #         if r,c in visited and ==1
-        #             count +=1
-        #             dfs(r,c)
-        # return count
-
-        # '''
-
-
-        # directions = [(1,0),(-1,0),(0,-1),(0,1)]
-
+                    islands += 1
         
-        # def dfs(r,c):
-
-        #     grid[r][c] = 0
-
-        #     for dr, dc in directions:
-        #         nr, nc = r+dr, c+dc
-        #         if 0 <= nr < rows and 0 <= nc < cols and grid[nr][nc] == "1":
-        #             dfs(nr, nc)
-
-
-
-        # rows = len(grid)
-        # cols = len(grid[0]) 
-        # count = 0
-        # for i in range(rows):
-        #     for j in range(cols):
-        #         if grid[i][j] == "1":
-        #             dfs(i,j)
-        #             count += 1
-        # return count
-
+        return islands
         
-
-
-
-
-
-
-
-
-
-
-
-
-        # # '''
-
-        # # iterate over the each cell and 
-        # # if it not visisted, do dfs
-        
-        # # dfs
-        # #     mark it as visistde , 2
-        # #     iterate over the neighbours and it is land and not visited
-        # #     dfs(cell)
-        # # '''
-        # # directions = [(1,0),(0,1),(-1,0),(0,-1)]
-        # # rows = len(grid)
-        # # cols = len(grid[0])
-        # # def dfs(r,c):
-
-        # #     grid[r][c] = "2"
-
-        # #     for dr, dc in directions:
-
-        # #         nr, nc = r + dr, c + dc
-        # #         if 0 <= nr < rows and 0 <= nc < cols and grid[nr][nc] == "1":
-        # #             dfs(nr, nc)
-
-        # # result = 0
-        # # for i in range(rows):
-        # #     for j in range(cols):
-        # #         if grid[i][j] == "1":
-        # #             dfs(i,j)
-        # #             result += 1
-
-        # # return result
-
-
-
-
-
-       
-       
