@@ -1,41 +1,35 @@
 class Solution:
-    def insert(self, intervals: List[List[int]], newInterval: List[int]) -> List[List[int]]:
-        
-        def compare(input):
-            if result[-1][1] >= input[0]:
-                result[-1][1] = max(result[-1][1],input[1])
-            else:
-                result.append(input)
+    def insert(self, intervals: list[list[int]], newInterval: list[int]) -> list[list[int]]:
 
-        if len(intervals) == 0:
+
+        '''
+        find the insert position
+        insert to the list
+
+        merge intervals
+
+        '''
+        if not intervals:
             return [newInterval]
-        if newInterval[0] <= intervals[0][0]:
-            result = [newInterval]
-        else:
-            result = [intervals[0]]
-        for i in range(0,len(intervals)):
-            if intervals[i][0] > newInterval[0]:
-                compare(newInterval)
-            compare(intervals[i])
-        compare(newInterval)
-        return result
-        
-        
-        
-        
-        
-        
-        
-        # for i in range(len(intervals)):
-        #     if intervals[i][1] < newInterval[0] :
-        #         continue
-        #     elif intervals[i][0] <= newInterval[0] and intervals[i][1] >= newInterval[0]:
-        #         intervals[i][1] = max(intervals[i][1], newInterval[1])
-        #         return intervals
-        #     elif intervals[i][0] <= newInterval[1] and intervals[i][1] >= newInterval[1]:
-        #         intervals[i][0] = min(interval[i][0], newInterval[0])
-        #         return intervals
-        #     elif intervals[i][0] > newInterval[1]:
-        #         intervals.insert(i, newInterval)
-        #         return intervals
 
+        i = 0
+
+        while i < len(intervals) and intervals[i][0] < newInterval[0]:
+            i += 1
+
+        intervals.insert(i, newInterval)
+
+        result = []
+
+        i = 0
+
+        while i < len(intervals):
+            if not result or result[-1][1] < intervals[i][0]:
+                result.append(intervals[i])
+            else:
+                result[-1][1] = max(result[-1][1], intervals[i][1])
+            i+=1
+
+        return result
+
+        
