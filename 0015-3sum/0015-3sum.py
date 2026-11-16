@@ -25,9 +25,9 @@ class Solution:
         def twoSum(index, target):
             end = len(nums)-1
             start = index+1
+           
             while start < end:
                 total = nums[start]+ nums[end]
-
                 if target < total:
                     end -= 1
                 elif target > total:
@@ -35,15 +35,19 @@ class Solution:
                 else:
                     result.append([nums[index], nums[start], nums[end]])
                     start += 1
-                    while start < n and nums[start] == nums[start-1]:
+                    while start < end and nums[start] == nums[start-1]:
                         start += 1
             
         nums.sort()
+
         result = []
         n = len(nums)
 
-        for i in range(len(nums)):
-            if i-1 >= 0 and nums[i-1] == nums[i]:
+        for i in range(len(nums)-2):
+            if nums[i] > 0:
+                break
+
+            if i > 0 and nums[i-1] == nums[i]:
                 continue
             twoSum(i, -nums[i])
         
