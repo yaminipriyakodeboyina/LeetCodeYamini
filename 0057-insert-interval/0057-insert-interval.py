@@ -9,27 +9,28 @@ class Solution:
         merge intervals
 
         '''
-        if not intervals:
-            return [newInterval]
+       
+
+        n = len(intervals)
 
         i = 0
-
-        while i < len(intervals) and intervals[i][0] < newInterval[0]:
-            i += 1
-
-        intervals.insert(i, newInterval)
-
         result = []
+        start, end = newInterval
 
-        i = 0
-
-        while i < len(intervals):
-            if not result or result[-1][1] < intervals[i][0]:
-                result.append(intervals[i])
-            else:
-                result[-1][1] = max(result[-1][1], intervals[i][1])
-            i+=1
-
-        return result
-
+        while i < n and intervals[i][1] < start:
+            result.append(intervals[i])
+            i += 1
         
+
+        while i < n and end >= intervals[i][0]:
+            start = min(start, intervals[i][0])
+            end = max(end, intervals[i][1])
+            i += 1
+        
+        result.append([start, end])
+
+
+        while i < n:
+            result.append(intervals[i])
+            i += 1
+        return result
