@@ -8,71 +8,50 @@ class Node:
 
 from typing import Optional
 class Solution:
-
-    # def __init__(self):
-    #     self.visited = {}
-
-    # def cloneGraph(self, node: Optional['Node']) -> Optional['Node']:
-
-    #     if not node:
-    #         return
-        
-    #     if node in self.visited:
-    #         return self.visited[node]
-    #     self.visited[node] = Node(node.val)
-    #     for nei_node in node.neighbors:
-    #         self.visited[node].neighbors.append(self.cloneGraph(nei_node))
-    #     return self.visited[node]
-            
-
-    '''
-
-
-    dfs:
-
-        if none:
-                return none
-        if in visited:
-            return visited. new node
-        
-        create a new node
-        put that into visited:
-
-        for neighbours:
-            new_node.neighbour.apend(dfs(neighors))
-        return new_node
-
-    '''
-        
-
-
     def cloneGraph(self, node: Optional['Node']) -> Optional['Node']:
 
-        visited = {}
+        '''
 
-        def dfs(root):
-            if not root:
-                return None
+        graph
+         
+        connected graphs
 
-            if root in visited:
-                return visited[root] 
+        start node
+
+        dfs from the startnode
+            if we node in visited:
+                return new_node
+            create the new node as go
+
+            explore the neighbors:
+                nei_new_node =dfs(neinode)
+                add nei_new_node to newnode
+            return new node
+
+
+        time complexity: O(n+e)
+        space complexity O(e)
+
+        '''
+
+        def dfs(node):
+
+            if node in visited:
+                return visited[node]
             
-            new_node = Node(root.val)
-            visited[root] = new_node
-            for nei_node in root.neighbors:
-                new_node.neighbors.append(dfs(nei_node))
-            return new_node
+            visited[node] = Node(node.val)
 
+            for nei_node in node.neighbors:
+                new_nei_node = dfs(nei_node)
+                visited[node].neighbors.append(new_nei_node)
+            return visited[node]
+
+
+
+        if not node:
+            return None
+        visited = dict()
         return dfs(node)
-
-
-
-
-
-
-
-
-
 
 
 
