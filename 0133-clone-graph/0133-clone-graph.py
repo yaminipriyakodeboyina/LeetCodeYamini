@@ -49,7 +49,7 @@ class Solution:
 
 
         if not node:
-            return None
+            return
         visited = dict()
         return dfs(node)
 
