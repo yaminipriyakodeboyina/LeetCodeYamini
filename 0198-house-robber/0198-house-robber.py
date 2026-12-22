@@ -11,25 +11,17 @@ class Solution:
 
 
         '''
+
+
+        two_back = 0
+
+        one_back = 0
+
         n = len(nums)
-        if n == 0:
-            return 0
-        elif n == 1:
-            return nums[0]
-        
-        a = nums[0]
-        
-        b = max(nums[0], nums[1])
 
-        
-
-        for i in range(2, n):
-            c =  max(a+nums[i], b)
-
-            a = b
-            b = c
-
-        return b
+        for i in range(n):
+            two_back, one_back = one_back, max(two_back+nums[i], one_back)
+        return one_back
 
 
 
