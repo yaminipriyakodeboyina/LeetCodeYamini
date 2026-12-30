@@ -1,77 +1,44 @@
 class Solution:
-    def twoSum(self, nums: List[int], target: int) -> List[int]:
-
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
 
         '''
-        dict and keet the value wanted and the index
+        nums
 
-        ietarte over the nums
-            if num in dict:
-                retrun [i, dict[num]]
-            cal wated and add dict[wanted] = i
+        target
+
+        indices add up to the target
+
+        one solution 
+        return [i,j]
+
+        brute force
+        O(n^2)
+
+        hash set
+        nums -> indices
+        iterate over the numbers:
+            complement  = target - nums[i]
+            if complement is in hash set
+                return indeces
+            save nums[i] -> i in hash set
+
+        return None
+
+        time complexity O(n)
+        space complexity O(n)
+
         '''
 
-        complement = dict()
+        n = len(nums)
+        store = {}
 
-        for i, num in enumerate(nums):
-            if num in complement:
-                return [complement[num], i]
-            complement[target-num] = i
-        return -1
-
-
-
-        # '''
-        # target 
-        # not sorted
-
-        # 1,2,3,5
-        # target 4
-
-        # complement      index
-        # 3 - 0               2 - 3
-        # 2 - 1
-        # (0,2)
-        # O(n)
-        # O(n)
-        # '''
-
-        # compliment = {}
-
-        # for i, num in enumerate(nums):
-
-        #     if num in compliment:
-        #         return [compliment[num], i] 
-        #     compliment[target-num] = i
-
-        # return None
+        for i in range(n):    
+            complement = target - nums[i]
+            if complement in store:
+                return [i, store[complement]]
+            store[nums[i]] = i
+        
+        return None
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-        # # edge: return None if no solution
-        # # brute force- TC: O(n^2) SC: O(1)
-        # # Use 1 loop and hash map to store secondvalue and index of first value
-        # #  TC: O(n) Sc: O(n)
-        # # nums = [2,7,11,15] target = 9
-        # if len(nums) <= 1:  # 4
-        #     return None
-        # secondStore = {} # {7 - 0, }
-        # for i in range(len(nums)): # i = 1
-        #     if nums[i] not in secondStore: # 
-        #         secondStore[target - nums[i]] = i # 7 - 0
-        #     else:
-        #         return [secondStore[nums[i]], i] # [0, 1]
-        # return None
-
+        
