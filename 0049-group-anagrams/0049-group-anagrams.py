@@ -1,50 +1,37 @@
 class Solution:
-    def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
-
+    def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
 
         '''
-        [0]*26
-        dict- add the string
-        iterate each key amd addtto resulg
+
+        groupAnagrams
+
+        return [[]]
+
+        each string to a 26 codes
+
+        itertae over the strings
+            iterate over the chars
+                create the code and assign the word dictionary 
+        iterate to the dict and return the list of lists
+
+        Time compleity O(strs*naxchar + O(26))
+        space complety O(26)
+
         '''
-        pattern = defaultdict(list)
+        store = defaultdict(list)
 
         for word in strs:
-
             code = [0]*26
-
             for char in word:
-                code[ord(char) - ord("a")] += 1
+                code[ord(char)-ord('a')] += 1
+            store[str(code)].append(word)
 
-            pattern[tuple(code)].append(word)
-        # print(pattern)
         result = []
-        for key in pattern:
-            result.append(pattern[key])
-
+        for item, values in store.items():
+            result.append(values)
         return result
+
+            
 
 
         
-
-
-
-
-
-
-
-
-
-        # d ={}
-        # for word in strs:
-        #     k = [0]*26
-        #     for char in word:
-        #         k[ord(char)-ord('a')] += 1
-        #     codeString= "".join(str(k))
-        #     d[codeString] = d.get(codeString,[])
-        #     d[codeString].append(word)
-        # result = []
-        # for key in d:
-        #     result.append(d[key])
-        # return result
-
